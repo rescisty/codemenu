@@ -26,17 +26,17 @@ function getActiveButton() {
 }
 
 options.forEach((option) => {
-    option.addEventListener('mouseenter', () => movePill(option));
 
     option.addEventListener('click', () => {
         getActiveButton().classList.remove('active');
         option.classList.add('active');
+        movePill(option);
         currentDifficulty = option.dataset.difficulty;
+        dish.classList.remove('revealed');   // new course → cover it again
         showRandomDish();
     });
 });
 
-selector.addEventListener('mouseleave', () => movePill(getActiveButton()));
 
 function showRandomDish() {
     if (!exercises) return;
@@ -47,7 +47,6 @@ function showRandomDish() {
     dishTitle.textContent   = exercise.title;
     dishPrompt.textContent  = exercise.prompt;
 
-    dish.classList.remove('revealed');
 }
 
 dishCover.addEventListener('click', () => dish.classList.add('revealed'));

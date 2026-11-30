@@ -27,18 +27,30 @@
         </nav>
     </header>
 
-    <main class="menu">
-        <p class="menu-label">codemenu</p>
-        <h1 class="course-name">beginner</h1>
-        <div class="divider"></div>
+<main class="menu">
+    <header class="menu-header">
+        <h1 class="menu-name">codemenu</h1>
+        <p class="menu-date"></p>   <!-- JS fills in today's date -->
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="course">
+        <h2 class="course-name">beginner</h2>
 
         <article class="dish">
             <div class="dish-content">
-                <p class="dish-topic"></p>
-                <h2 class="dish-title"></h2>
+                <!-- name ........ "price" row -->
+                <div class="dish-row">
+                    <h3 class="dish-title"></h3>
+                    <span class="dish-leader"></span>
+                    <span class="dish-topic"></span>
+                </div>
                 <p class="dish-prompt"></p>
             </div>
-            <button class="dish-cover">unmask today's dish</button>
-            <button class="another">another dish</button>
+            <button class="dish-cover">view today's dish</button>
         </article>
-    </main>
+    </section>
+
+    <button class="another">another dish →</button>
+</main>
