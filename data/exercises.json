@@ -1,0 +1,3822 @@
+{
+  "beginner": [
+    {
+      "id": "beginner-01",
+      "title": "Even or Odd",
+      "topic": "if/else",
+      "prompt": "Return true if the number n is even, false if it's odd.",
+      "functionName": "isEven",
+      "starter": "function isEven(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            4
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            7
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            -3
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "The % operator gives the remainder of a division.",
+      "solution": "function isEven(n) {\n  return n % 2 === 0;\n}"
+    },
+    {
+      "id": "beginner-02",
+      "title": "Bigger of Two",
+      "topic": "if/else",
+      "prompt": "Return the bigger of the two numbers a and b. If they're equal, return either one.",
+      "functionName": "biggerOfTwo",
+      "starter": "function biggerOfTwo(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3,
+            9
+          ],
+          "expected": 9
+        },
+        {
+          "input": [
+            10,
+            2
+          ],
+          "expected": 10
+        },
+        {
+          "input": [
+            5,
+            5
+          ],
+          "expected": 5
+        },
+        {
+          "input": [
+            -1,
+            -8
+          ],
+          "expected": -1
+        }
+      ],
+      "hint": "Compare a and b with > inside an if statement.",
+      "solution": "function biggerOfTwo(a, b) {\n  if (a > b) {\n    return a;\n  }\n  return b;\n}"
+    },
+    {
+      "id": "beginner-03",
+      "title": "Sign Check",
+      "topic": "if/else",
+      "prompt": "Return \"positive\", \"negative\", or \"zero\" depending on the number n.",
+      "functionName": "signOf",
+      "starter": "function signOf(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            5
+          ],
+          "expected": "positive"
+        },
+        {
+          "input": [
+            -2
+          ],
+          "expected": "negative"
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": "zero"
+        }
+      ],
+      "hint": "You need three branches: if, else if, else.",
+      "solution": "function signOf(n) {\n  if (n > 0) {\n    return \"positive\";\n  } else if (n < 0) {\n    return \"negative\";\n  } else {\n    return \"zero\";\n  }\n}"
+    },
+    {
+      "id": "beginner-04",
+      "title": "Letter Grade",
+      "topic": "if/else",
+      "prompt": "Given a score from 0 to 100, return its letter grade: 90+ is \"A\", 80+ is \"B\", 70+ is \"C\", 60+ is \"D\", anything lower is \"F\".",
+      "functionName": "letterGrade",
+      "starter": "function letterGrade(score) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            95
+          ],
+          "expected": "A"
+        },
+        {
+          "input": [
+            83
+          ],
+          "expected": "B"
+        },
+        {
+          "input": [
+            70
+          ],
+          "expected": "C"
+        },
+        {
+          "input": [
+            61
+          ],
+          "expected": "D"
+        },
+        {
+          "input": [
+            42
+          ],
+          "expected": "F"
+        }
+      ],
+      "hint": "Check from the highest grade down, so the first match wins.",
+      "solution": "function letterGrade(score) {\n  if (score >= 90) return \"A\";\n  if (score >= 80) return \"B\";\n  if (score >= 70) return \"C\";\n  if (score >= 60) return \"D\";\n  return \"F\";\n}"
+    },
+    {
+      "id": "beginner-05",
+      "title": "Leap Year",
+      "topic": "if/else",
+      "prompt": "Return true if year is a leap year. A year is a leap year if it's divisible by 4, except years divisible by 100 aren't, unless they're also divisible by 400.",
+      "functionName": "isLeapYear",
+      "starter": "function isLeapYear(year) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2024
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            1900
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            2000
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            2023
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "Combine conditions with && and ||. Check the 400 rule first.",
+      "solution": "function isLeapYear(year) {\n  if (year % 400 === 0) return true;\n  if (year % 100 === 0) return false;\n  return year % 4 === 0;\n}"
+    },
+    {
+      "id": "beginner-06",
+      "title": "Ticket Price",
+      "topic": "if/else",
+      "prompt": "Return the ticket price for a given age: under 5 is free (0), 5–17 pays 8, 18–59 pays 12, and 60 or older pays 6.",
+      "functionName": "ticketPrice",
+      "starter": "function ticketPrice(age) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": 8
+        },
+        {
+          "input": [
+            10
+          ],
+          "expected": 8
+        },
+        {
+          "input": [
+            30
+          ],
+          "expected": 12
+        },
+        {
+          "input": [
+            60
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            75
+          ],
+          "expected": 6
+        }
+      ],
+      "hint": "Watch the boundaries: is 5 a child or free? Is 60 a senior?",
+      "solution": "function ticketPrice(age) {\n  if (age < 5) return 0;\n  if (age < 18) return 8;\n  if (age < 60) return 12;\n  return 6;\n}"
+    },
+    {
+      "id": "beginner-07",
+      "title": "Is It a Vowel?",
+      "topic": "if/else",
+      "prompt": "Return true if the single character char is a vowel (a, e, i, o, u), ignoring case.",
+      "functionName": "isVowel",
+      "starter": "function isVowel(char) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "a"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "E"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "z"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            "U"
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "Convert to lowercase first with .toLowerCase().",
+      "solution": "function isVowel(char) {\n  const c = char.toLowerCase();\n  return c === \"a\" || c === \"e\" || c === \"i\" || c === \"o\" || c === \"u\";\n}"
+    },
+    {
+      "id": "beginner-08",
+      "title": "Single FizzBuzz",
+      "topic": "if/else",
+      "prompt": "Return \"FizzBuzz\" if n is divisible by both 3 and 5, \"Fizz\" if only by 3, \"Buzz\" if only by 5. Otherwise return n as a string.",
+      "functionName": "fizzBuzzOne",
+      "starter": "function fizzBuzzOne(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3
+          ],
+          "expected": "Fizz"
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": "Buzz"
+        },
+        {
+          "input": [
+            15
+          ],
+          "expected": "FizzBuzz"
+        },
+        {
+          "input": [
+            7
+          ],
+          "expected": "7"
+        }
+      ],
+      "hint": "Check the 'both' case first, or it will never be reached.",
+      "solution": "function fizzBuzzOne(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}"
+    },
+    {
+      "id": "beginner-09",
+      "title": "Celsius to Fahrenheit",
+      "topic": "math",
+      "prompt": "Convert the temperature c from Celsius to Fahrenheit. The formula is F = C × 9/5 + 32.",
+      "functionName": "celsiusToFahrenheit",
+      "starter": "function celsiusToFahrenheit(c) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            0
+          ],
+          "expected": 32
+        },
+        {
+          "input": [
+            100
+          ],
+          "expected": 212
+        },
+        {
+          "input": [
+            -40
+          ],
+          "expected": -40
+        },
+        {
+          "input": [
+            25
+          ],
+          "expected": 77
+        }
+      ],
+      "hint": "This one is a single line of math. No if needed.",
+      "solution": "function celsiusToFahrenheit(c) {\n  return c * 9 / 5 + 32;\n}"
+    },
+    {
+      "id": "beginner-10",
+      "title": "Sum to N",
+      "topic": "for loop",
+      "prompt": "Return the sum of all whole numbers from 1 to n. If n is 0, return 0.",
+      "functionName": "sumToN",
+      "starter": "function sumToN(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            5
+          ],
+          "expected": 15
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            10
+          ],
+          "expected": 55
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Start a total at 0 and add i to it on every loop.",
+      "solution": "function sumToN(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}"
+    },
+    {
+      "id": "beginner-11",
+      "title": "Countdown",
+      "topic": "for loop",
+      "prompt": "Return an array counting down from n to 1. For example, 3 gives [3, 2, 1].",
+      "functionName": "countdown",
+      "starter": "function countdown(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3
+          ],
+          "expected": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": [
+            1
+          ]
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": [
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        }
+      ],
+      "hint": "Loop with i-- and push each number into an array.",
+      "solution": "function countdown(n) {\n  const result = [];\n  for (let i = n; i >= 1; i--) {\n    result.push(i);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "beginner-12",
+      "title": "Factorial",
+      "topic": "for loop",
+      "prompt": "Return n! (n factorial): 1 × 2 × 3 × ... × n. By definition, 0! is 1.",
+      "functionName": "factorial",
+      "starter": "function factorial(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            0
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": 120
+        },
+        {
+          "input": [
+            6
+          ],
+          "expected": 720
+        }
+      ],
+      "hint": "Like sum-to-n, but start at 1 and multiply instead of add.",
+      "solution": "function factorial(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) {\n    result *= i;\n  }\n  return result;\n}"
+    },
+    {
+      "id": "beginner-13",
+      "title": "Times Table",
+      "topic": "for loop",
+      "prompt": "Return an array of the first 5 multiples of n. For example, 2 gives [2, 4, 6, 8, 10].",
+      "functionName": "timesTable",
+      "starter": "function timesTable(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2
+          ],
+          "expected": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        {
+          "input": [
+            7
+          ],
+          "expected": [
+            7,
+            14,
+            21,
+            28,
+            35
+          ]
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "hint": "Loop i from 1 to 5 and push n * i.",
+      "solution": "function timesTable(n) {\n  const result = [];\n  for (let i = 1; i <= 5; i++) {\n    result.push(n * i);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "beginner-14",
+      "title": "Sum an Array",
+      "topic": "loops + arrays",
+      "prompt": "Return the sum of all numbers in the array arr. An empty array sums to 0.",
+      "functionName": "sumArray",
+      "starter": "function sumArray(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              -1,
+              5
+            ]
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            [
+              10
+            ]
+          ],
+          "expected": 10
+        }
+      ],
+      "hint": "for...of loops let you go through each item directly.",
+      "solution": "function sumArray(arr) {\n  let total = 0;\n  for (const num of arr) {\n    total += num;\n  }\n  return total;\n}"
+    },
+    {
+      "id": "beginner-15",
+      "title": "Biggest in Array",
+      "topic": "loops + arrays",
+      "prompt": "Return the largest number in the array arr. The array always has at least one number.",
+      "functionName": "maxInArray",
+      "starter": "function maxInArray(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              3,
+              9,
+              2
+            ]
+          ],
+          "expected": 9
+        },
+        {
+          "input": [
+            [
+              -5,
+              -2,
+              -9
+            ]
+          ],
+          "expected": -2
+        },
+        {
+          "input": [
+            [
+              7
+            ]
+          ],
+          "expected": 7
+        }
+      ],
+      "hint": "Start with the first item as your 'biggest so far', then compare the rest.",
+      "solution": "function maxInArray(arr) {\n  let biggest = arr[0];\n  for (const num of arr) {\n    if (num > biggest) {\n      biggest = num;\n    }\n  }\n  return biggest;\n}"
+    },
+    {
+      "id": "beginner-16",
+      "title": "Count the Evens",
+      "topic": "loops + arrays",
+      "prompt": "Return how many even numbers are in the array arr.",
+      "functionName": "countEvens",
+      "starter": "function countEvens(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              2,
+              4,
+              6
+            ]
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              1,
+              3
+            ]
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Loop, check with % 2, and keep a counter.",
+      "solution": "function countEvens(arr) {\n  let count = 0;\n  for (const num of arr) {\n    if (num % 2 === 0) count++;\n  }\n  return count;\n}"
+    },
+    {
+      "id": "beginner-17",
+      "title": "Count Vowels",
+      "topic": "loops + strings",
+      "prompt": "Return how many vowels (a, e, i, o, u) are in the string str, ignoring case.",
+      "functionName": "countVowels",
+      "starter": "function countVowels(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "hello"
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            "sky"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            "AEIOU"
+          ],
+          "expected": 5
+        },
+        {
+          "input": [
+            "Programming"
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "Strings can be looped like arrays. \"aeiou\".includes(c) is handy.",
+      "solution": "function countVowels(str) {\n  let count = 0;\n  for (const c of str.toLowerCase()) {\n    if (\"aeiou\".includes(c)) count++;\n  }\n  return count;\n}"
+    },
+    {
+      "id": "beginner-18",
+      "title": "Reverse a String",
+      "topic": "loops + strings",
+      "prompt": "Return the string str reversed. Try it with a loop instead of built-in methods.",
+      "functionName": "reverseString",
+      "starter": "function reverseString(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "abc"
+          ],
+          "expected": "cba"
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": ""
+        },
+        {
+          "input": [
+            "racecar"
+          ],
+          "expected": "racecar"
+        },
+        {
+          "input": [
+            "hello"
+          ],
+          "expected": "olleh"
+        }
+      ],
+      "hint": "Loop from the last index (str.length - 1) down to 0.",
+      "solution": "function reverseString(str) {\n  let result = \"\";\n  for (let i = str.length - 1; i >= 0; i--) {\n    result += str[i];\n  }\n  return result;\n}"
+    },
+    {
+      "id": "beginner-19",
+      "title": "Repeat It",
+      "topic": "while loop",
+      "prompt": "Return the string str repeated times times. For example, (\"ab\", 3) gives \"ababab\". Use a while loop.",
+      "functionName": "repeatString",
+      "starter": "function repeatString(str, times) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "ab",
+            3
+          ],
+          "expected": "ababab"
+        },
+        {
+          "input": [
+            "x",
+            0
+          ],
+          "expected": ""
+        },
+        {
+          "input": [
+            "hi",
+            1
+          ],
+          "expected": "hi"
+        }
+      ],
+      "hint": "Keep a counter and loop while it's less than times.",
+      "solution": "function repeatString(str, times) {\n  let result = \"\";\n  let count = 0;\n  while (count < times) {\n    result += str;\n    count++;\n  }\n  return result;\n}"
+    },
+    {
+      "id": "beginner-20",
+      "title": "Count the Digits",
+      "topic": "do...while",
+      "prompt": "Return how many digits the non-negative whole number n has. 0 has 1 digit. Use a do...while loop.",
+      "functionName": "countDigits",
+      "starter": "function countDigits(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            0
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            7
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            123
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            90210
+          ],
+          "expected": 5
+        }
+      ],
+      "hint": "Divide by 10 (and Math.floor) until the number hits 0. do...while makes sure 0 still counts once.",
+      "solution": "function countDigits(n) {\n  let count = 0;\n  do {\n    count++;\n    n = Math.floor(n / 10);\n  } while (n > 0);\n  return count;\n}"
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "intermediate-01",
+      "title": "FizzBuzz",
+      "topic": "loops + conditions",
+      "prompt": "Return an array from 1 to n where multiples of 3 are \"Fizz\", multiples of 5 are \"Buzz\", multiples of both are \"FizzBuzz\", and other numbers stay as numbers.",
+      "functionName": "fizzBuzz",
+      "starter": "function fizzBuzz(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            5
+          ],
+          "expected": [
+            1,
+            2,
+            "Fizz",
+            4,
+            "Buzz"
+          ]
+        },
+        {
+          "input": [
+            15
+          ],
+          "expected": [
+            1,
+            2,
+            "Fizz",
+            4,
+            "Buzz",
+            "Fizz",
+            7,
+            8,
+            "Fizz",
+            "Buzz",
+            11,
+            "Fizz",
+            13,
+            14,
+            "FizzBuzz"
+          ]
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": [
+            1
+          ]
+        }
+      ],
+      "hint": "Loop 1 to n and push either a word or the number.",
+      "solution": "function fizzBuzz(n) {\n  const result = [];\n  for (let i = 1; i <= n; i++) {\n    if (i % 15 === 0) result.push(\"FizzBuzz\");\n    else if (i % 3 === 0) result.push(\"Fizz\");\n    else if (i % 5 === 0) result.push(\"Buzz\");\n    else result.push(i);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "intermediate-02",
+      "title": "Palindrome Check",
+      "topic": "strings",
+      "prompt": "Return true if str reads the same forwards and backwards, ignoring case and anything that isn't a letter or number.",
+      "functionName": "isPalindrome",
+      "starter": "function isPalindrome(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "Racecar"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "hello"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            "A man, a plan, a canal: Panama"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "Clean the string first (lowercase, keep only a-z and 0-9), then compare it to its reverse.",
+      "solution": "function isPalindrome(str) {\n  const clean = str.toLowerCase().replace(/[^a-z0-9]/g, \"\");\n  return clean === clean.split(\"\").reverse().join(\"\");\n}"
+    },
+    {
+      "id": "intermediate-03",
+      "title": "Word Counter",
+      "topic": "strings",
+      "prompt": "Return how many words are in str. Words are separated by one or more spaces, and extra spaces at the start or end don't count.",
+      "functionName": "countWords",
+      "starter": "function countWords(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "the quick brown fox"
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            "  spaced   out  "
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            "one"
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": ".trim() removes edge spaces. Watch out: splitting an empty string still gives one item.",
+      "solution": "function countWords(str) {\n  const trimmed = str.trim();\n  if (trimmed === \"\") return 0;\n  return trimmed.split(/\\s+/).length;\n}"
+    },
+    {
+      "id": "intermediate-04",
+      "title": "Capitalize Words",
+      "topic": "strings",
+      "prompt": "Return str with the first letter of every word capitalized. Words are separated by single spaces.",
+      "functionName": "capitalizeWords",
+      "starter": "function capitalizeWords(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "hello world"
+          ],
+          "expected": "Hello World"
+        },
+        {
+          "input": [
+            "a"
+          ],
+          "expected": "A"
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": ""
+        },
+        {
+          "input": [
+            "code menu daily"
+          ],
+          "expected": "Code Menu Daily"
+        }
+      ],
+      "hint": "Split into words, fix each one, join them back.",
+      "solution": "function capitalizeWords(str) {\n  return str\n    .split(\" \")\n    .map((word) => (word ? word[0].toUpperCase() + word.slice(1) : word))\n    .join(\" \");\n}"
+    },
+    {
+      "id": "intermediate-05",
+      "title": "Reverse the Words",
+      "topic": "strings",
+      "prompt": "Return str with the order of its words reversed (the letters inside each word stay the same).",
+      "functionName": "reverseWords",
+      "starter": "function reverseWords(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "hello world"
+          ],
+          "expected": "world hello"
+        },
+        {
+          "input": [
+            "one"
+          ],
+          "expected": "one"
+        },
+        {
+          "input": [
+            "a b c"
+          ],
+          "expected": "c b a"
+        }
+      ],
+      "hint": "split, reverse, join.",
+      "solution": "function reverseWords(str) {\n  return str.split(\" \").reverse().join(\" \");\n}"
+    },
+    {
+      "id": "intermediate-06",
+      "title": "Longest Word",
+      "topic": "strings",
+      "prompt": "Return the longest word in str (words are separated by spaces). If there's a tie, return the one that appears first.",
+      "functionName": "longestWord",
+      "starter": "function longestWord(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "I love programming"
+          ],
+          "expected": "programming"
+        },
+        {
+          "input": [
+            "cat dog"
+          ],
+          "expected": "cat"
+        },
+        {
+          "input": [
+            "a"
+          ],
+          "expected": "a"
+        }
+      ],
+      "hint": "Only replace your 'longest so far' when a word is strictly longer.",
+      "solution": "function longestWord(str) {\n  let longest = \"\";\n  for (const word of str.split(\" \")) {\n    if (word.length > longest.length) longest = word;\n  }\n  return longest;\n}"
+    },
+    {
+      "id": "intermediate-07",
+      "title": "Prime Check",
+      "topic": "loops + conditions",
+      "prompt": "Return true if n is a prime number (only divisible by 1 and itself). Numbers below 2 are not prime.",
+      "functionName": "isPrime",
+      "starter": "function isPrime(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            17
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            21
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            97
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "You only need to test divisors up to the square root of n.",
+      "solution": "function isPrime(n) {\n  if (n < 2) return false;\n  for (let i = 2; i * i <= n; i++) {\n    if (n % i === 0) return false;\n  }\n  return true;\n}"
+    },
+    {
+      "id": "intermediate-08",
+      "title": "Primes Up To N",
+      "topic": "loops + conditions",
+      "prompt": "Return an array of all prime numbers from 2 up to and including n.",
+      "functionName": "primesUpTo",
+      "starter": "function primesUpTo(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            10
+          ],
+          "expected": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "input": [
+            2
+          ],
+          "expected": [
+            2
+          ]
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            20
+          ],
+          "expected": [
+            2,
+            3,
+            5,
+            7,
+            11,
+            13,
+            17,
+            19
+          ]
+        }
+      ],
+      "hint": "Loop through the numbers and reuse your prime-check logic on each one.",
+      "solution": "function primesUpTo(n) {\n  const primes = [];\n  for (let num = 2; num <= n; num++) {\n    let prime = true;\n    for (let i = 2; i * i <= num; i++) {\n      if (num % i === 0) {\n        prime = false;\n        break;\n      }\n    }\n    if (prime) primes.push(num);\n  }\n  return primes;\n}"
+    },
+    {
+      "id": "intermediate-09",
+      "title": "Remove Duplicates",
+      "topic": "arrays",
+      "prompt": "Return a new array with duplicates removed from arr, keeping the first appearance of each value in its original order.",
+      "functionName": "removeDuplicates",
+      "starter": "function removeDuplicates(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              2,
+              3,
+              1
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "input": [
+            [
+              "a",
+              "b",
+              "a"
+            ]
+          ],
+          "expected": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Check .includes() on your result array before pushing, or look up Set.",
+      "solution": "function removeDuplicates(arr) {\n  const result = [];\n  for (const item of arr) {\n    if (!result.includes(item)) result.push(item);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "intermediate-10",
+      "title": "Second Largest",
+      "topic": "arrays",
+      "prompt": "Return the second largest distinct number in arr. If there isn't one (like when all numbers are the same), return null.",
+      "functionName": "secondLargest",
+      "starter": "function secondLargest(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              3,
+              9,
+              2,
+              9,
+              5
+            ]
+          ],
+          "expected": 5
+        },
+        {
+          "input": [
+            [
+              1,
+              2
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              5,
+              5,
+              5
+            ]
+          ],
+          "expected": null
+        },
+        {
+          "input": [
+            [
+              -1,
+              -7,
+              -3
+            ]
+          ],
+          "expected": -3
+        }
+      ],
+      "hint": "Track two variables: largest and second. Duplicates of the largest shouldn't count.",
+      "solution": "function secondLargest(arr) {\n  let first = -Infinity;\n  let second = -Infinity;\n  for (const n of arr) {\n    if (n > first) {\n      second = first;\n      first = n;\n    } else if (n < first && n > second) {\n      second = n;\n    }\n  }\n  return second === -Infinity ? null : second;\n}"
+    },
+    {
+      "id": "intermediate-11",
+      "title": "Character Count",
+      "topic": "objects",
+      "prompt": "Return an object counting how many times each character appears in str. For example, \"hello\" gives { h: 1, e: 1, l: 2, o: 1 }.",
+      "functionName": "charFrequency",
+      "starter": "function charFrequency(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "hello"
+          ],
+          "expected": {
+            "h": 1,
+            "e": 1,
+            "l": 2,
+            "o": 1
+          }
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": {}
+        },
+        {
+          "input": [
+            "aaa"
+          ],
+          "expected": {
+            "a": 3
+          }
+        }
+      ],
+      "hint": "If the key exists, add 1. If not, set it to 1.",
+      "solution": "function charFrequency(str) {\n  const counts = {};\n  for (const c of str) {\n    counts[c] = (counts[c] || 0) + 1;\n  }\n  return counts;\n}"
+    },
+    {
+      "id": "intermediate-12",
+      "title": "Anagram Check",
+      "topic": "strings",
+      "prompt": "Return true if strings a and b are anagrams (same letters, same counts, any order), ignoring case.",
+      "functionName": "isAnagram",
+      "starter": "function isAnagram(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "listen",
+            "silent"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "Hello",
+            "Olelh"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "abc",
+            "abd"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            "ab",
+            "abc"
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "Sorting the letters of both strings is the quickest way to compare.",
+      "solution": "function isAnagram(a, b) {\n  const sortLetters = (s) => s.toLowerCase().split(\"\").sort().join(\"\");\n  return sortLetters(a) === sortLetters(b);\n}"
+    },
+    {
+      "id": "intermediate-13",
+      "title": "Digit Sum",
+      "topic": "loops + math",
+      "prompt": "Return the sum of the digits of the non-negative whole number n. For example, 1234 gives 10.",
+      "functionName": "digitSum",
+      "starter": "function digitSum(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            1234
+          ],
+          "expected": 10
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            909
+          ],
+          "expected": 18
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": 5
+        }
+      ],
+      "hint": "n % 10 gets the last digit; Math.floor(n / 10) removes it.",
+      "solution": "function digitSum(n) {\n  let sum = 0;\n  while (n > 0) {\n    sum += n % 10;\n    n = Math.floor(n / 10);\n  }\n  return sum;\n}"
+    },
+    {
+      "id": "intermediate-14",
+      "title": "Find the Missing Number",
+      "topic": "arrays + math",
+      "prompt": "arr contains every whole number from 1 to n exactly once, except one is missing (so arr has n - 1 numbers, in any order). Return the missing number.",
+      "functionName": "findMissing",
+      "starter": "function findMissing(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              4,
+              5
+            ]
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              2,
+              3
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8
+            ]
+          ],
+          "expected": 7
+        },
+        {
+          "input": [
+            [
+              3,
+              1
+            ]
+          ],
+          "expected": 2
+        }
+      ],
+      "hint": "The sum of 1..n is n * (n + 1) / 2. Compare it to the actual sum.",
+      "solution": "function findMissing(arr) {\n  const n = arr.length + 1;\n  let sum = 0;\n  for (const x of arr) sum += x;\n  return (n * (n + 1)) / 2 - sum;\n}"
+    },
+    {
+      "id": "intermediate-15",
+      "title": "Mini Bank Account",
+      "topic": "simple program",
+      "prompt": "Start with balance start and process each string in transactions, like \"deposit 50\" or \"withdraw 20\". A withdrawal bigger than the current balance is ignored. Return the final balance.",
+      "functionName": "bankBalance",
+      "starter": "function bankBalance(start, transactions) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            100,
+            [
+              "deposit 50",
+              "withdraw 30"
+            ]
+          ],
+          "expected": 120
+        },
+        {
+          "input": [
+            20,
+            [
+              "withdraw 50",
+              "deposit 10"
+            ]
+          ],
+          "expected": 30
+        },
+        {
+          "input": [
+            0,
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            10,
+            [
+              "withdraw 10",
+              "withdraw 1"
+            ]
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Split each transaction on the space to get the action and the amount (remember Number()).",
+      "solution": "function bankBalance(start, transactions) {\n  let balance = start;\n  for (const t of transactions) {\n    const [action, amountText] = t.split(\" \");\n    const amount = Number(amountText);\n    if (action === \"deposit\") balance += amount;\n    else if (action === \"withdraw\" && amount <= balance) balance -= amount;\n  }\n  return balance;\n}"
+    },
+    {
+      "id": "intermediate-16",
+      "title": "Grade Report",
+      "topic": "simple program",
+      "prompt": "Given an array of scores, return an object { average, highest, lowest }. Round the average to 1 decimal place.",
+      "functionName": "gradeReport",
+      "starter": "function gradeReport(scores) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              90,
+              80,
+              70
+            ]
+          ],
+          "expected": {
+            "average": 80,
+            "highest": 90,
+            "lowest": 70
+          }
+        },
+        {
+          "input": [
+            [
+              100
+            ]
+          ],
+          "expected": {
+            "average": 100,
+            "highest": 100,
+            "lowest": 100
+          }
+        },
+        {
+          "input": [
+            [
+              85,
+              90
+            ]
+          ],
+          "expected": {
+            "average": 87.5,
+            "highest": 90,
+            "lowest": 85
+          }
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "expected": {
+            "average": 1.7,
+            "highest": 2,
+            "lowest": 1
+          }
+        }
+      ],
+      "hint": "Math.round(x * 10) / 10 rounds to one decimal.",
+      "solution": "function gradeReport(scores) {\n  let sum = 0;\n  let highest = scores[0];\n  let lowest = scores[0];\n  for (const s of scores) {\n    sum += s;\n    if (s > highest) highest = s;\n    if (s < lowest) lowest = s;\n  }\n  return { average: Math.round((sum / scores.length) * 10) / 10, highest, lowest };\n}"
+    },
+    {
+      "id": "intermediate-17",
+      "title": "Chunk an Array",
+      "topic": "arrays",
+      "prompt": "Split arr into smaller arrays of length size. The last chunk can be shorter. For example, ([1,2,3,4,5], 2) gives [[1,2],[3,4],[5]].",
+      "functionName": "chunkArray",
+      "starter": "function chunkArray(arr, size) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            2
+          ],
+          "expected": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5
+            ]
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3
+            ],
+            3
+          ],
+          "expected": [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "input": [
+            [],
+            2
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Loop i by size each step and use .slice(i, i + size).",
+      "solution": "function chunkArray(arr, size) {\n  const chunks = [];\n  for (let i = 0; i < arr.length; i += size) {\n    chunks.push(arr.slice(i, i + size));\n  }\n  return chunks;\n}"
+    },
+    {
+      "id": "intermediate-18",
+      "title": "Collatz Steps",
+      "topic": "while loop",
+      "prompt": "Starting from n: if it's even, halve it; if it's odd, triple it and add 1. Repeat until you reach 1. Return how many steps it took.",
+      "functionName": "collatzSteps",
+      "starter": "function collatzSteps(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            1
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            6
+          ],
+          "expected": 8
+        },
+        {
+          "input": [
+            27
+          ],
+          "expected": 111
+        },
+        {
+          "input": [
+            2
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "A while (n !== 1) loop with a step counter.",
+      "solution": "function collatzSteps(n) {\n  let steps = 0;\n  while (n !== 1) {\n    n = n % 2 === 0 ? n / 2 : 3 * n + 1;\n    steps++;\n  }\n  return steps;\n}"
+    },
+    {
+      "id": "intermediate-19",
+      "title": "Caesar Cipher",
+      "topic": "strings",
+      "prompt": "Shift every letter in str forward by shift places in the alphabet, wrapping z back to a. Keep uppercase/lowercase as they were, and leave non-letters unchanged.",
+      "functionName": "caesarShift",
+      "starter": "function caesarShift(str, shift) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "abc",
+            1
+          ],
+          "expected": "bcd"
+        },
+        {
+          "input": [
+            "xyz",
+            3
+          ],
+          "expected": "abc"
+        },
+        {
+          "input": [
+            "Hello, World!",
+            5
+          ],
+          "expected": "Mjqqt, Btwqi!"
+        }
+      ],
+      "hint": "charCodeAt and String.fromCharCode convert between letters and numbers. % 26 handles the wraparound.",
+      "solution": "function caesarShift(str, shift) {\n  let result = \"\";\n  for (const c of str) {\n    const code = c.charCodeAt(0);\n    if (code >= 97 && code <= 122) {\n      result += String.fromCharCode(((code - 97 + shift) % 26) + 97);\n    } else if (code >= 65 && code <= 90) {\n      result += String.fromCharCode(((code - 65 + shift) % 26) + 65);\n    } else {\n      result += c;\n    }\n  }\n  return result;\n}"
+    },
+    {
+      "id": "intermediate-20",
+      "title": "Multiples of 3 or 5",
+      "topic": "loops + conditions",
+      "prompt": "Return the sum of all numbers below n (not including n) that are multiples of 3 or 5.",
+      "functionName": "sumOfMultiples",
+      "starter": "function sumOfMultiples(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            10
+          ],
+          "expected": 23
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            16
+          ],
+          "expected": 60
+        }
+      ],
+      "hint": "Loop from 1 to n - 1 and use || in your condition.",
+      "solution": "function sumOfMultiples(n) {\n  let sum = 0;\n  for (let i = 1; i < n; i++) {\n    if (i % 3 === 0 || i % 5 === 0) sum += i;\n  }\n  return sum;\n}"
+    }
+  ],
+  "challenging": [
+    {
+      "id": "challenging-01",
+      "title": "Password Checker",
+      "topic": "validation",
+      "prompt": "Check password pw against four rules and return an array of the rules it fails, in this order: \"length\" (at least 8 characters), \"uppercase\", \"lowercase\", \"number\". A strong password returns [].",
+      "functionName": "checkPassword",
+      "starter": "function checkPassword(pw) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "Passw0rd"
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            "abc"
+          ],
+          "expected": [
+            "length",
+            "uppercase",
+            "number"
+          ]
+        },
+        {
+          "input": [
+            "ALLCAPS123"
+          ],
+          "expected": [
+            "lowercase"
+          ]
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": [
+            "length",
+            "uppercase",
+            "lowercase",
+            "number"
+          ]
+        }
+      ],
+      "hint": "Regex tests like /[A-Z]/.test(pw) make each rule one line.",
+      "solution": "function checkPassword(pw) {\n  const problems = [];\n  if (pw.length < 8) problems.push(\"length\");\n  if (!/[A-Z]/.test(pw)) problems.push(\"uppercase\");\n  if (!/[a-z]/.test(pw)) problems.push(\"lowercase\");\n  if (!/[0-9]/.test(pw)) problems.push(\"number\");\n  return problems;\n}"
+    },
+    {
+      "id": "challenging-02",
+      "title": "Format Duration",
+      "topic": "formatting",
+      "prompt": "Turn a number of seconds into a readable string like \"1h 2m 5s\". Leave out any part that's zero. 0 seconds returns \"0s\".",
+      "functionName": "formatDuration",
+      "starter": "function formatDuration(seconds) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3725
+          ],
+          "expected": "1h 2m 5s"
+        },
+        {
+          "input": [
+            60
+          ],
+          "expected": "1m"
+        },
+        {
+          "input": [
+            45
+          ],
+          "expected": "45s"
+        },
+        {
+          "input": [
+            7200
+          ],
+          "expected": "2h"
+        },
+        {
+          "input": [
+            3601
+          ],
+          "expected": "1h 1s"
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": "0s"
+        }
+      ],
+      "hint": "Get hours with Math.floor(s / 3600), then work with what's left using %.",
+      "solution": "function formatDuration(seconds) {\n  if (seconds === 0) return \"0s\";\n  const h = Math.floor(seconds / 3600);\n  const m = Math.floor((seconds % 3600) / 60);\n  const s = seconds % 60;\n  const parts = [];\n  if (h) parts.push(h + \"h\");\n  if (m) parts.push(m + \"m\");\n  if (s) parts.push(s + \"s\");\n  return parts.join(\" \");\n}"
+    },
+    {
+      "id": "challenging-03",
+      "title": "Roman Numerals",
+      "topic": "conversion",
+      "prompt": "Convert the whole number n (1 to 3999) to a Roman numeral string. For example, 1994 is \"MCMXCIV\".",
+      "functionName": "toRoman",
+      "starter": "function toRoman(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            4
+          ],
+          "expected": "IV"
+        },
+        {
+          "input": [
+            9
+          ],
+          "expected": "IX"
+        },
+        {
+          "input": [
+            14
+          ],
+          "expected": "XIV"
+        },
+        {
+          "input": [
+            1994
+          ],
+          "expected": "MCMXCIV"
+        },
+        {
+          "input": [
+            2026
+          ],
+          "expected": "MMXXVI"
+        }
+      ],
+      "hint": "Make a list of values from big to small, including the subtractive ones like 900 (CM) and 4 (IV). Subtract greedily.",
+      "solution": "function toRoman(n) {\n  const table = [[1000, \"M\"], [900, \"CM\"], [500, \"D\"], [400, \"CD\"], [100, \"C\"], [90, \"XC\"], [50, \"L\"], [40, \"XL\"], [10, \"X\"], [9, \"IX\"], [5, \"V\"], [4, \"IV\"], [1, \"I\"]];\n  let result = \"\";\n  for (const [value, symbol] of table) {\n    while (n >= value) {\n      result += symbol;\n      n -= value;\n    }\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-04",
+      "title": "Parse a Query String",
+      "topic": "parsing",
+      "prompt": "Turn a URL query string like \"a=1&b=hello\" into an object { a: \"1\", b: \"hello\" }. Ignore a leading \"?\", decode things like %20, and return {} for an empty string. All values stay strings.",
+      "functionName": "parseQuery",
+      "starter": "function parseQuery(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "a=1&b=hello"
+          ],
+          "expected": {
+            "a": "1",
+            "b": "hello"
+          }
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": {}
+        },
+        {
+          "input": [
+            "?x=5"
+          ],
+          "expected": {
+            "x": "5"
+          }
+        },
+        {
+          "input": [
+            "q=hello%20world&page=2"
+          ],
+          "expected": {
+            "q": "hello world",
+            "page": "2"
+          }
+        }
+      ],
+      "hint": "Split on &, then on =. decodeURIComponent handles %20.",
+      "solution": "function parseQuery(str) {\n  const result = {};\n  const clean = str.startsWith(\"?\") ? str.slice(1) : str;\n  if (!clean) return result;\n  for (const pair of clean.split(\"&\")) {\n    const [key, value = \"\"] = pair.split(\"=\");\n    result[decodeURIComponent(key)] = decodeURIComponent(value);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-05",
+      "title": "Shopping Cart Total",
+      "topic": "simple program",
+      "prompt": "items is an array of { name, price, qty }. Return the total cost. If code is \"SAVE10\", take 10% off; any other code (or null) gives no discount. Round to 2 decimal places.",
+      "functionName": "cartTotal",
+      "starter": "function cartTotal(items, code) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "shirt",
+                "price": 100,
+                "qty": 2
+              },
+              {
+                "name": "cap",
+                "price": 50,
+                "qty": 1
+              }
+            ],
+            null
+          ],
+          "expected": 250
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "shirt",
+                "price": 100,
+                "qty": 2
+              },
+              {
+                "name": "cap",
+                "price": 50,
+                "qty": 1
+              }
+            ],
+            "SAVE10"
+          ],
+          "expected": 225
+        },
+        {
+          "input": [
+            [],
+            "SAVE10"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "book",
+                "price": 19.99,
+                "qty": 3
+              }
+            ],
+            "SAVE10"
+          ],
+          "expected": 53.97
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "pen",
+                "price": 5,
+                "qty": 4
+              }
+            ],
+            "FAKE"
+          ],
+          "expected": 20
+        }
+      ],
+      "hint": "Add up price * qty for each item, apply the discount, then Math.round(total * 100) / 100.",
+      "solution": "function cartTotal(items, code) {\n  let total = 0;\n  for (const item of items) {\n    total += item.price * item.qty;\n  }\n  if (code === \"SAVE10\") total *= 0.9;\n  return Math.round(total * 100) / 100;\n}"
+    },
+    {
+      "id": "challenging-06",
+      "title": "Tip Splitter",
+      "topic": "simple program",
+      "prompt": "Return how much each person pays when a bill is split between people, after adding a tip of tipPercent percent. Round to 2 decimal places.",
+      "functionName": "splitBill",
+      "starter": "function splitBill(bill, tipPercent, people) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            100,
+            15,
+            2
+          ],
+          "expected": 57.5
+        },
+        {
+          "input": [
+            50,
+            20,
+            1
+          ],
+          "expected": 60
+        },
+        {
+          "input": [
+            90,
+            10,
+            3
+          ],
+          "expected": 33
+        },
+        {
+          "input": [
+            10,
+            0,
+            3
+          ],
+          "expected": 3.33
+        }
+      ],
+      "hint": "bill * (1 + tipPercent / 100), divided by people.",
+      "solution": "function splitBill(bill, tipPercent, people) {\n  const total = bill * (1 + tipPercent / 100);\n  return Math.round((total / people) * 100) / 100;\n}"
+    },
+    {
+      "id": "challenging-07",
+      "title": "Top Words",
+      "topic": "text processing",
+      "prompt": "Return the k most common words in text, most frequent first. Ignore case and punctuation (keep only letters and spaces). Break ties alphabetically.",
+      "functionName": "topWords",
+      "starter": "function topWords(text, k) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "the cat and the hat and the bat",
+            2
+          ],
+          "expected": [
+            "the",
+            "and"
+          ]
+        },
+        {
+          "input": [
+            "the cat and the hat and the bat",
+            3
+          ],
+          "expected": [
+            "the",
+            "and",
+            "bat"
+          ]
+        },
+        {
+          "input": [
+            "Hello, hello! HELLO?",
+            1
+          ],
+          "expected": [
+            "hello"
+          ]
+        }
+      ],
+      "hint": "Count words in an object, turn it into an array with Object.entries, then sort with a custom compare function.",
+      "solution": "function topWords(text, k) {\n  const words = text.toLowerCase().replace(/[^a-z\\s]/g, \"\").split(/\\s+/).filter(Boolean);\n  const counts = {};\n  for (const w of words) counts[w] = (counts[w] || 0) + 1;\n  return Object.entries(counts)\n    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))\n    .slice(0, k)\n    .map(([word]) => word);\n}"
+    },
+    {
+      "id": "challenging-08",
+      "title": "Balanced Brackets",
+      "topic": "stacks",
+      "prompt": "Return true if every bracket in str — (), [], {} — is closed in the correct order. Other characters are ignored.",
+      "functionName": "isBalanced",
+      "starter": "function isBalanced(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "()[]{}"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "([)]"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            "{[()]}"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "(("
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "a(b)c"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "}"
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "Push opening brackets onto an array (a stack). When you see a closing one, the top of the stack must match.",
+      "solution": "function isBalanced(str) {\n  const pairs = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  const stack = [];\n  for (const c of str) {\n    if (c === \"(\" || c === \"[\" || c === \"{\") stack.push(c);\n    else if (pairs[c]) {\n      if (stack.pop() !== pairs[c]) return false;\n    }\n  }\n  return stack.length === 0;\n}"
+    },
+    {
+      "id": "challenging-09",
+      "title": "camelCase to snake_case",
+      "topic": "text processing",
+      "prompt": "Convert a camelCase string to snake_case. For example, \"userIdNumber\" becomes \"user_id_number\".",
+      "functionName": "camelToSnake",
+      "starter": "function camelToSnake(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "helloWorld"
+          ],
+          "expected": "hello_world"
+        },
+        {
+          "input": [
+            "already"
+          ],
+          "expected": "already"
+        },
+        {
+          "input": [
+            "userIdNumber"
+          ],
+          "expected": "user_id_number"
+        }
+      ],
+      "hint": "Every uppercase letter becomes _ plus its lowercase version.",
+      "solution": "function camelToSnake(str) {\n  let result = \"\";\n  for (const c of str) {\n    if (c >= \"A\" && c <= \"Z\") result += \"_\" + c.toLowerCase();\n    else result += c;\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-10",
+      "title": "Run-Length Encode",
+      "topic": "compression",
+      "prompt": "Compress str by replacing each run of the same character with the character followed by how many times it repeats. \"aaabccdddd\" becomes \"a3b1c2d4\".",
+      "functionName": "rleEncode",
+      "starter": "function rleEncode(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "aaabccdddd"
+          ],
+          "expected": "a3b1c2d4"
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": ""
+        },
+        {
+          "input": [
+            "abc"
+          ],
+          "expected": "a1b1c1"
+        },
+        {
+          "input": [
+            "zzzzzzzzzzzz"
+          ],
+          "expected": "z12"
+        }
+      ],
+      "hint": "Track the current character and its count; write it out when the character changes.",
+      "solution": "function rleEncode(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    let count = 1;\n    while (str[i + count] === str[i]) count++;\n    result += str[i] + count;\n    i += count;\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-11",
+      "title": "Run-Length Decode",
+      "topic": "compression",
+      "prompt": "Reverse run-length encoding: \"a3b1c2\" becomes \"aaabcc\". Counts can have more than one digit, like \"x12\".",
+      "functionName": "rleDecode",
+      "starter": "function rleDecode(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "a3b1c2d4"
+          ],
+          "expected": "aaabccdddd"
+        },
+        {
+          "input": [
+            "x12"
+          ],
+          "expected": "xxxxxxxxxxxx"
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": ""
+        }
+      ],
+      "hint": "Read a letter, then keep reading digits until you hit the next letter.",
+      "solution": "function rleDecode(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    const char = str[i];\n    i++;\n    let digits = \"\";\n    while (i < str.length && str[i] >= \"0\" && str[i] <= \"9\") {\n      digits += str[i];\n      i++;\n    }\n    result += char.repeat(Number(digits));\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-12",
+      "title": "To-Do List",
+      "topic": "simple program",
+      "prompt": "Process an array of commands and return the final to-do list. \"add <task>\" adds a task to the end. \"done <number>\" removes the task at that 1-based position; if there's no task there, ignore it.",
+      "functionName": "todoList",
+      "starter": "function todoList(commands) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "add Buy milk",
+              "add Study",
+              "add Sleep",
+              "done 2"
+            ]
+          ],
+          "expected": [
+            "Buy milk",
+            "Sleep"
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              "add Run",
+              "done 5"
+            ]
+          ],
+          "expected": [
+            "Run"
+          ]
+        },
+        {
+          "input": [
+            [
+              "add A",
+              "done 1",
+              "add B"
+            ]
+          ],
+          "expected": [
+            "B"
+          ]
+        }
+      ],
+      "hint": "The task text can contain spaces, so only split off the first word. Remember positions start at 1, but arrays start at 0.",
+      "solution": "function todoList(commands) {\n  const list = [];\n  for (const cmd of commands) {\n    const space = cmd.indexOf(\" \");\n    const action = cmd.slice(0, space);\n    const rest = cmd.slice(space + 1);\n    if (action === \"add\") {\n      list.push(rest);\n    } else if (action === \"done\") {\n      const index = Number(rest) - 1;\n      if (index >= 0 && index < list.length) list.splice(index, 1);\n    }\n  }\n  return list;\n}"
+    },
+    {
+      "id": "challenging-13",
+      "title": "Binary Search",
+      "topic": "searching",
+      "prompt": "arr is sorted from smallest to largest. Return the index of target in arr, or -1 if it's not there. Don't just loop through everything — cut the search space in half each step.",
+      "functionName": "binarySearch",
+      "starter": "function binarySearch(arr, target) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              3,
+              5,
+              7,
+              9
+            ],
+            7
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              1,
+              3,
+              5,
+              7,
+              9
+            ],
+            4
+          ],
+          "expected": -1
+        },
+        {
+          "input": [
+            [],
+            1
+          ],
+          "expected": -1
+        },
+        {
+          "input": [
+            [
+              2
+            ],
+            2
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              1,
+              3,
+              5,
+              7,
+              9
+            ],
+            1
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Keep low and high pointers. Check the middle, then throw away the half that can't contain target.",
+      "solution": "function binarySearch(arr, target) {\n  let low = 0;\n  let high = arr.length - 1;\n  while (low <= high) {\n    const mid = Math.floor((low + high) / 2);\n    if (arr[mid] === target) return mid;\n    if (arr[mid] < target) low = mid + 1;\n    else high = mid - 1;\n  }\n  return -1;\n}"
+    },
+    {
+      "id": "challenging-14",
+      "title": "Transpose a Matrix",
+      "topic": "2D arrays",
+      "prompt": "Return the transpose of the 2D array matrix (rows become columns). For example, [[1,2,3],[4,5,6]] becomes [[1,4],[2,5],[3,6]].",
+      "functionName": "transpose",
+      "starter": "function transpose(matrix) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                4,
+                5,
+                6
+              ]
+            ]
+          ],
+          "expected": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "expected": [
+            [
+              1
+            ]
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "The new matrix has matrix[0].length rows. New[c][r] = old[r][c].",
+      "solution": "function transpose(matrix) {\n  if (matrix.length === 0) return [];\n  const result = [];\n  for (let c = 0; c < matrix[0].length; c++) {\n    const row = [];\n    for (let r = 0; r < matrix.length; r++) row.push(matrix[r][c]);\n    result.push(row);\n  }\n  return result;\n}"
+    },
+    {
+      "id": "challenging-15",
+      "title": "Group By",
+      "topic": "objects",
+      "prompt": "Group an array of objects by the value of one of their properties, key. Return an object where each value is an array of the matching items, in their original order.",
+      "functionName": "groupBy",
+      "starter": "function groupBy(arr, key) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "a",
+                "type": "x"
+              },
+              {
+                "name": "b",
+                "type": "y"
+              },
+              {
+                "name": "c",
+                "type": "x"
+              }
+            ],
+            "type"
+          ],
+          "expected": {
+            "x": [
+              {
+                "name": "a",
+                "type": "x"
+              },
+              {
+                "name": "c",
+                "type": "x"
+              }
+            ],
+            "y": [
+              {
+                "name": "b",
+                "type": "y"
+              }
+            ]
+          }
+        },
+        {
+          "input": [
+            [],
+            "type"
+          ],
+          "expected": {}
+        }
+      ],
+      "hint": "Use item[key] as the group name. Create the array the first time you see a group.",
+      "solution": "function groupBy(arr, key) {\n  const groups = {};\n  for (const item of arr) {\n    const group = item[key];\n    if (!groups[group]) groups[group] = [];\n    groups[group].push(item);\n  }\n  return groups;\n}"
+    },
+    {
+      "id": "challenging-16",
+      "title": "Mask an Email",
+      "topic": "text processing",
+      "prompt": "Hide most of an email's name part: keep its first character and replace the rest of the part before @ with *. The domain stays visible. \"john.doe@gmail.com\" becomes \"j*******@gmail.com\".",
+      "functionName": "maskEmail",
+      "starter": "function maskEmail(email) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "john.doe@gmail.com"
+          ],
+          "expected": "j*******@gmail.com"
+        },
+        {
+          "input": [
+            "a@b.com"
+          ],
+          "expected": "a@b.com"
+        },
+        {
+          "input": [
+            "res@mapua.edu"
+          ],
+          "expected": "r**@mapua.edu"
+        }
+      ],
+      "hint": "Find the @ with indexOf, then build the masked part with \"*\".repeat().",
+      "solution": "function maskEmail(email) {\n  const at = email.indexOf(\"@\");\n  const name = email.slice(0, at);\n  return name[0] + \"*\".repeat(name.length - 1) + email.slice(at);\n}"
+    },
+    {
+      "id": "challenging-17",
+      "title": "Card Number Check (Luhn)",
+      "topic": "validation",
+      "prompt": "Validate the digit string num with the Luhn algorithm: from the rightmost digit, double every second digit (subtract 9 if the result is over 9), add all the digits up, and the number is valid if the total is divisible by 10.",
+      "functionName": "luhnCheck",
+      "starter": "function luhnCheck(num) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "79927398713"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "79927398710"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            "1234567812345670"
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "1234567812345678"
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "Loop from the end of the string. A boolean that flips each step tells you when to double.",
+      "solution": "function luhnCheck(num) {\n  let sum = 0;\n  let double = false;\n  for (let i = num.length - 1; i >= 0; i--) {\n    let d = Number(num[i]);\n    if (double) {\n      d *= 2;\n      if (d > 9) d -= 9;\n    }\n    sum += d;\n    double = !double;\n  }\n  return sum % 10 === 0;\n}"
+    },
+    {
+      "id": "challenging-18",
+      "title": "24h to 12h Time",
+      "topic": "formatting",
+      "prompt": "Convert a 24-hour time string \"HH:MM\" to 12-hour format like \"2:30 PM\". Midnight is \"12:00 AM\", noon is \"12:00 PM\". No leading zero on the hour.",
+      "functionName": "to12Hour",
+      "starter": "function to12Hour(time) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "14:30"
+          ],
+          "expected": "2:30 PM"
+        },
+        {
+          "input": [
+            "00:05"
+          ],
+          "expected": "12:05 AM"
+        },
+        {
+          "input": [
+            "12:00"
+          ],
+          "expected": "12:00 PM"
+        },
+        {
+          "input": [
+            "09:15"
+          ],
+          "expected": "9:15 AM"
+        },
+        {
+          "input": [
+            "23:59"
+          ],
+          "expected": "11:59 PM"
+        }
+      ],
+      "hint": "Split on :. hour % 12 handles most cases, but 0 needs to become 12.",
+      "solution": "function to12Hour(time) {\n  const [hText, m] = time.split(\":\");\n  const h = Number(hText);\n  const period = h < 12 ? \"AM\" : \"PM\";\n  const hour12 = h % 12 === 0 ? 12 : h % 12;\n  return hour12 + \":\" + m + \" \" + period;\n}"
+    },
+    {
+      "id": "challenging-19",
+      "title": "Tiny Calculator",
+      "topic": "parsing",
+      "prompt": "expr is a string like \"3 + 4\": a number, a space, one of + - * /, a space, and a number. Return the result. Dividing by zero returns null.",
+      "functionName": "calculate",
+      "starter": "function calculate(expr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "3 + 4"
+          ],
+          "expected": 7
+        },
+        {
+          "input": [
+            "10 / 4"
+          ],
+          "expected": 2.5
+        },
+        {
+          "input": [
+            "6 * 7"
+          ],
+          "expected": 42
+        },
+        {
+          "input": [
+            "5 - 9"
+          ],
+          "expected": -4
+        },
+        {
+          "input": [
+            "8 / 0"
+          ],
+          "expected": null
+        }
+      ],
+      "hint": "Split on spaces, convert with Number(), then use a switch on the operator.",
+      "solution": "function calculate(expr) {\n  const [aText, op, bText] = expr.split(\" \");\n  const a = Number(aText);\n  const b = Number(bText);\n  switch (op) {\n    case \"+\": return a + b;\n    case \"-\": return a - b;\n    case \"*\": return a * b;\n    case \"/\": return b === 0 ? null : a / b;\n  }\n  return null;\n}"
+    },
+    {
+      "id": "challenging-20",
+      "title": "Paginate",
+      "topic": "simple program",
+      "prompt": "Return { items, totalPages } for page number page (starting at 1) when items are shown pageSize at a time. totalPages is at least 1. A page past the end has items: [].",
+      "functionName": "paginate",
+      "starter": "function paginate(items, pageSize, page) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            3,
+            3
+          ],
+          "expected": {
+            "items": [
+              7
+            ],
+            "totalPages": 3
+          }
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3
+            ],
+            5,
+            1
+          ],
+          "expected": {
+            "items": [
+              1,
+              2,
+              3
+            ],
+            "totalPages": 1
+          }
+        },
+        {
+          "input": [
+            [
+              1,
+              2
+            ],
+            2,
+            5
+          ],
+          "expected": {
+            "items": [],
+            "totalPages": 1
+          }
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            3,
+            2
+          ],
+          "expected": {
+            "items": [
+              4,
+              5,
+              6
+            ],
+            "totalPages": 3
+          }
+        }
+      ],
+      "hint": "totalPages = Math.max(1, Math.ceil(items.length / pageSize)). Use .slice for the page.",
+      "solution": "function paginate(items, pageSize, page) {\n  const start = (page - 1) * pageSize;\n  return {\n    items: items.slice(start, start + pageSize),\n    totalPages: Math.max(1, Math.ceil(items.length / pageSize)),\n  };\n}"
+    }
+  ],
+  "mastery": [
+    {
+      "id": "mastery-01",
+      "title": "Edit Distance",
+      "topic": "dynamic programming",
+      "prompt": "Return the minimum number of single-character edits (insert, delete, or replace) needed to turn string a into string b.",
+      "functionName": "editDistance",
+      "starter": "function editDistance(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "kitten",
+            "sitting"
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            "",
+            "abc"
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            "flaw",
+            "lawn"
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            "same",
+            "same"
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Build a table where dp[i][j] is the distance between the first i letters of a and the first j letters of b.",
+      "solution": "function editDistance(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);\n  for (let j = 1; j <= b.length; j++) dp[0][j] = j;\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      const cost = a[i - 1] === b[j - 1] ? 0 : 1;\n      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);\n    }\n  }\n  return dp[a.length][b.length];\n}"
+    },
+    {
+      "id": "mastery-02",
+      "title": "Longest Common Subsequence",
+      "topic": "dynamic programming",
+      "prompt": "Return the length of the longest sequence of characters that appears in both a and b in the same order (not necessarily next to each other). For \"abcde\" and \"ace\", it's 3.",
+      "functionName": "lcsLength",
+      "starter": "function lcsLength(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "abcde",
+            "ace"
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            "abc",
+            "def"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            "AGGTAB",
+            "GXTXAYB"
+          ],
+          "expected": 4
+        }
+      ],
+      "hint": "A 2D table again: if the letters match, take the diagonal + 1; otherwise take the better of left and up.",
+      "solution": "function lcsLength(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);\n    }\n  }\n  return dp[a.length][b.length];\n}"
+    },
+    {
+      "id": "mastery-03",
+      "title": "Coin Change",
+      "topic": "dynamic programming",
+      "prompt": "Return the fewest coins (from the denominations in coins, unlimited supply of each) that add up to amount, or -1 if it can't be done.",
+      "functionName": "coinChange",
+      "starter": "function coinChange(coins, amount) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              5
+            ],
+            11
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              2
+            ],
+            3
+          ],
+          "expected": -1
+        },
+        {
+          "input": [
+            [
+              1
+            ],
+            0
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              1,
+              3,
+              4
+            ],
+            6
+          ],
+          "expected": 2
+        }
+      ],
+      "hint": "Greedy fails for coins like [1, 3, 4] with 6. Build up best[x] for every amount x from 0 to amount.",
+      "solution": "function coinChange(coins, amount) {\n  const best = new Array(amount + 1).fill(Infinity);\n  best[0] = 0;\n  for (let x = 1; x <= amount; x++) {\n    for (const c of coins) {\n      if (c <= x && best[x - c] + 1 < best[x]) best[x] = best[x - c] + 1;\n    }\n  }\n  return best[amount] === Infinity ? -1 : best[amount];\n}"
+    },
+    {
+      "id": "mastery-04",
+      "title": "Longest Increasing Subsequence",
+      "topic": "dynamic programming",
+      "prompt": "Return the length of the longest strictly increasing subsequence in arr (items don't have to be next to each other).",
+      "functionName": "lisLength",
+      "starter": "function lisLength(arr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              10,
+              9,
+              2,
+              5,
+              3,
+              7,
+              101,
+              18
+            ]
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            [
+              0,
+              1,
+              0,
+              3,
+              2,
+              3
+            ]
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            [
+              7,
+              7,
+              7
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "For each index, the best length ending there is 1 + the best of any earlier smaller item.",
+      "solution": "function lisLength(arr) {\n  const dp = new Array(arr.length).fill(1);\n  let best = 0;\n  for (let i = 0; i < arr.length; i++) {\n    for (let j = 0; j < i; j++) {\n      if (arr[j] < arr[i]) dp[i] = Math.max(dp[i], dp[j] + 1);\n    }\n    best = Math.max(best, dp[i]);\n  }\n  return best;\n}"
+    },
+    {
+      "id": "mastery-05",
+      "title": "Word Break",
+      "topic": "dynamic programming",
+      "prompt": "Return true if the string s can be split into a sequence of one or more words from the array dict (words can be reused).",
+      "functionName": "wordBreak",
+      "starter": "function wordBreak(s, dict) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "leetcode",
+            [
+              "leet",
+              "code"
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "applepenapple",
+            [
+              "apple",
+              "pen"
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            "catsandog",
+            [
+              "cats",
+              "dog",
+              "sand",
+              "and",
+              "cat"
+            ]
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "can[i] = true if the first i characters can be split. Check every word that could end at position i.",
+      "solution": "function wordBreak(s, dict) {\n  const can = new Array(s.length + 1).fill(false);\n  can[0] = true;\n  for (let i = 1; i <= s.length; i++) {\n    for (const w of dict) {\n      if (i >= w.length && can[i - w.length] && s.slice(i - w.length, i) === w) {\n        can[i] = true;\n        break;\n      }\n    }\n  }\n  return can[s.length];\n}"
+    },
+    {
+      "id": "mastery-06",
+      "title": "Merge Intervals",
+      "topic": "sorting",
+      "prompt": "Given an array of [start, end] intervals (in any order), merge all overlapping ones and return them sorted by start. Intervals that touch, like [1,4] and [4,5], count as overlapping.",
+      "functionName": "mergeIntervals",
+      "starter": "function mergeIntervals(intervals) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                15,
+                18
+              ]
+            ]
+          ],
+          "expected": [
+            [
+              1,
+              6
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          ],
+          "expected": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                5,
+                7
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "expected": [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Sort by start first. Then each interval either extends the last merged one or starts a new one.",
+      "solution": "function mergeIntervals(intervals) {\n  const sorted = intervals.map((x) => [...x]).sort((a, b) => a[0] - b[0]);\n  const merged = [];\n  for (const cur of sorted) {\n    const last = merged[merged.length - 1];\n    if (last && cur[0] <= last[1]) last[1] = Math.max(last[1], cur[1]);\n    else merged.push(cur);\n  }\n  return merged;\n}"
+    },
+    {
+      "id": "mastery-07",
+      "title": "Evaluate an Expression",
+      "topic": "parsing",
+      "prompt": "Evaluate a math expression string with numbers, + - * /, parentheses, spaces, and unary minus (like \"-(2 + 3)\"). Follow normal order of operations. Don't use eval().",
+      "functionName": "evaluate",
+      "starter": "function evaluate(expr) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "2 + 3 * 4"
+          ],
+          "expected": 14
+        },
+        {
+          "input": [
+            "(2 + 3) * 4"
+          ],
+          "expected": 20
+        },
+        {
+          "input": [
+            "10 / 4 - 1"
+          ],
+          "expected": 1.5
+        },
+        {
+          "input": [
+            "2 * (3 + (4 - 1))"
+          ],
+          "expected": 12
+        },
+        {
+          "input": [
+            "-(2+3)*2"
+          ],
+          "expected": -10
+        },
+        {
+          "input": [
+            "8 - 3 - 2"
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "Recursive descent: parseExpression handles + and -, parseTerm handles * and /, parseFactor handles numbers, parentheses and unary minus.",
+      "solution": "function evaluate(expr) {\n  const s = expr.replace(/\\s+/g, \"\");\n  let i = 0;\n  function parseExpression() {\n    let value = parseTerm();\n    while (s[i] === \"+\" || s[i] === \"-\") {\n      const op = s[i++];\n      const right = parseTerm();\n      value = op === \"+\" ? value + right : value - right;\n    }\n    return value;\n  }\n  function parseTerm() {\n    let value = parseFactor();\n    while (s[i] === \"*\" || s[i] === \"/\") {\n      const op = s[i++];\n      const right = parseFactor();\n      value = op === \"*\" ? value * right : value / right;\n    }\n    return value;\n  }\n  function parseFactor() {\n    if (s[i] === \"-\") {\n      i++;\n      return -parseFactor();\n    }\n    if (s[i] === \"(\") {\n      i++;\n      const value = parseExpression();\n      i++; // skip \")\"\n      return value;\n    }\n    let start = i;\n    while (i < s.length && /[0-9.]/.test(s[i])) i++;\n    return Number(s.slice(start, i));\n  }\n  return parseExpression();\n}"
+    },
+    {
+      "id": "mastery-08",
+      "title": "Shortest Path in a Grid",
+      "topic": "graphs (BFS)",
+      "prompt": "grid is an array of strings. \"S\" is the start, \"E\" is the end, \".\" is open floor and \"#\" is a wall. Moving up, down, left or right costs 1 step. Return the fewest steps from S to E, or -1 if E can't be reached.",
+      "functionName": "shortestPath",
+      "starter": "function shortestPath(grid) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "S..",
+              "##.",
+              "E.."
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            [
+              "S#E"
+            ]
+          ],
+          "expected": -1
+        },
+        {
+          "input": [
+            [
+              "SE"
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              "S...",
+              ".##.",
+              "...E"
+            ]
+          ],
+          "expected": 5
+        }
+      ],
+      "hint": "Breadth-first search with a queue finds the shortest path. Remember which cells you've already visited.",
+      "solution": "function shortestPath(grid) {\n  const rows = grid.length;\n  const cols = grid[0].length;\n  let start;\n  for (let r = 0; r < rows; r++) {\n    const c = grid[r].indexOf(\"S\");\n    if (c !== -1) start = [r, c];\n  }\n  const seen = new Set([start.join(\",\")]);\n  let queue = [start];\n  let steps = 0;\n  while (queue.length) {\n    const next = [];\n    for (const [r, c] of queue) {\n      if (grid[r][c] === \"E\") return steps;\n      for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {\n        const nr = r + dr;\n        const nc = c + dc;\n        const key = nr + \",\" + nc;\n        if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && grid[nr][nc] !== \"#\" && !seen.has(key)) {\n          seen.add(key);\n          next.push([nr, nc]);\n        }\n      }\n    }\n    queue = next;\n    steps++;\n  }\n  return -1;\n}"
+    },
+    {
+      "id": "mastery-09",
+      "title": "Count the Islands",
+      "topic": "graphs (DFS)",
+      "prompt": "grid is an array of strings of \"1\" (land) and \"0\" (water). Land cells connected up, down, left or right form one island. Return how many islands there are.",
+      "functionName": "countIslands",
+      "starter": "function countIslands(grid) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "11000",
+              "11000",
+              "00100",
+              "00011"
+            ]
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              "111",
+              "010",
+              "111"
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              "0"
+            ]
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              "101",
+              "010",
+              "101"
+            ]
+          ],
+          "expected": 5
+        }
+      ],
+      "hint": "Loop over every cell. When you find unvisited land, count an island and 'flood' all the land connected to it.",
+      "solution": "function countIslands(grid) {\n  const seen = new Set();\n  let islands = 0;\n  function flood(r, c) {\n    if (r < 0 || r >= grid.length || c < 0 || c >= grid[r].length) return;\n    if (grid[r][c] !== \"1\" || seen.has(r + \",\" + c)) return;\n    seen.add(r + \",\" + c);\n    flood(r + 1, c);\n    flood(r - 1, c);\n    flood(r, c + 1);\n    flood(r, c - 1);\n  }\n  for (let r = 0; r < grid.length; r++) {\n    for (let c = 0; c < grid[r].length; c++) {\n      if (grid[r][c] === \"1\" && !seen.has(r + \",\" + c)) {\n        islands++;\n        flood(r, c);\n      }\n    }\n  }\n  return islands;\n}"
+    },
+    {
+      "id": "mastery-10",
+      "title": "Course Schedule",
+      "topic": "graphs",
+      "prompt": "There are n courses numbered 0 to n - 1. Each pair [a, b] in prereqs means you must take b before a. Return true if it's possible to finish every course (meaning there's no circular dependency).",
+      "functionName": "canFinish",
+      "starter": "function canFinish(n, prereqs) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2,
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            2,
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            4,
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            3,
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            3,
+            []
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "Look up topological sort or cycle detection with DFS. Courses with no remaining prerequisites can be taken first.",
+      "solution": "function canFinish(n, prereqs) {\n  const indegree = new Array(n).fill(0);\n  const next = Array.from({ length: n }, () => []);\n  for (const [a, b] of prereqs) {\n    next[b].push(a);\n    indegree[a]++;\n  }\n  const queue = [];\n  for (let i = 0; i < n; i++) if (indegree[i] === 0) queue.push(i);\n  let taken = 0;\n  while (queue.length) {\n    const course = queue.shift();\n    taken++;\n    for (const after of next[course]) {\n      indegree[after]--;\n      if (indegree[after] === 0) queue.push(after);\n    }\n  }\n  return taken === n;\n}"
+    },
+    {
+      "id": "mastery-11",
+      "title": "Cheapest Route",
+      "topic": "graphs (Dijkstra)",
+      "prompt": "graph is an object like { A: { B: 1, C: 4 }, B: { C: 2 } } where each entry is a one-way road and its cost. Return the lowest total cost to get from start to end, or -1 if there's no route.",
+      "functionName": "cheapestRoute",
+      "starter": "function cheapestRoute(graph, start, end) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "A": {
+                "B": 1,
+                "C": 4
+              },
+              "B": {
+                "C": 2,
+                "D": 5
+              },
+              "C": {
+                "D": 1
+              },
+              "D": {}
+            },
+            "A",
+            "D"
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            {
+              "A": {
+                "B": 1
+              },
+              "B": {}
+            },
+            "A",
+            "A"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            {
+              "A": {
+                "B": 1
+              },
+              "B": {},
+              "C": {
+                "A": 1
+              }
+            },
+            "A",
+            "C"
+          ],
+          "expected": -1
+        }
+      ],
+      "hint": "Dijkstra's algorithm: always expand the unvisited node with the smallest known cost.",
+      "solution": "function cheapestRoute(graph, start, end) {\n  const dist = { [start]: 0 };\n  const done = new Set();\n  while (true) {\n    let node = null;\n    for (const key in dist) {\n      if (!done.has(key) && (node === null || dist[key] < dist[node])) node = key;\n    }\n    if (node === null) return -1;\n    if (node === end) return dist[node];\n    done.add(node);\n    const roads = graph[node] || {};\n    for (const next in roads) {\n      const cost = dist[node] + roads[next];\n      if (dist[next] === undefined || cost < dist[next]) dist[next] = cost;\n    }\n  }\n}"
+    },
+    {
+      "id": "mastery-12",
+      "title": "LRU Cache",
+      "topic": "data structures",
+      "prompt": "Simulate a cache that holds at most capacity keys. ops is a list of [\"put\", key, value] or [\"get\", key]. get returns the value (or -1 if missing) and marks the key as recently used. put adds/updates a key; if the cache is over capacity, remove the least recently used key. Return an array of every get result, in order.",
+      "functionName": "lruCache",
+      "starter": "function lruCache(capacity, ops) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2,
+            [
+              [
+                "put",
+                1,
+                1
+              ],
+              [
+                "put",
+                2,
+                2
+              ],
+              [
+                "get",
+                1
+              ],
+              [
+                "put",
+                3,
+                3
+              ],
+              [
+                "get",
+                2
+              ],
+              [
+                "put",
+                4,
+                4
+              ],
+              [
+                "get",
+                1
+              ],
+              [
+                "get",
+                3
+              ],
+              [
+                "get",
+                4
+              ]
+            ]
+          ],
+          "expected": [
+            1,
+            -1,
+            -1,
+            3,
+            4
+          ]
+        },
+        {
+          "input": [
+            1,
+            [
+              [
+                "put",
+                1,
+                10
+              ],
+              [
+                "get",
+                1
+              ],
+              [
+                "put",
+                2,
+                20
+              ],
+              [
+                "get",
+                1
+              ],
+              [
+                "get",
+                2
+              ]
+            ]
+          ],
+          "expected": [
+            10,
+            -1,
+            20
+          ]
+        }
+      ],
+      "hint": "A JavaScript Map remembers insertion order. Deleting and re-inserting a key moves it to the 'newest' end.",
+      "solution": "function lruCache(capacity, ops) {\n  const cache = new Map();\n  const results = [];\n  for (const [type, key, value] of ops) {\n    if (type === \"get\") {\n      if (cache.has(key)) {\n        const v = cache.get(key);\n        cache.delete(key);\n        cache.set(key, v);\n        results.push(v);\n      } else {\n        results.push(-1);\n      }\n    } else {\n      cache.delete(key);\n      cache.set(key, value);\n      if (cache.size > capacity) cache.delete(cache.keys().next().value);\n    }\n  }\n  return results;\n}"
+    },
+    {
+      "id": "mastery-13",
+      "title": "All Permutations",
+      "topic": "recursion",
+      "prompt": "Return every unique arrangement of the characters in str, sorted alphabetically. \"aab\" gives [\"aab\", \"aba\", \"baa\"] — no duplicates.",
+      "functionName": "permutations",
+      "starter": "function permutations(str) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "abc"
+          ],
+          "expected": [
+            "abc",
+            "acb",
+            "bac",
+            "bca",
+            "cab",
+            "cba"
+          ]
+        },
+        {
+          "input": [
+            "aab"
+          ],
+          "expected": [
+            "aab",
+            "aba",
+            "baa"
+          ]
+        },
+        {
+          "input": [
+            "a"
+          ],
+          "expected": [
+            "a"
+          ]
+        }
+      ],
+      "hint": "Recursively pick each character as the first one and permute the rest. A Set removes duplicates.",
+      "solution": "function permutations(str) {\n  const results = new Set();\n  function build(prefix, rest) {\n    if (rest.length === 0) {\n      results.add(prefix);\n      return;\n    }\n    for (let i = 0; i < rest.length; i++) {\n      build(prefix + rest[i], rest.slice(0, i) + rest.slice(i + 1));\n    }\n  }\n  build(\"\", str);\n  return [...results].sort();\n}"
+    },
+    {
+      "id": "mastery-14",
+      "title": "N-Queens",
+      "topic": "backtracking",
+      "prompt": "Return how many ways you can place n queens on an n×n chessboard so that no two attack each other (no shared row, column, or diagonal).",
+      "functionName": "nQueens",
+      "starter": "function nQueens(n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            1
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            4
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            6
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            8
+          ],
+          "expected": 92
+        }
+      ],
+      "hint": "Place one queen per row. Track used columns and both diagonal directions (r - c and r + c), and backtrack.",
+      "solution": "function nQueens(n) {\n  const cols = new Set();\n  const diag1 = new Set();\n  const diag2 = new Set();\n  let count = 0;\n  function place(r) {\n    if (r === n) {\n      count++;\n      return;\n    }\n    for (let c = 0; c < n; c++) {\n      if (cols.has(c) || diag1.has(r - c) || diag2.has(r + c)) continue;\n      cols.add(c); diag1.add(r - c); diag2.add(r + c);\n      place(r + 1);\n      cols.delete(c); diag1.delete(r - c); diag2.delete(r + c);\n    }\n  }\n  place(0);\n  return count;\n}"
+    },
+    {
+      "id": "mastery-15",
+      "title": "Trapping Rain Water",
+      "topic": "two pointers",
+      "prompt": "heights is an array of bar heights (each bar is 1 wide). Return how many units of rain water get trapped between the bars after it rains.",
+      "functionName": "trapWater",
+      "starter": "function trapWater(heights) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              0,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              3,
+              2,
+              1,
+              2,
+              1
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            [
+              4,
+              2,
+              0,
+              3,
+              2,
+              5
+            ]
+          ],
+          "expected": 9
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              3
+            ]
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "The water above a bar is min(tallest bar to its left, tallest bar to its right) minus its own height.",
+      "solution": "function trapWater(heights) {\n  let left = 0;\n  let right = heights.length - 1;\n  let leftMax = 0;\n  let rightMax = 0;\n  let water = 0;\n  while (left < right) {\n    if (heights[left] < heights[right]) {\n      leftMax = Math.max(leftMax, heights[left]);\n      water += leftMax - heights[left];\n      left++;\n    } else {\n      rightMax = Math.max(rightMax, heights[right]);\n      water += rightMax - heights[right];\n      right--;\n    }\n  }\n  return water;\n}"
+    },
+    {
+      "id": "mastery-16",
+      "title": "Deep Equal",
+      "topic": "recursion",
+      "prompt": "Return true if a and b are deeply equal: same primitive values, or arrays/objects with the same structure and contents. Object key order doesn't matter; array order does. (Fun fact: your autograder needs this exact function.)",
+      "functionName": "deepEqual",
+      "starter": "function deepEqual(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "a": 1,
+              "b": [
+                1,
+                2
+              ]
+            },
+            {
+              "b": [
+                1,
+                2
+              ],
+              "a": 1
+            }
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            1,
+            "1"
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            {
+              "a": {
+                "b": {
+                  "c": 1
+                }
+              }
+            },
+            {
+              "a": {
+                "b": {
+                  "c": 2
+                }
+              }
+            }
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            null,
+            null
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            [],
+            {}
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            {
+              "a": 1
+            },
+            {
+              "a": 1,
+              "b": 2
+            }
+          ],
+          "expected": false
+        }
+      ],
+      "hint": "Handle primitives first, then arrays vs objects, then recurse into each element or key.",
+      "solution": "function deepEqual(a, b) {\n  if (a === b) return true;\n  if (typeof a !== \"object\" || typeof b !== \"object\" || a === null || b === null) return false;\n  if (Array.isArray(a) !== Array.isArray(b)) return false;\n  const keysA = Object.keys(a);\n  const keysB = Object.keys(b);\n  if (keysA.length !== keysB.length) return false;\n  for (const key of keysA) {\n    if (!keysB.includes(key) || !deepEqual(a[key], b[key])) return false;\n  }\n  return true;\n}"
+    },
+    {
+      "id": "mastery-17",
+      "title": "Spiral Order",
+      "topic": "2D arrays",
+      "prompt": "Return all the numbers of the 2D array matrix in spiral order: across the top, down the right, back along the bottom, up the left, then inward.",
+      "functionName": "spiralOrder",
+      "starter": "function spiralOrder(matrix) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                7,
+                8,
+                9
+              ]
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3,
+            6,
+            9,
+            8,
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                5,
+                6,
+                7,
+                8
+              ],
+              [
+                9,
+                10,
+                11,
+                12
+              ]
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            12,
+            11,
+            10,
+            9,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "hint": "Keep four boundaries (top, bottom, left, right) and shrink them after each side.",
+      "solution": "function spiralOrder(matrix) {\n  const result = [];\n  if (matrix.length === 0) return result;\n  let top = 0, bottom = matrix.length - 1, left = 0, right = matrix[0].length - 1;\n  while (top <= bottom && left <= right) {\n    for (let c = left; c <= right; c++) result.push(matrix[top][c]);\n    top++;\n    for (let r = top; r <= bottom; r++) result.push(matrix[r][right]);\n    right--;\n    if (top <= bottom) {\n      for (let c = right; c >= left; c--) result.push(matrix[bottom][c]);\n      bottom--;\n    }\n    if (left <= right) {\n      for (let r = bottom; r >= top; r--) result.push(matrix[r][left]);\n      left++;\n    }\n  }\n  return result;\n}"
+    },
+    {
+      "id": "mastery-18",
+      "title": "Add Huge Numbers",
+      "topic": "strings + math",
+      "prompt": "a and b are non-negative whole numbers written as strings, possibly too big for JavaScript numbers. Return their sum as a string. Don't use BigInt.",
+      "functionName": "addStrings",
+      "starter": "function addStrings(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "999",
+            "1"
+          ],
+          "expected": "1000"
+        },
+        {
+          "input": [
+            "123456789123456789",
+            "987654321987654321"
+          ],
+          "expected": "1111111111111111110"
+        },
+        {
+          "input": [
+            "0",
+            "0"
+          ],
+          "expected": "0"
+        },
+        {
+          "input": [
+            "5",
+            "17"
+          ],
+          "expected": "22"
+        }
+      ],
+      "hint": "Add digit by digit from the right, like on paper, carrying the 1.",
+      "solution": "function addStrings(a, b) {\n  let i = a.length - 1;\n  let j = b.length - 1;\n  let carry = 0;\n  let result = \"\";\n  while (i >= 0 || j >= 0 || carry) {\n    const sum = (i >= 0 ? Number(a[i]) : 0) + (j >= 0 ? Number(b[j]) : 0) + carry;\n    result = (sum % 10) + result;\n    carry = Math.floor(sum / 10);\n    i--;\n    j--;\n  }\n  return result;\n}"
+    },
+    {
+      "id": "mastery-19",
+      "title": "Smallest Window",
+      "topic": "sliding window",
+      "prompt": "Return the shortest substring of s that contains every character of t (including repeats). If there's none, return \"\". If several are equally short, return the first one.",
+      "functionName": "minWindow",
+      "starter": "function minWindow(s, t) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "ADOBECODEBANC",
+            "ABC"
+          ],
+          "expected": "BANC"
+        },
+        {
+          "input": [
+            "a",
+            "a"
+          ],
+          "expected": "a"
+        },
+        {
+          "input": [
+            "a",
+            "aa"
+          ],
+          "expected": ""
+        },
+        {
+          "input": [
+            "aaflslflsldkalskaaa",
+            "aaa"
+          ],
+          "expected": "aaa"
+        }
+      ],
+      "hint": "Sliding window: expand the right edge until the window is valid, then shrink the left edge as far as possible.",
+      "solution": "function minWindow(s, t) {\n  const need = {};\n  for (const c of t) need[c] = (need[c] || 0) + 1;\n  let missing = t.length;\n  let left = 0;\n  let bestStart = 0;\n  let bestLen = Infinity;\n  for (let right = 0; right < s.length; right++) {\n    const c = s[right];\n    if (need[c] > 0) missing--;\n    need[c] = (need[c] || 0) - 1;\n    while (missing === 0) {\n      if (right - left + 1 < bestLen) {\n        bestLen = right - left + 1;\n        bestStart = left;\n      }\n      const lc = s[left];\n      need[lc]++;\n      if (need[lc] > 0) missing++;\n      left++;\n    }\n  }\n  return bestLen === Infinity ? \"\" : s.slice(bestStart, bestStart + bestLen);\n}"
+    },
+    {
+      "id": "mastery-20",
+      "title": "Running Median",
+      "topic": "data structures",
+      "prompt": "Go through nums one at a time and, after each new number, record the median of everything seen so far. Return the array of medians. (With an even count, the median is the average of the two middle numbers.)",
+      "functionName": "runningMedian",
+      "starter": "function runningMedian(nums) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              5,
+              15,
+              1,
+              3
+            ]
+          ],
+          "expected": [
+            5,
+            10,
+            5,
+            4
+          ]
+        },
+        {
+          "input": [
+            [
+              2
+            ]
+          ],
+          "expected": [
+            2
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "expected": [
+            1,
+            1.5,
+            2,
+            2.5
+          ]
+        }
+      ],
+      "hint": "The simple way: keep a sorted array and insert each number in the right spot. The pro way: two heaps.",
+      "solution": "function runningMedian(nums) {\n  const sorted = [];\n  const medians = [];\n  for (const n of nums) {\n    let i = 0;\n    while (i < sorted.length && sorted[i] < n) i++;\n    sorted.splice(i, 0, n);\n    const mid = Math.floor(sorted.length / 2);\n    medians.push(sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2);\n  }\n  return medians;\n}"
+    }
+  ]
+}
