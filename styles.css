@@ -234,6 +234,24 @@ body {
   color: var(--ink);
 }
 
+@keyframes swipe-out {
+  from { transform: translateX(0);     opacity: 1; }
+  to   { transform: translateX(-40px); opacity: 0; } 
+}
+
+@keyframes swipe-in {
+  from { transform: translateX(40px);  opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+
+.dish-content.swipe-in {
+  animation: swipe-in 0.35s var(--ease) forwards;
+}
+
+.dish-content.swipe-out {
+  animation: swipe-out 0.35s var(--ease) forwards;
+}
+
 /* Mobile  */
 @media (max-width: 560px) {
   .option {
