@@ -2,11 +2,11 @@
   "beginner": [
     {
       "id": "beginner-01",
-      "title": "Even or Odd",
+      "title": "Dumpling Pairs",
       "topic": "if/else",
-      "prompt": "Return true if the number n is even, false if it's odd.",
-      "functionName": "isEven",
-      "starter": "function isEven(n) {\n  // your code here\n}",
+      "prompt": "Dumplings must always be served in pairs, or the chef cries. Given n dumplings, return true if they can all be paired up (n is even), false if one would be left lonely.",
+      "functionName": "canPairDumplings",
+      "starter": "function canPairDumplings(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -34,15 +34,15 @@
         }
       ],
       "hint": "The % operator gives the remainder of a division.",
-      "solution": "function isEven(n) {\n  return n % 2 === 0;\n}"
+      "solution": "function canPairDumplings(n) {\n  return n % 2 === 0;\n}"
     },
     {
       "id": "beginner-02",
-      "title": "Bigger of Two",
+      "title": "The Bigger Slice",
       "topic": "if/else",
-      "prompt": "Return the bigger of the two numbers a and b. If they're equal, return either one.",
-      "functionName": "biggerOfTwo",
-      "starter": "function biggerOfTwo(a, b) {\n  // your code here\n}",
+      "prompt": "Two siblings are fighting over cake. Given the slice sizes a and b, return the bigger one so the chef knows which to hide. If they're equal, return either.",
+      "functionName": "biggerSlice",
+      "starter": "function biggerSlice(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -74,15 +74,15 @@
         }
       ],
       "hint": "Compare a and b with > inside an if statement.",
-      "solution": "function biggerOfTwo(a, b) {\n  if (a > b) {\n    return a;\n  }\n  return b;\n}"
+      "solution": "function biggerSlice(a, b) {\n  if (a > b) {\n    return a;\n  }\n  return b;\n}"
     },
     {
       "id": "beginner-03",
-      "title": "Sign Check",
+      "title": "Fridge Check",
       "topic": "if/else",
-      "prompt": "Return \"positive\", \"negative\", or \"zero\" depending on the number n.",
-      "functionName": "signOf",
-      "starter": "function signOf(n) {\n  // your code here\n}",
+      "prompt": "The walk-in fridge thermometer reads n degrees. Return \"positive\" if it's above zero, \"negative\" if it's below, and \"zero\" if it's exactly zero (the ice cream is nervous).",
+      "functionName": "fridgeCheck",
+      "starter": "function fridgeCheck(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -104,15 +104,15 @@
         }
       ],
       "hint": "You need three branches: if, else if, else.",
-      "solution": "function signOf(n) {\n  if (n > 0) {\n    return \"positive\";\n  } else if (n < 0) {\n    return \"negative\";\n  } else {\n    return \"zero\";\n  }\n}"
+      "solution": "function fridgeCheck(n) {\n  if (n > 0) {\n    return \"positive\";\n  } else if (n < 0) {\n    return \"negative\";\n  } else {\n    return \"zero\";\n  }\n}"
     },
     {
       "id": "beginner-04",
-      "title": "Letter Grade",
+      "title": "Health Inspection",
       "topic": "if/else",
-      "prompt": "Given a score from 0 to 100, return its letter grade: 90+ is \"A\", 80+ is \"B\", 70+ is \"C\", 60+ is \"D\", anything lower is \"F\".",
-      "functionName": "letterGrade",
-      "starter": "function letterGrade(score) {\n  // your code here\n}",
+      "prompt": "The health inspector scored the kitchen out of 100. Return the grade for score: 90+ is \"A\", 80+ is \"B\", 70+ is \"C\", 60+ is \"D\", and anything lower is \"F\" (pack your knives).",
+      "functionName": "inspectionGrade",
+      "starter": "function inspectionGrade(score) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -146,15 +146,15 @@
         }
       ],
       "hint": "Check from the highest grade down, so the first match wins.",
-      "solution": "function letterGrade(score) {\n  if (score >= 90) return \"A\";\n  if (score >= 80) return \"B\";\n  if (score >= 70) return \"C\";\n  if (score >= 60) return \"D\";\n  return \"F\";\n}"
+      "solution": "function inspectionGrade(score) {\n  if (score >= 90) return \"A\";\n  if (score >= 80) return \"B\";\n  if (score >= 70) return \"C\";\n  if (score >= 60) return \"D\";\n  return \"F\";\n}"
     },
     {
       "id": "beginner-05",
-      "title": "Leap Year",
+      "title": "Leap Day Cake",
       "topic": "if/else",
-      "prompt": "Return true if year is a leap year. A year is a leap year if it's divisible by 4, except years divisible by 100 aren't, unless they're also divisible by 400.",
-      "functionName": "isLeapYear",
-      "starter": "function isLeapYear(year) {\n  // your code here\n}",
+      "prompt": "The bakery sells a special cake on February 29th, so it needs to know when that day exists. Return true if year is a leap year: divisible by 4, except years divisible by 100 aren't, unless they're also divisible by 400.",
+      "functionName": "isLeapDayCake",
+      "starter": "function isLeapDayCake(year) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -182,15 +182,15 @@
         }
       ],
       "hint": "Combine conditions with && and ||. Check the 400 rule first.",
-      "solution": "function isLeapYear(year) {\n  if (year % 400 === 0) return true;\n  if (year % 100 === 0) return false;\n  return year % 4 === 0;\n}"
+      "solution": "function isLeapDayCake(year) {\n  if (year % 400 === 0) return true;\n  if (year % 100 === 0) return false;\n  return year % 4 === 0;\n}"
     },
     {
       "id": "beginner-06",
-      "title": "Ticket Price",
+      "title": "Buffet Pricing",
       "topic": "if/else",
-      "prompt": "Return the ticket price for a given age: under 5 is free (0), 5–17 pays 8, 18–59 pays 12, and 60 or older pays 6.",
-      "functionName": "ticketPrice",
-      "starter": "function ticketPrice(age) {\n  // your code here\n}",
+      "prompt": "The all-you-can-eat buffet charges by age: under 5 eats free (0), 5–17 pays 8, 18–59 pays 12, and 60 or older pays 6. Return the price for age.",
+      "functionName": "buffetPrice",
+      "starter": "function buffetPrice(age) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -230,15 +230,15 @@
         }
       ],
       "hint": "Watch the boundaries: is 5 a child or free? Is 60 a senior?",
-      "solution": "function ticketPrice(age) {\n  if (age < 5) return 0;\n  if (age < 18) return 8;\n  if (age < 60) return 12;\n  return 6;\n}"
+      "solution": "function buffetPrice(age) {\n  if (age < 5) return 0;\n  if (age < 18) return 8;\n  if (age < 60) return 12;\n  return 6;\n}"
     },
     {
       "id": "beginner-07",
-      "title": "Is It a Vowel?",
+      "title": "Alphabet Soup",
       "topic": "if/else",
-      "prompt": "Return true if the single character char is a vowel (a, e, i, o, u), ignoring case.",
-      "functionName": "isVowel",
-      "starter": "function isVowel(char) {\n  // your code here\n}",
+      "prompt": "You're fishing letters out of alphabet soup, but you only eat vowels. Return true if the single letter char is a vowel (a, e, i, o, u), ignoring case.",
+      "functionName": "isSoupVowel",
+      "starter": "function isSoupVowel(char) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -266,15 +266,15 @@
         }
       ],
       "hint": "Convert to lowercase first with .toLowerCase().",
-      "solution": "function isVowel(char) {\n  const c = char.toLowerCase();\n  return c === \"a\" || c === \"e\" || c === \"i\" || c === \"o\" || c === \"u\";\n}"
+      "solution": "function isSoupVowel(char) {\n  const c = char.toLowerCase();\n  return c === \"a\" || c === \"e\" || c === \"i\" || c === \"o\" || c === \"u\";\n}"
     },
     {
       "id": "beginner-08",
-      "title": "Single FizzBuzz",
+      "title": "Fizzy Drink Rules",
       "topic": "if/else",
-      "prompt": "Return \"FizzBuzz\" if n is divisible by both 3 and 5, \"Fizz\" if only by 3, \"Buzz\" if only by 5. Otherwise return n as a string.",
-      "functionName": "fizzBuzzOne",
-      "starter": "function fizzBuzzOne(n) {\n  // your code here\n}",
+      "prompt": "The soda bar has rules for order number n: divisible by both 3 and 5 gets \"FizzBuzz\", only by 3 gets \"Fizz\", only by 5 gets \"Buzz\". Otherwise, just call out the number as a string.",
+      "functionName": "fizzyDrink",
+      "starter": "function fizzyDrink(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -302,15 +302,15 @@
         }
       ],
       "hint": "Check the 'both' case first, or it will never be reached.",
-      "solution": "function fizzBuzzOne(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}"
+      "solution": "function fizzyDrink(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}"
     },
     {
       "id": "beginner-09",
-      "title": "Celsius to Fahrenheit",
+      "title": "Oven Conversion",
       "topic": "math",
-      "prompt": "Convert the temperature c from Celsius to Fahrenheit. The formula is F = C × 9/5 + 32.",
-      "functionName": "celsiusToFahrenheit",
-      "starter": "function celsiusToFahrenheit(c) {\n  // your code here\n}",
+      "prompt": "The recipe is American and your oven is not. Convert c degrees Celsius to Fahrenheit using F = C × 9/5 + 32.",
+      "functionName": "ovenToFahrenheit",
+      "starter": "function ovenToFahrenheit(c) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -338,15 +338,15 @@
         }
       ],
       "hint": "This one is a single line of math. No if needed.",
-      "solution": "function celsiusToFahrenheit(c) {\n  return c * 9 / 5 + 32;\n}"
+      "solution": "function ovenToFahrenheit(c) {\n  return c * 9 / 5 + 32;\n}"
     },
     {
       "id": "beginner-10",
-      "title": "Sum to N",
+      "title": "Pancake Plates",
       "topic": "for loop",
-      "prompt": "Return the sum of all whole numbers from 1 to n. If n is 0, return 0.",
-      "functionName": "sumToN",
-      "starter": "function sumToN(n) {\n  // your code here\n}",
+      "prompt": "The chef lines up n plates: plate 1 gets 1 pancake, plate 2 gets 2, and so on up to plate n. Return the total number of pancakes. (0 plates means 0 pancakes, sadly.)",
+      "functionName": "totalPancakes",
+      "starter": "function totalPancakes(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -374,15 +374,15 @@
         }
       ],
       "hint": "Start a total at 0 and add i to it on every loop.",
-      "solution": "function sumToN(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}"
+      "solution": "function totalPancakes(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}"
     },
     {
       "id": "beginner-11",
-      "title": "Countdown",
+      "title": "Microwave Countdown",
       "topic": "for loop",
-      "prompt": "Return an array counting down from n to 1. For example, 3 gives [3, 2, 1].",
-      "functionName": "countdown",
-      "starter": "function countdown(n) {\n  // your code here\n}",
+      "prompt": "The microwave counts down from n seconds. Return an array counting down from n to 1. For example, 3 gives [3, 2, 1]. Ding!",
+      "functionName": "microwaveCountdown",
+      "starter": "function microwaveCountdown(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -416,15 +416,15 @@
         }
       ],
       "hint": "Loop with i-- and push each number into an array.",
-      "solution": "function countdown(n) {\n  const result = [];\n  for (let i = n; i >= 1; i--) {\n    result.push(i);\n  }\n  return result;\n}"
+      "solution": "function microwaveCountdown(n) {\n  const result = [];\n  for (let i = n; i >= 1; i--) {\n    result.push(i);\n  }\n  return result;\n}"
     },
     {
       "id": "beginner-12",
-      "title": "Factorial",
+      "title": "Topping Arrangements",
       "topic": "for loop",
-      "prompt": "Return n! (n factorial): 1 × 2 × 3 × ... × n. By definition, 0! is 1.",
-      "functionName": "factorial",
-      "starter": "function factorial(n) {\n  // your code here\n}",
+      "prompt": "A pizza with n different toppings can stack them in n! (n factorial) orders: 1 × 2 × 3 × ... × n. Return n!. By definition 0! is 1 (a plain pizza has exactly one way to be plain).",
+      "functionName": "toppingArrangements",
+      "starter": "function toppingArrangements(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -452,15 +452,15 @@
         }
       ],
       "hint": "Like sum-to-n, but start at 1 and multiply instead of add.",
-      "solution": "function factorial(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) {\n    result *= i;\n  }\n  return result;\n}"
+      "solution": "function toppingArrangements(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) {\n    result *= i;\n  }\n  return result;\n}"
     },
     {
       "id": "beginner-13",
-      "title": "Times Table",
+      "title": "Egg Cartons",
       "topic": "for loop",
-      "prompt": "Return an array of the first 5 multiples of n. For example, 2 gives [2, 4, 6, 8, 10].",
-      "functionName": "timesTable",
-      "starter": "function timesTable(n) {\n  // your code here\n}",
+      "prompt": "Each carton holds n eggs. Return an array of how many eggs are in 1, 2, 3, 4 and 5 cartons. For example, 2 gives [2, 4, 6, 8, 10].",
+      "functionName": "eggCartons",
+      "starter": "function eggCartons(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -500,15 +500,15 @@
         }
       ],
       "hint": "Loop i from 1 to 5 and push n * i.",
-      "solution": "function timesTable(n) {\n  const result = [];\n  for (let i = 1; i <= 5; i++) {\n    result.push(n * i);\n  }\n  return result;\n}"
+      "solution": "function eggCartons(n) {\n  const result = [];\n  for (let i = 1; i <= 5; i++) {\n    result.push(n * i);\n  }\n  return result;\n}"
     },
     {
       "id": "beginner-14",
-      "title": "Sum an Array",
+      "title": "The Grocery Bill",
       "topic": "loops + arrays",
-      "prompt": "Return the sum of all numbers in the array arr. An empty array sums to 0.",
-      "functionName": "sumArray",
-      "starter": "function sumArray(arr) {\n  // your code here\n}",
+      "prompt": "The cashier hands you a list of prices arr. Return the total. An empty basket costs 0.",
+      "functionName": "groceryBill",
+      "starter": "function groceryBill(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -545,15 +545,15 @@
         }
       ],
       "hint": "for...of loops let you go through each item directly.",
-      "solution": "function sumArray(arr) {\n  let total = 0;\n  for (const num of arr) {\n    total += num;\n  }\n  return total;\n}"
+      "solution": "function groceryBill(arr) {\n  let total = 0;\n  for (const num of arr) {\n    total += num;\n  }\n  return total;\n}"
     },
     {
       "id": "beginner-15",
-      "title": "Biggest in Array",
+      "title": "Spiciest Pepper",
       "topic": "loops + arrays",
-      "prompt": "Return the largest number in the array arr. The array always has at least one number.",
-      "functionName": "maxInArray",
-      "starter": "function maxInArray(arr) {\n  // your code here\n}",
+      "prompt": "Each number in arr is a pepper's spice level. Return the spiciest (largest) one so you know which to avoid. There's always at least one pepper.",
+      "functionName": "spiciestPepper",
+      "starter": "function spiciestPepper(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -585,15 +585,15 @@
         }
       ],
       "hint": "Start with the first item as your 'biggest so far', then compare the rest.",
-      "solution": "function maxInArray(arr) {\n  let biggest = arr[0];\n  for (const num of arr) {\n    if (num > biggest) {\n      biggest = num;\n    }\n  }\n  return biggest;\n}"
+      "solution": "function spiciestPepper(arr) {\n  let biggest = arr[0];\n  for (const num of arr) {\n    if (num > biggest) {\n      biggest = num;\n    }\n  }\n  return biggest;\n}"
     },
     {
       "id": "beginner-16",
-      "title": "Count the Evens",
+      "title": "Shareable Cookie Jars",
       "topic": "loops + arrays",
-      "prompt": "Return how many even numbers are in the array arr.",
-      "functionName": "countEvens",
-      "starter": "function countEvens(arr) {\n  // your code here\n}",
+      "prompt": "Each number in arr is how many cookies are in a jar. Return how many jars have an even number of cookies, so they can be shared fairly between two people.",
+      "functionName": "shareableJars",
+      "starter": "function shareableJars(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -633,15 +633,15 @@
         }
       ],
       "hint": "Loop, check with % 2, and keep a counter.",
-      "solution": "function countEvens(arr) {\n  let count = 0;\n  for (const num of arr) {\n    if (num % 2 === 0) count++;\n  }\n  return count;\n}"
+      "solution": "function shareableJars(arr) {\n  let count = 0;\n  for (const num of arr) {\n    if (num % 2 === 0) count++;\n  }\n  return count;\n}"
     },
     {
       "id": "beginner-17",
-      "title": "Count Vowels",
+      "title": "Vowel Noodles",
       "topic": "loops + strings",
-      "prompt": "Return how many vowels (a, e, i, o, u) are in the string str, ignoring case.",
-      "functionName": "countVowels",
-      "starter": "function countVowels(str) {\n  // your code here\n}",
+      "prompt": "Your noodle soup spells out str. Count how many vowels (a, e, i, o, u) are floating in it, ignoring case.",
+      "functionName": "vowelNoodles",
+      "starter": "function vowelNoodles(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -669,15 +669,15 @@
         }
       ],
       "hint": "Strings can be looped like arrays. \"aeiou\".includes(c) is handy.",
-      "solution": "function countVowels(str) {\n  let count = 0;\n  for (const c of str.toLowerCase()) {\n    if (\"aeiou\".includes(c)) count++;\n  }\n  return count;\n}"
+      "solution": "function vowelNoodles(str) {\n  let count = 0;\n  for (const c of str.toLowerCase()) {\n    if (\"aeiou\".includes(c)) count++;\n  }\n  return count;\n}"
     },
     {
       "id": "beginner-18",
-      "title": "Reverse a String",
+      "title": "Backwards Recipe",
       "topic": "loops + strings",
-      "prompt": "Return the string str reversed. Try it with a loop instead of built-in methods.",
-      "functionName": "reverseString",
-      "starter": "function reverseString(str) {\n  // your code here\n}",
+      "prompt": "A clumsy cook wrote the recipe name backwards. Return str reversed. Try it with a loop instead of built-in methods.",
+      "functionName": "backwardsRecipe",
+      "starter": "function backwardsRecipe(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -705,15 +705,15 @@
         }
       ],
       "hint": "Loop from the last index (str.length - 1) down to 0.",
-      "solution": "function reverseString(str) {\n  let result = \"\";\n  for (let i = str.length - 1; i >= 0; i--) {\n    result += str[i];\n  }\n  return result;\n}"
+      "solution": "function backwardsRecipe(str) {\n  let result = \"\";\n  for (let i = str.length - 1; i >= 0; i--) {\n    result += str[i];\n  }\n  return result;\n}"
     },
     {
       "id": "beginner-19",
-      "title": "Repeat It",
+      "title": "Repeat the Order",
       "topic": "while loop",
-      "prompt": "Return the string str repeated times times. For example, (\"ab\", 3) gives \"ababab\". Use a while loop.",
-      "functionName": "repeatString",
-      "starter": "function repeatString(str, times) {\n  // your code here\n}",
+      "prompt": "A customer shouts their order str and then says \"times times, please!\". Return str repeated times times. For example, (\"ab\", 3) gives \"ababab\". Use a while loop.",
+      "functionName": "repeatOrder",
+      "starter": "function repeatOrder(str, times) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -738,15 +738,15 @@
         }
       ],
       "hint": "Keep a counter and loop while it's less than times.",
-      "solution": "function repeatString(str, times) {\n  let result = \"\";\n  let count = 0;\n  while (count < times) {\n    result += str;\n    count++;\n  }\n  return result;\n}"
+      "solution": "function repeatOrder(str, times) {\n  let result = \"\";\n  let count = 0;\n  while (count < times) {\n    result += str;\n    count++;\n  }\n  return result;\n}"
     },
     {
       "id": "beginner-20",
-      "title": "Count the Digits",
+      "title": "Receipt Width",
       "topic": "do...while",
-      "prompt": "Return how many digits the non-negative whole number n has. 0 has 1 digit. Use a do...while loop.",
-      "functionName": "countDigits",
-      "starter": "function countDigits(n) {\n  // your code here\n}",
+      "prompt": "The receipt printer needs to know how wide the total n is. Return how many digits the non-negative whole number n has (0 has 1 digit). Use a do...while loop.",
+      "functionName": "receiptWidth",
+      "starter": "function receiptWidth(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -774,17 +774,427 @@
         }
       ],
       "hint": "Divide by 10 (and Math.floor) until the number hits 0. do...while makes sure 0 still counts once.",
-      "solution": "function countDigits(n) {\n  let count = 0;\n  do {\n    count++;\n    n = Math.floor(n / 10);\n  } while (n > 0);\n  return count;\n}"
+      "solution": "function receiptWidth(n) {\n  let count = 0;\n  do {\n    count++;\n    n = Math.floor(n / 10);\n  } while (n > 0);\n  return count;\n}"
+    },
+    {
+      "id": "beginner-21",
+      "title": "Meatball Pyramid",
+      "topic": "nested loops",
+      "prompt": "The chef demands a pyramid of meatballs for the window display. Return an array of strings, one per row, building a centered pyramid with rows rows. Each meatball is \"o\": row 1 has 1, row 2 has 3, row 3 has 5... Pad each row with spaces on the left so it's centered (no spaces on the right). For example, 3 gives [\"  o\", \" ooo\", \"ooooo\"].",
+      "functionName": "meatballPyramid",
+      "starter": "function meatballPyramid(rows) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            3
+          ],
+          "expected": [
+            "  o",
+            " ooo",
+            "ooooo"
+          ]
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": [
+            "o"
+          ]
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            4
+          ],
+          "expected": [
+            "   o",
+            "  ooo",
+            " ooooo",
+            "ooooooo"
+          ]
+        }
+      ],
+      "hint": "Row i (starting at 1) has (rows - i) spaces and (2 * i - 1) meatballs. .repeat() builds repeated text.",
+      "solution": "function meatballPyramid(rows) {\n  const pyramid = [];\n  for (let i = 1; i <= rows; i++) {\n    pyramid.push(\" \".repeat(rows - i) + \"o\".repeat(2 * i - 1));\n  }\n  return pyramid;\n}"
+    },
+    {
+      "id": "beginner-22",
+      "title": "Coffee Cup Size",
+      "topic": "if/else",
+      "prompt": "The barista refuses to learn cup sizes, so you have to do it. Given ml of coffee, return \"small\" for 250 or less, \"medium\" for 350 or less, and \"large\" for anything bigger.",
+      "functionName": "coffeeSize",
+      "starter": "function coffeeSize(ml) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            200
+          ],
+          "expected": "small"
+        },
+        {
+          "input": [
+            250
+          ],
+          "expected": "small"
+        },
+        {
+          "input": [
+            300
+          ],
+          "expected": "medium"
+        },
+        {
+          "input": [
+            350
+          ],
+          "expected": "medium"
+        },
+        {
+          "input": [
+            500
+          ],
+          "expected": "large"
+        }
+      ],
+      "hint": "Check the smallest size first. Watch the boundaries: 250 is still small.",
+      "solution": "function coffeeSize(ml) {\n  if (ml <= 250) return \"small\";\n  if (ml <= 350) return \"medium\";\n  return \"large\";\n}"
+    },
+    {
+      "id": "beginner-23",
+      "title": "Roast Chicken Timer",
+      "topic": "math",
+      "prompt": "Grandma's rule for roast chicken: 40 minutes per kilogram, plus 20 minutes of resting at the end. Given weightKg, return the total minutes.",
+      "functionName": "cookingTime",
+      "starter": "function cookingTime(weightKg) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            2
+          ],
+          "expected": 100
+        },
+        {
+          "input": [
+            0.5
+          ],
+          "expected": 40
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": 220
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": 60
+        }
+      ],
+      "hint": "One line of math: weight times something, plus something.",
+      "solution": "function cookingTime(weightKg) {\n  return weightKg * 40 + 20;\n}"
+    },
+    {
+      "id": "beginner-24",
+      "title": "Fruit Basket Count",
+      "topic": "loops + arrays",
+      "prompt": "Someone keeps stealing from the fruit basket. Given an array basket of fruit names, return how many times fruit appears in it.",
+      "functionName": "countFruit",
+      "starter": "function countFruit(basket, fruit) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "apple",
+              "banana",
+              "apple"
+            ],
+            "apple"
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            [],
+            "kiwi"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              "mango"
+            ],
+            "apple"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              "pear",
+              "pear",
+              "pear"
+            ],
+            "pear"
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "Loop through the basket and add 1 to a counter whenever the item matches.",
+      "solution": "function countFruit(basket, fruit) {\n  let count = 0;\n  for (const item of basket) {\n    if (item === fruit) count++;\n  }\n  return count;\n}"
+    },
+    {
+      "id": "beginner-25",
+      "title": "Double the Recipe",
+      "topic": "loops + arrays",
+      "prompt": "Surprise guests! Every ingredient amount needs to be doubled. Return a new array with each number in amounts multiplied by 2.",
+      "functionName": "doubleRecipe",
+      "starter": "function doubleRecipe(amounts) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "expected": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              0.5,
+              4
+            ]
+          ],
+          "expected": [
+            1,
+            8
+          ]
+        }
+      ],
+      "hint": "Make an empty array, loop through amounts, and push each one doubled.",
+      "solution": "function doubleRecipe(amounts) {\n  const doubled = [];\n  for (const amount of amounts) {\n    doubled.push(amount * 2);\n  }\n  return doubled;\n}"
+    },
+    {
+      "id": "beginner-26",
+      "title": "Preheating the Oven",
+      "topic": "while loop",
+      "prompt": "The oven starts at start degrees and heats up 10 degrees every minute. Return how many minutes until it reaches at least target degrees. If it's already hot enough, return 0. Use a while loop.",
+      "functionName": "preheatMinutes",
+      "starter": "function preheatMinutes(start, target) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            20,
+            180
+          ],
+          "expected": 16
+        },
+        {
+          "input": [
+            175,
+            180
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            200,
+            180
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            180,
+            180
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "While the temperature is below target: add 10 and count a minute.",
+      "solution": "function preheatMinutes(start, target) {\n  let temp = start;\n  let minutes = 0;\n  while (temp < target) {\n    temp += 10;\n    minutes++;\n  }\n  return minutes;\n}"
+    },
+    {
+      "id": "beginner-27",
+      "title": "How Many Cakes?",
+      "topic": "math",
+      "prompt": "Every guest at the party gets one slice, and each cake has slicesPerCake slices. Given people, return how many whole cakes you need to bake. Nobody wants a fraction of a cake.",
+      "functionName": "cakesNeeded",
+      "starter": "function cakesNeeded(people, slicesPerCake) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            10,
+            8
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            8,
+            8
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            0,
+            8
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            17,
+            8
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "Divide, then round UP. Look up Math.ceil.",
+      "solution": "function cakesNeeded(people, slicesPerCake) {\n  return Math.ceil(people / slicesPerCake);\n}"
+    },
+    {
+      "id": "beginner-28",
+      "title": "Shout the Order",
+      "topic": "strings",
+      "prompt": "The kitchen is loud and the cooks are a bit deaf. Return order in all capital letters with a \"!\" at the end, so \"fries\" becomes \"FRIES!\".",
+      "functionName": "shoutOrder",
+      "starter": "function shoutOrder(order) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "fries"
+          ],
+          "expected": "FRIES!"
+        },
+        {
+          "input": [
+            "iced tea"
+          ],
+          "expected": "ICED TEA!"
+        },
+        {
+          "input": [
+            ""
+          ],
+          "expected": "!"
+        }
+      ],
+      "hint": ".toUpperCase() plus a little string joining.",
+      "solution": "function shoutOrder(order) {\n  return order.toUpperCase() + \"!\";\n}"
+    },
+    {
+      "id": "beginner-29",
+      "title": "Rinsing the Rice",
+      "topic": "do...while",
+      "prompt": "Rice must be rinsed at least once, no matter what. Each rinse halves its dirtiness (rounded down). Starting from dirtiness, keep rinsing until it reaches 0 and return how many rinses it took. Use a do...while loop.",
+      "functionName": "rinseCount",
+      "starter": "function rinseCount(dirtiness) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            0
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            1
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            8
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            5
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "do { rinse and count } while (still dirty). Math.floor rounds down.",
+      "solution": "function rinseCount(dirtiness) {\n  let rinses = 0;\n  do {\n    dirtiness = Math.floor(dirtiness / 2);\n    rinses++;\n  } while (dirtiness > 0);\n  return rinses;\n}"
+    },
+    {
+      "id": "beginner-30",
+      "title": "Seating the Guests",
+      "topic": "while loop",
+      "prompt": "Every table seats 4 guests, and the host fills each table completely before starting the next. Given guests, return an array of how many people sit at each table. For example, 10 gives [4, 4, 2].",
+      "functionName": "seatGuests",
+      "starter": "function seatGuests(guests) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            10
+          ],
+          "expected": [
+            4,
+            4,
+            2
+          ]
+        },
+        {
+          "input": [
+            8
+          ],
+          "expected": [
+            4,
+            4
+          ]
+        },
+        {
+          "input": [
+            0
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            3
+          ],
+          "expected": [
+            3
+          ]
+        }
+      ],
+      "hint": "While there are guests left, seat 4 (or however many remain if fewer than 4).",
+      "solution": "function seatGuests(guests) {\n  const tables = [];\n  while (guests > 0) {\n    const seated = Math.min(4, guests);\n    tables.push(seated);\n    guests -= seated;\n  }\n  return tables;\n}"
     }
   ],
   "intermediate": [
     {
       "id": "intermediate-01",
-      "title": "FizzBuzz",
+      "title": "Soda Bar Rush",
       "topic": "loops + conditions",
-      "prompt": "Return an array from 1 to n where multiples of 3 are \"Fizz\", multiples of 5 are \"Buzz\", multiples of both are \"FizzBuzz\", and other numbers stay as numbers.",
-      "functionName": "fizzBuzz",
-      "starter": "function fizzBuzz(n) {\n  // your code here\n}",
+      "prompt": "Rush hour at the soda bar! For orders 1 to n, return an array where multiples of 3 are \"Fizz\", multiples of 5 are \"Buzz\", multiples of both are \"FizzBuzz\", and every other order stays a number.",
+      "functionName": "sodaBarRush",
+      "starter": "function sodaBarRush(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -830,15 +1240,15 @@
         }
       ],
       "hint": "Loop 1 to n and push either a word or the number.",
-      "solution": "function fizzBuzz(n) {\n  const result = [];\n  for (let i = 1; i <= n; i++) {\n    if (i % 15 === 0) result.push(\"FizzBuzz\");\n    else if (i % 3 === 0) result.push(\"Fizz\");\n    else if (i % 5 === 0) result.push(\"Buzz\");\n    else result.push(i);\n  }\n  return result;\n}"
+      "solution": "function sodaBarRush(n) {\n  const result = [];\n  for (let i = 1; i <= n; i++) {\n    if (i % 15 === 0) result.push(\"FizzBuzz\");\n    else if (i % 3 === 0) result.push(\"Fizz\");\n    else if (i % 5 === 0) result.push(\"Buzz\");\n    else result.push(i);\n  }\n  return result;\n}"
     },
     {
       "id": "intermediate-02",
-      "title": "Palindrome Check",
+      "title": "Tacocat",
       "topic": "strings",
-      "prompt": "Return true if str reads the same forwards and backwards, ignoring case and anything that isn't a letter or number.",
-      "functionName": "isPalindrome",
-      "starter": "function isPalindrome(str) {\n  // your code here\n}",
+      "prompt": "\"Tacocat\" reads the same backwards, and the chef thinks that's very lucky. Return true if str is a palindrome, ignoring case and anything that isn't a letter or number.",
+      "functionName": "isTacocat",
+      "starter": "function isTacocat(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -866,15 +1276,15 @@
         }
       ],
       "hint": "Clean the string first (lowercase, keep only a-z and 0-9), then compare it to its reverse.",
-      "solution": "function isPalindrome(str) {\n  const clean = str.toLowerCase().replace(/[^a-z0-9]/g, \"\");\n  return clean === clean.split(\"\").reverse().join(\"\");\n}"
+      "solution": "function isTacocat(str) {\n  const clean = str.toLowerCase().replace(/[^a-z0-9]/g, \"\");\n  return clean === clean.split(\"\").reverse().join(\"\");\n}"
     },
     {
       "id": "intermediate-03",
-      "title": "Word Counter",
+      "title": "Menu Word Count",
       "topic": "strings",
-      "prompt": "Return how many words are in str. Words are separated by one or more spaces, and extra spaces at the start or end don't count.",
-      "functionName": "countWords",
-      "starter": "function countWords(str) {\n  // your code here\n}",
+      "prompt": "The menu printer charges per word. Return how many words are in str. Words are separated by one or more spaces, and extra spaces at the edges don't count.",
+      "functionName": "menuWordCount",
+      "starter": "function menuWordCount(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -902,15 +1312,15 @@
         }
       ],
       "hint": ".trim() removes edge spaces. Watch out: splitting an empty string still gives one item.",
-      "solution": "function countWords(str) {\n  const trimmed = str.trim();\n  if (trimmed === \"\") return 0;\n  return trimmed.split(/\\s+/).length;\n}"
+      "solution": "function menuWordCount(str) {\n  const trimmed = str.trim();\n  if (trimmed === \"\") return 0;\n  return trimmed.split(/\\s+/).length;\n}"
     },
     {
       "id": "intermediate-04",
-      "title": "Capitalize Words",
+      "title": "Fancy Menu Titles",
       "topic": "strings",
-      "prompt": "Return str with the first letter of every word capitalized. Words are separated by single spaces.",
-      "functionName": "capitalizeWords",
-      "starter": "function capitalizeWords(str) {\n  // your code here\n}",
+      "prompt": "Fancy restaurants capitalize everything. Return str with the first letter of every word capitalized. Words are separated by single spaces.",
+      "functionName": "fancyMenuTitle",
+      "starter": "function fancyMenuTitle(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -938,15 +1348,15 @@
         }
       ],
       "hint": "Split into words, fix each one, join them back.",
-      "solution": "function capitalizeWords(str) {\n  return str\n    .split(\" \")\n    .map((word) => (word ? word[0].toUpperCase() + word.slice(1) : word))\n    .join(\" \");\n}"
+      "solution": "function fancyMenuTitle(str) {\n  return str\n    .split(\" \")\n    .map((word) => (word ? word[0].toUpperCase() + word.slice(1) : word))\n    .join(\" \");\n}"
     },
     {
       "id": "intermediate-05",
-      "title": "Reverse the Words",
+      "title": "Upside-Down Order",
       "topic": "strings",
-      "prompt": "Return str with the order of its words reversed (the letters inside each word stay the same).",
-      "functionName": "reverseWords",
-      "starter": "function reverseWords(str) {\n  // your code here\n}",
+      "prompt": "The waiter read the order slip upside down. Return str with the order of its words reversed (the letters inside each word stay the same).",
+      "functionName": "upsideDownOrder",
+      "starter": "function upsideDownOrder(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -968,15 +1378,15 @@
         }
       ],
       "hint": "split, reverse, join.",
-      "solution": "function reverseWords(str) {\n  return str.split(\" \").reverse().join(\" \");\n}"
+      "solution": "function upsideDownOrder(str) {\n  return str.split(\" \").reverse().join(\" \");\n}"
     },
     {
       "id": "intermediate-06",
-      "title": "Longest Word",
+      "title": "Longest Dish Name",
       "topic": "strings",
-      "prompt": "Return the longest word in str (words are separated by spaces). If there's a tie, return the one that appears first.",
-      "functionName": "longestWord",
-      "starter": "function longestWord(str) {\n  // your code here\n}",
+      "prompt": "The menu designer needs the longest word in str to size the font. Return it (words are separated by spaces). If there's a tie, return the one that appears first.",
+      "functionName": "longestDishName",
+      "starter": "function longestDishName(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -998,15 +1408,15 @@
         }
       ],
       "hint": "Only replace your 'longest so far' when a word is strictly longer.",
-      "solution": "function longestWord(str) {\n  let longest = \"\";\n  for (const word of str.split(\" \")) {\n    if (word.length > longest.length) longest = word;\n  }\n  return longest;\n}"
+      "solution": "function longestDishName(str) {\n  let longest = \"\";\n  for (const word of str.split(\" \")) {\n    if (word.length > longest.length) longest = word;\n  }\n  return longest;\n}"
     },
     {
       "id": "intermediate-07",
-      "title": "Prime Check",
+      "title": "Uncuttable Pizza",
       "topic": "loops + conditions",
-      "prompt": "Return true if n is a prime number (only divisible by 1 and itself). Numbers below 2 are not prime.",
-      "functionName": "isPrime",
-      "starter": "function isPrime(n) {\n  // your code here\n}",
+      "prompt": "A prime-sized pizza can't be shared out in equal groups (only 1 or n at a time). Return true if n is prime. Numbers below 2 are not prime.",
+      "functionName": "isPrimePizza",
+      "starter": "function isPrimePizza(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1040,15 +1450,15 @@
         }
       ],
       "hint": "You only need to test divisors up to the square root of n.",
-      "solution": "function isPrime(n) {\n  if (n < 2) return false;\n  for (let i = 2; i * i <= n; i++) {\n    if (n % i === 0) return false;\n  }\n  return true;\n}"
+      "solution": "function isPrimePizza(n) {\n  if (n < 2) return false;\n  for (let i = 2; i * i <= n; i++) {\n    if (n % i === 0) return false;\n  }\n  return true;\n}"
     },
     {
       "id": "intermediate-08",
-      "title": "Primes Up To N",
+      "title": "Prime Pizza Sizes",
       "topic": "loops + conditions",
-      "prompt": "Return an array of all prime numbers from 2 up to and including n.",
-      "functionName": "primesUpTo",
-      "starter": "function primesUpTo(n) {\n  // your code here\n}",
+      "prompt": "The pizzeria only sells prime-sized pizzas. Return an array of every prime number from 2 up to and including n.",
+      "functionName": "primePizzaSizes",
+      "starter": "function primePizzaSizes(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1092,15 +1502,15 @@
         }
       ],
       "hint": "Loop through the numbers and reuse your prime-check logic on each one.",
-      "solution": "function primesUpTo(n) {\n  const primes = [];\n  for (let num = 2; num <= n; num++) {\n    let prime = true;\n    for (let i = 2; i * i <= num; i++) {\n      if (num % i === 0) {\n        prime = false;\n        break;\n      }\n    }\n    if (prime) primes.push(num);\n  }\n  return primes;\n}"
+      "solution": "function primePizzaSizes(n) {\n  const primes = [];\n  for (let num = 2; num <= n; num++) {\n    let prime = true;\n    for (let i = 2; i * i <= num; i++) {\n      if (num % i === 0) {\n        prime = false;\n        break;\n      }\n    }\n    if (prime) primes.push(num);\n  }\n  return primes;\n}"
     },
     {
       "id": "intermediate-09",
-      "title": "Remove Duplicates",
+      "title": "Double-Printed Orders",
       "topic": "arrays",
-      "prompt": "Return a new array with duplicates removed from arr, keeping the first appearance of each value in its original order.",
-      "functionName": "removeDuplicates",
-      "starter": "function removeDuplicates(arr) {\n  // your code here\n}",
+      "prompt": "The ticket printer glitched and printed some orders twice. Return a new array without duplicates from arr, keeping the first appearance of each in its original order.",
+      "functionName": "removeDoubleOrders",
+      "starter": "function removeDoubleOrders(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1139,15 +1549,15 @@
         }
       ],
       "hint": "Check .includes() on your result array before pushing, or look up Set.",
-      "solution": "function removeDuplicates(arr) {\n  const result = [];\n  for (const item of arr) {\n    if (!result.includes(item)) result.push(item);\n  }\n  return result;\n}"
+      "solution": "function removeDoubleOrders(arr) {\n  const result = [];\n  for (const item of arr) {\n    if (!result.includes(item)) result.push(item);\n  }\n  return result;\n}"
     },
     {
       "id": "intermediate-10",
-      "title": "Second Largest",
+      "title": "Silver Medal Burger",
       "topic": "arrays",
-      "prompt": "Return the second largest distinct number in arr. If there isn't one (like when all numbers are the same), return null.",
-      "functionName": "secondLargest",
-      "starter": "function secondLargest(arr) {\n  // your code here\n}",
+      "prompt": "At the burger contest, arr holds the judges' scores. Return the second highest distinct score. If there isn't one (everyone tied), return null.",
+      "functionName": "silverMedalBurger",
+      "starter": "function silverMedalBurger(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1192,15 +1602,15 @@
         }
       ],
       "hint": "Track two variables: largest and second. Duplicates of the largest shouldn't count.",
-      "solution": "function secondLargest(arr) {\n  let first = -Infinity;\n  let second = -Infinity;\n  for (const n of arr) {\n    if (n > first) {\n      second = first;\n      first = n;\n    } else if (n < first && n > second) {\n      second = n;\n    }\n  }\n  return second === -Infinity ? null : second;\n}"
+      "solution": "function silverMedalBurger(arr) {\n  let first = -Infinity;\n  let second = -Infinity;\n  for (const n of arr) {\n    if (n > first) {\n      second = first;\n      first = n;\n    } else if (n < first && n > second) {\n      second = n;\n    }\n  }\n  return second === -Infinity ? null : second;\n}"
     },
     {
       "id": "intermediate-11",
-      "title": "Character Count",
+      "title": "Letter Inventory",
       "topic": "objects",
-      "prompt": "Return an object counting how many times each character appears in str. For example, \"hello\" gives { h: 1, e: 1, l: 2, o: 1 }.",
-      "functionName": "charFrequency",
-      "starter": "function charFrequency(str) {\n  // your code here\n}",
+      "prompt": "The sign maker needs to buy letters to spell str. Return an object counting how many of each character it uses. For example, \"hello\" gives { h: 1, e: 1, l: 2, o: 1 }.",
+      "functionName": "letterInventory",
+      "starter": "function letterInventory(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1229,15 +1639,15 @@
         }
       ],
       "hint": "If the key exists, add 1. If not, set it to 1.",
-      "solution": "function charFrequency(str) {\n  const counts = {};\n  for (const c of str) {\n    counts[c] = (counts[c] || 0) + 1;\n  }\n  return counts;\n}"
+      "solution": "function letterInventory(str) {\n  const counts = {};\n  for (const c of str) {\n    counts[c] = (counts[c] || 0) + 1;\n  }\n  return counts;\n}"
     },
     {
       "id": "intermediate-12",
-      "title": "Anagram Check",
+      "title": "Scrambled Letters",
       "topic": "strings",
-      "prompt": "Return true if strings a and b are anagrams (same letters, same counts, any order), ignoring case.",
-      "functionName": "isAnagram",
-      "starter": "function isAnagram(a, b) {\n  // your code here\n}",
+      "prompt": "\"Listen\" and \"silent\" are scrambled versions of each other, like eggs. Return true if a and b are anagrams (same letters, same counts, any order), ignoring case.",
+      "functionName": "isScrambled",
+      "starter": "function isScrambled(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1269,15 +1679,15 @@
         }
       ],
       "hint": "Sorting the letters of both strings is the quickest way to compare.",
-      "solution": "function isAnagram(a, b) {\n  const sortLetters = (s) => s.toLowerCase().split(\"\").sort().join(\"\");\n  return sortLetters(a) === sortLetters(b);\n}"
+      "solution": "function isScrambled(a, b) {\n  const sortLetters = (s) => s.toLowerCase().split(\"\").sort().join(\"\");\n  return sortLetters(a) === sortLetters(b);\n}"
     },
     {
       "id": "intermediate-13",
-      "title": "Digit Sum",
+      "title": "Lucky Order Number",
       "topic": "loops + math",
-      "prompt": "Return the sum of the digits of the non-negative whole number n. For example, 1234 gives 10.",
-      "functionName": "digitSum",
-      "starter": "function digitSum(n) {\n  // your code here\n}",
+      "prompt": "The cafe gives a free cookie based on your order number's digits. Return the sum of the digits of the non-negative whole number n. For example, 1234 gives 10.",
+      "functionName": "luckyOrderSum",
+      "starter": "function luckyOrderSum(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1305,15 +1715,15 @@
         }
       ],
       "hint": "n % 10 gets the last digit; Math.floor(n / 10) removes it.",
-      "solution": "function digitSum(n) {\n  let sum = 0;\n  while (n > 0) {\n    sum += n % 10;\n    n = Math.floor(n / 10);\n  }\n  return sum;\n}"
+      "solution": "function luckyOrderSum(n) {\n  let sum = 0;\n  while (n > 0) {\n    sum += n % 10;\n    n = Math.floor(n / 10);\n  }\n  return sum;\n}"
     },
     {
       "id": "intermediate-14",
-      "title": "Find the Missing Number",
+      "title": "The Missing Ticket",
       "topic": "arrays + math",
-      "prompt": "arr contains every whole number from 1 to n exactly once, except one is missing (so arr has n - 1 numbers, in any order). Return the missing number.",
-      "functionName": "findMissing",
-      "starter": "function findMissing(arr) {\n  // your code here\n}",
+      "prompt": "Tables 1 to n all ordered, but one ticket fell behind the stove. arr has every number from 1 to n except one (in any order). Return the missing number.",
+      "functionName": "missingTicket",
+      "starter": "function missingTicket(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1360,15 +1770,15 @@
         }
       ],
       "hint": "The sum of 1..n is n * (n + 1) / 2. Compare it to the actual sum.",
-      "solution": "function findMissing(arr) {\n  const n = arr.length + 1;\n  let sum = 0;\n  for (const x of arr) sum += x;\n  return (n * (n + 1)) / 2 - sum;\n}"
+      "solution": "function missingTicket(arr) {\n  const n = arr.length + 1;\n  let sum = 0;\n  for (const x of arr) sum += x;\n  return (n * (n + 1)) / 2 - sum;\n}"
     },
     {
       "id": "intermediate-15",
-      "title": "Mini Bank Account",
+      "title": "Cafe Cash Drawer",
       "topic": "simple program",
-      "prompt": "Start with balance start and process each string in transactions, like \"deposit 50\" or \"withdraw 20\". A withdrawal bigger than the current balance is ignored. Return the final balance.",
-      "functionName": "bankBalance",
-      "starter": "function bankBalance(start, transactions) {\n  // your code here\n}",
+      "prompt": "The cash drawer starts with start coins. Process each string in transactions, like \"deposit 50\" or \"withdraw 20\". A withdrawal bigger than what's in the drawer is ignored. Return the final amount.",
+      "functionName": "cashDrawer",
+      "starter": "function cashDrawer(start, transactions) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1409,15 +1819,15 @@
         }
       ],
       "hint": "Split each transaction on the space to get the action and the amount (remember Number()).",
-      "solution": "function bankBalance(start, transactions) {\n  let balance = start;\n  for (const t of transactions) {\n    const [action, amountText] = t.split(\" \");\n    const amount = Number(amountText);\n    if (action === \"deposit\") balance += amount;\n    else if (action === \"withdraw\" && amount <= balance) balance -= amount;\n  }\n  return balance;\n}"
+      "solution": "function cashDrawer(start, transactions) {\n  let balance = start;\n  for (const t of transactions) {\n    const [action, amountText] = t.split(\" \");\n    const amount = Number(amountText);\n    if (action === \"deposit\") balance += amount;\n    else if (action === \"withdraw\" && amount <= balance) balance -= amount;\n  }\n  return balance;\n}"
     },
     {
       "id": "intermediate-16",
-      "title": "Grade Report",
+      "title": "Taste Test Results",
       "topic": "simple program",
-      "prompt": "Given an array of scores, return an object { average, highest, lowest }. Round the average to 1 decimal place.",
-      "functionName": "gradeReport",
-      "starter": "function gradeReport(scores) {\n  // your code here\n}",
+      "prompt": "The judges just tasted your soup. Given an array of their scores, return { average, highest, lowest }, with the average rounded to 1 decimal place.",
+      "functionName": "tasteTestResults",
+      "starter": "function tasteTestResults(scores) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1474,15 +1884,15 @@
         }
       ],
       "hint": "Math.round(x * 10) / 10 rounds to one decimal.",
-      "solution": "function gradeReport(scores) {\n  let sum = 0;\n  let highest = scores[0];\n  let lowest = scores[0];\n  for (const s of scores) {\n    sum += s;\n    if (s > highest) highest = s;\n    if (s < lowest) lowest = s;\n  }\n  return { average: Math.round((sum / scores.length) * 10) / 10, highest, lowest };\n}"
+      "solution": "function tasteTestResults(scores) {\n  let sum = 0;\n  let highest = scores[0];\n  let lowest = scores[0];\n  for (const s of scores) {\n    sum += s;\n    if (s > highest) highest = s;\n    if (s < lowest) lowest = s;\n  }\n  return { average: Math.round((sum / scores.length) * 10) / 10, highest, lowest };\n}"
     },
     {
       "id": "intermediate-17",
-      "title": "Chunk an Array",
+      "title": "Packing Lunchboxes",
       "topic": "arrays",
-      "prompt": "Split arr into smaller arrays of length size. The last chunk can be shorter. For example, ([1,2,3,4,5], 2) gives [[1,2],[3,4],[5]].",
-      "functionName": "chunkArray",
-      "starter": "function chunkArray(arr, size) {\n  // your code here\n}",
+      "prompt": "Pack the items in arr into lunchboxes that hold size items each. The last box can be less full. For example, ([1,2,3,4,5], 2) gives [[1,2],[3,4],[5]].",
+      "functionName": "packLunchboxes",
+      "starter": "function packLunchboxes(arr, size) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1535,15 +1945,15 @@
         }
       ],
       "hint": "Loop i by size each step and use .slice(i, i + size).",
-      "solution": "function chunkArray(arr, size) {\n  const chunks = [];\n  for (let i = 0; i < arr.length; i += size) {\n    chunks.push(arr.slice(i, i + size));\n  }\n  return chunks;\n}"
+      "solution": "function packLunchboxes(arr, size) {\n  const chunks = [];\n  for (let i = 0; i < arr.length; i += size) {\n    chunks.push(arr.slice(i, i + size));\n  }\n  return chunks;\n}"
     },
     {
       "id": "intermediate-18",
-      "title": "Collatz Steps",
+      "title": "The Cursed Cookbook",
       "topic": "while loop",
-      "prompt": "Starting from n: if it's even, halve it; if it's odd, triple it and add 1. Repeat until you reach 1. Return how many steps it took.",
-      "functionName": "collatzSteps",
-      "starter": "function collatzSteps(n) {\n  // your code here\n}",
+      "prompt": "A cursed cookbook says: with an even number of eggs, use half of them; with an odd number, triple them and add 1. Repeat until you have exactly 1 egg. Starting from n, return how many steps it takes.",
+      "functionName": "cursedCookbookSteps",
+      "starter": "function cursedCookbookSteps(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1571,15 +1981,15 @@
         }
       ],
       "hint": "A while (n !== 1) loop with a step counter.",
-      "solution": "function collatzSteps(n) {\n  let steps = 0;\n  while (n !== 1) {\n    n = n % 2 === 0 ? n / 2 : 3 * n + 1;\n    steps++;\n  }\n  return steps;\n}"
+      "solution": "function cursedCookbookSteps(n) {\n  let steps = 0;\n  while (n !== 1) {\n    n = n % 2 === 0 ? n / 2 : 3 * n + 1;\n    steps++;\n  }\n  return steps;\n}"
     },
     {
       "id": "intermediate-19",
-      "title": "Caesar Cipher",
+      "title": "Grandma's Secret Code",
       "topic": "strings",
-      "prompt": "Shift every letter in str forward by shift places in the alphabet, wrapping z back to a. Keep uppercase/lowercase as they were, and leave non-letters unchanged.",
-      "functionName": "caesarShift",
-      "starter": "function caesarShift(str, shift) {\n  // your code here\n}",
+      "prompt": "Grandma encrypts her recipes by shifting every letter forward shift places in the alphabet (z wraps around to a). Encode str the same way, keep uppercase/lowercase as they were, and leave non-letters unchanged.",
+      "functionName": "grandmasCode",
+      "starter": "function grandmasCode(str, shift) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1604,15 +2014,15 @@
         }
       ],
       "hint": "charCodeAt and String.fromCharCode convert between letters and numbers. % 26 handles the wraparound.",
-      "solution": "function caesarShift(str, shift) {\n  let result = \"\";\n  for (const c of str) {\n    const code = c.charCodeAt(0);\n    if (code >= 97 && code <= 122) {\n      result += String.fromCharCode(((code - 97 + shift) % 26) + 97);\n    } else if (code >= 65 && code <= 90) {\n      result += String.fromCharCode(((code - 65 + shift) % 26) + 65);\n    } else {\n      result += c;\n    }\n  }\n  return result;\n}"
+      "solution": "function grandmasCode(str, shift) {\n  let result = \"\";\n  for (const c of str) {\n    const code = c.charCodeAt(0);\n    if (code >= 97 && code <= 122) {\n      result += String.fromCharCode(((code - 97 + shift) % 26) + 97);\n    } else if (code >= 65 && code <= 90) {\n      result += String.fromCharCode(((code - 65 + shift) % 26) + 65);\n    } else {\n      result += c;\n    }\n  }\n  return result;\n}"
     },
     {
       "id": "intermediate-20",
-      "title": "Multiples of 3 or 5",
+      "title": "Bakery Batches",
       "topic": "loops + conditions",
-      "prompt": "Return the sum of all numbers below n (not including n) that are multiples of 3 or 5.",
-      "functionName": "sumOfMultiples",
-      "starter": "function sumOfMultiples(n) {\n  // your code here\n}",
+      "prompt": "The bakery only bakes in batches of 3 or 5. Return the sum of every number below n (not including n) that's a multiple of 3 or 5.",
+      "functionName": "bakeryBatches",
+      "starter": "function bakeryBatches(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1634,17 +2044,537 @@
         }
       ],
       "hint": "Loop from 1 to n - 1 and use || in your condition.",
-      "solution": "function sumOfMultiples(n) {\n  let sum = 0;\n  for (let i = 1; i < n; i++) {\n    if (i % 3 === 0 || i % 5 === 0) sum += i;\n  }\n  return sum;\n}"
+      "solution": "function bakeryBatches(n) {\n  let sum = 0;\n  for (let i = 1; i < n; i++) {\n    if (i % 3 === 0 || i % 5 === 0) sum += i;\n  }\n  return sum;\n}"
+    },
+    {
+      "id": "intermediate-21",
+      "title": "Ringing Up the Order",
+      "topic": "objects + loops",
+      "prompt": "The cashier is new and doesn't know any prices. order is an array of dish names and menu is an object of prices, like { burger: 5, fries: 2 }. Return the order's total. Dishes that aren't on the menu are ignored (and the customer is gently judged).",
+      "functionName": "orderTotal",
+      "starter": "function orderTotal(order, menu) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "burger",
+              "fries",
+              "burger"
+            ],
+            {
+              "burger": 5,
+              "fries": 2
+            }
+          ],
+          "expected": 12
+        },
+        {
+          "input": [
+            [],
+            {
+              "burger": 5
+            }
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              "sushi"
+            ],
+            {
+              "burger": 5
+            }
+          ],
+          "expected": 0
+        }
+      ],
+      "hint": "Loop over the order and look up each dish with menu[dish]. Check it exists first.",
+      "solution": "function orderTotal(order, menu) {\n  let total = 0;\n  for (const dish of order) {\n    if (menu[dish] !== undefined) total += menu[dish];\n  }\n  return total;\n}"
+    },
+    {
+      "id": "intermediate-22",
+      "title": "The Vegan Menu",
+      "topic": "arrays + objects",
+      "prompt": "A vegan food critic just walked in, and the kitchen is panicking. dishes is an array of { name, vegan }. Return an array of the names of the vegan dishes, in their original order.",
+      "functionName": "veganDishes",
+      "starter": "function veganDishes(dishes) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "tofu bowl",
+                "vegan": true
+              },
+              {
+                "name": "steak",
+                "vegan": false
+              },
+              {
+                "name": "salad",
+                "vegan": true
+              }
+            ]
+          ],
+          "expected": [
+            "tofu bowl",
+            "salad"
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "burger",
+                "vegan": false
+              }
+            ]
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Loop, check dish.vegan, push dish.name. (Or look up .filter and .map.)",
+      "solution": "function veganDishes(dishes) {\n  const names = [];\n  for (const dish of dishes) {\n    if (dish.vegan) names.push(dish.name);\n  }\n  return names;\n}"
+    },
+    {
+      "id": "intermediate-23",
+      "title": "The Shopping List",
+      "topic": "arrays",
+      "prompt": "You're halfway through a recipe and realize you're missing things. Return the ingredients in recipe that aren't in pantry, in recipe order.",
+      "functionName": "shoppingList",
+      "starter": "function shoppingList(recipe, pantry) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "egg",
+              "flour",
+              "milk"
+            ],
+            [
+              "milk"
+            ]
+          ],
+          "expected": [
+            "egg",
+            "flour"
+          ]
+        },
+        {
+          "input": [
+            [
+              "salt"
+            ],
+            [
+              "salt",
+              "pepper"
+            ]
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [],
+            [
+              "rice"
+            ]
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "For each ingredient, check pantry.includes(...).",
+      "solution": "function shoppingList(recipe, pantry) {\n  const missing = [];\n  for (const item of recipe) {\n    if (!pantry.includes(item)) missing.push(item);\n  }\n  return missing;\n}"
+    },
+    {
+      "id": "intermediate-24",
+      "title": "Hot Sauce Labels",
+      "topic": "loops + conditions",
+      "prompt": "The hot sauce shelf needs labels. For each spice level in levels (1 to 10), label 1–3 as \"mild\", 4–7 as \"medium\", and 8–10 as \"hot\". Return the array of labels.",
+      "functionName": "sauceLabels",
+      "starter": "function sauceLabels(levels) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              5,
+              9
+            ]
+          ],
+          "expected": [
+            "mild",
+            "medium",
+            "hot"
+          ]
+        },
+        {
+          "input": [
+            [
+              3,
+              4,
+              7,
+              8
+            ]
+          ],
+          "expected": [
+            "mild",
+            "medium",
+            "medium",
+            "hot"
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Loop through levels and use if/else if/else for each one.",
+      "solution": "function sauceLabels(levels) {\n  const labels = [];\n  for (const level of levels) {\n    if (level <= 3) labels.push(\"mild\");\n    else if (level <= 7) labels.push(\"medium\");\n    else labels.push(\"hot\");\n  }\n  return labels;\n}"
+    },
+    {
+      "id": "intermediate-25",
+      "title": "Printing the Receipt",
+      "topic": "strings + formatting",
+      "prompt": "The receipt printer only prints lines exactly 20 characters wide. For each { name, price } in items, build a line: the name, then dots, then the price with 2 decimals, so it's exactly 20 characters. { name: \"coffee\", price: 3.5 } becomes \"coffee..........3.50\". Return the array of lines.",
+      "functionName": "receiptLines",
+      "starter": "function receiptLines(items) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "coffee",
+                "price": 3.5
+              }
+            ]
+          ],
+          "expected": [
+            "coffee..........3.50"
+          ]
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "tea",
+                "price": 2
+              },
+              {
+                "name": "cake",
+                "price": 12.25
+              }
+            ]
+          ],
+          "expected": [
+            "tea.............2.00",
+            "cake...........12.25"
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "price.toFixed(2) gives \"3.50\". Then the dots needed = 20 - name length - price length.",
+      "solution": "function receiptLines(items) {\n  const lines = [];\n  for (const item of items) {\n    const price = item.price.toFixed(2);\n    const dots = \".\".repeat(20 - item.name.length - price.length);\n    lines.push(item.name + dots + price);\n  }\n  return lines;\n}"
+    },
+    {
+      "id": "intermediate-26",
+      "title": "Sharing the Leftovers",
+      "topic": "math + objects",
+      "prompt": "There are portions of leftover lasagna and guests hungry people. Everyone gets the same number of whole portions, as many as possible, and the rest stays in the fridge. Return { each, left }. (guests is always at least 1.)",
+      "functionName": "shareLeftovers",
+      "starter": "function shareLeftovers(portions, guests) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            10,
+            3
+          ],
+          "expected": {
+            "each": 3,
+            "left": 1
+          }
+        },
+        {
+          "input": [
+            6,
+            6
+          ],
+          "expected": {
+            "each": 1,
+            "left": 0
+          }
+        },
+        {
+          "input": [
+            2,
+            5
+          ],
+          "expected": {
+            "each": 0,
+            "left": 2
+          }
+        }
+      ],
+      "hint": "Math.floor for how many each person gets, % for the remainder.",
+      "solution": "function shareLeftovers(portions, guests) {\n  return { each: Math.floor(portions / guests), left: portions % guests };\n}"
+    },
+    {
+      "id": "intermediate-27",
+      "title": "The Busiest Hour",
+      "topic": "objects + strings",
+      "prompt": "The manager wants to know when to schedule more cooks. orders is an array of times like \"12:05\". Return the hour (as a number) with the most orders. If hours tie, return the earliest one.",
+      "functionName": "busiestHour",
+      "starter": "function busiestHour(orders) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "12:05",
+              "12:30",
+              "13:00"
+            ]
+          ],
+          "expected": 12
+        },
+        {
+          "input": [
+            [
+              "09:00",
+              "18:00"
+            ]
+          ],
+          "expected": 9
+        },
+        {
+          "input": [
+            [
+              "18:10",
+              "18:50",
+              "07:00",
+              "07:30",
+              "07:45"
+            ]
+          ],
+          "expected": 7
+        }
+      ],
+      "hint": "Count orders per hour in an object, using Number(time.slice(0, 2)) as the key. Then find the best count.",
+      "solution": "function busiestHour(orders) {\n  const counts = {};\n  for (const time of orders) {\n    const hour = Number(time.slice(0, 2));\n    counts[hour] = (counts[hour] || 0) + 1;\n  }\n  let best = null;\n  for (const hourText in counts) {\n    const hour = Number(hourText);\n    if (best === null || counts[hour] > counts[best] || (counts[hour] === counts[best] && hour < best)) {\n      best = hour;\n    }\n  }\n  return best;\n}"
+    },
+    {
+      "id": "intermediate-28",
+      "title": "Merging Ticket Stacks",
+      "topic": "two pointers",
+      "prompt": "Two waiters each hold a stack of order tickets sorted from lowest to highest number. Merge a and b into one sorted array without using .sort(), so the kitchen can work through them in order.",
+      "functionName": "mergeTickets",
+      "starter": "function mergeTickets(a, b) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              2,
+              3,
+              9
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "input": [
+            [],
+            [
+              5
+            ]
+          ],
+          "expected": [
+            5
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "expected": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "input": [
+            [
+              2,
+              8
+            ],
+            []
+          ],
+          "expected": [
+            2,
+            8
+          ]
+        }
+      ],
+      "hint": "Keep one index for each array. Repeatedly take the smaller front ticket, then add whatever's left over.",
+      "solution": "function mergeTickets(a, b) {\n  const merged = [];\n  let i = 0;\n  let j = 0;\n  while (i < a.length && j < b.length) {\n    if (a[i] <= b[j]) merged.push(a[i++]);\n    else merged.push(b[j++]);\n  }\n  while (i < a.length) merged.push(a[i++]);\n  while (j < b.length) merged.push(b[j++]);\n  return merged;\n}"
+    },
+    {
+      "id": "intermediate-29",
+      "title": "Is It a Sandwich?",
+      "topic": "arrays + conditions",
+      "prompt": "The great sandwich debate. layers is an array of ingredients from bottom to top. It's a proper sandwich only if it has at least 3 layers, starts and ends with \"bread\", and has no \"bread\" anywhere in between. Return true or false.",
+      "functionName": "isSandwich",
+      "starter": "function isSandwich(layers) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "bread",
+              "ham",
+              "bread"
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            [
+              "bread",
+              "bread"
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            [
+              "ham",
+              "bread",
+              "ham"
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            [
+              "bread",
+              "ham",
+              "bread",
+              "cheese",
+              "bread"
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            [
+              "bread",
+              "ham",
+              "cheese",
+              "bread"
+            ]
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "Check the length, the first item, the last item, then loop over the middle ones.",
+      "solution": "function isSandwich(layers) {\n  if (layers.length < 3) return false;\n  if (layers[0] !== \"bread\" || layers[layers.length - 1] !== \"bread\") return false;\n  for (let i = 1; i < layers.length - 1; i++) {\n    if (layers[i] === \"bread\") return false;\n  }\n  return true;\n}"
+    },
+    {
+      "id": "intermediate-30",
+      "title": "The Priciest Meal",
+      "topic": "objects + loops",
+      "prompt": "The food budget is crying. meals is an object like { breakfast: [3, 2], lunch: [8] } where each array is the cost of everything eaten in that meal. Return the name of the meal with the highest total. If two tie, return the one that comes first.",
+      "functionName": "priciestMeal",
+      "starter": "function priciestMeal(meals) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "breakfast": [
+                3,
+                2
+              ],
+              "lunch": [
+                8
+              ],
+              "dinner": [
+                5,
+                4
+              ]
+            }
+          ],
+          "expected": "dinner"
+        },
+        {
+          "input": [
+            {
+              "snack": [
+                1
+              ]
+            }
+          ],
+          "expected": "snack"
+        },
+        {
+          "input": [
+            {
+              "lunch": [
+                5,
+                5
+              ],
+              "dinner": [
+                10
+              ]
+            }
+          ],
+          "expected": "lunch"
+        }
+      ],
+      "hint": "Loop over the keys with for...in, total each array, and keep track of the best so far.",
+      "solution": "function priciestMeal(meals) {\n  let bestMeal = null;\n  let bestTotal = -Infinity;\n  for (const meal in meals) {\n    let total = 0;\n    for (const cost of meals[meal]) total += cost;\n    if (total > bestTotal) {\n      bestTotal = total;\n      bestMeal = meal;\n    }\n  }\n  return bestMeal;\n}"
     }
   ],
   "challenging": [
     {
       "id": "challenging-01",
-      "title": "Password Checker",
+      "title": "Kitchen Wi-Fi Password",
       "topic": "validation",
-      "prompt": "Check password pw against four rules and return an array of the rules it fails, in this order: \"length\" (at least 8 characters), \"uppercase\", \"lowercase\", \"number\". A strong password returns [].",
-      "functionName": "checkPassword",
-      "starter": "function checkPassword(pw) {\n  // your code here\n}",
+      "prompt": "The kitchen Wi-Fi keeps getting hacked by the dishwasher. Check pw against four rules and return an array of the rules it fails, in this order: \"length\" (at least 8 characters), \"uppercase\", \"lowercase\", \"number\". A strong password returns [].",
+      "functionName": "checkWifiPassword",
+      "starter": "function checkWifiPassword(pw) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1683,15 +2613,15 @@
         }
       ],
       "hint": "Regex tests like /[A-Z]/.test(pw) make each rule one line.",
-      "solution": "function checkPassword(pw) {\n  const problems = [];\n  if (pw.length < 8) problems.push(\"length\");\n  if (!/[A-Z]/.test(pw)) problems.push(\"uppercase\");\n  if (!/[a-z]/.test(pw)) problems.push(\"lowercase\");\n  if (!/[0-9]/.test(pw)) problems.push(\"number\");\n  return problems;\n}"
+      "solution": "function checkWifiPassword(pw) {\n  const problems = [];\n  if (pw.length < 8) problems.push(\"length\");\n  if (!/[A-Z]/.test(pw)) problems.push(\"uppercase\");\n  if (!/[a-z]/.test(pw)) problems.push(\"lowercase\");\n  if (!/[0-9]/.test(pw)) problems.push(\"number\");\n  return problems;\n}"
     },
     {
       "id": "challenging-02",
-      "title": "Format Duration",
+      "title": "Slow Cooker Display",
       "topic": "formatting",
-      "prompt": "Turn a number of seconds into a readable string like \"1h 2m 5s\". Leave out any part that's zero. 0 seconds returns \"0s\".",
-      "functionName": "formatDuration",
-      "starter": "function formatDuration(seconds) {\n  // your code here\n}",
+      "prompt": "The slow cooker shows time in raw seconds, which helps nobody. Turn seconds into a readable string like \"1h 2m 5s\", leaving out any part that's zero. 0 seconds returns \"0s\".",
+      "functionName": "slowCookerDisplay",
+      "starter": "function slowCookerDisplay(seconds) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1731,15 +2661,15 @@
         }
       ],
       "hint": "Get hours with Math.floor(s / 3600), then work with what's left using %.",
-      "solution": "function formatDuration(seconds) {\n  if (seconds === 0) return \"0s\";\n  const h = Math.floor(seconds / 3600);\n  const m = Math.floor((seconds % 3600) / 60);\n  const s = seconds % 60;\n  const parts = [];\n  if (h) parts.push(h + \"h\");\n  if (m) parts.push(m + \"m\");\n  if (s) parts.push(s + \"s\");\n  return parts.join(\" \");\n}"
+      "solution": "function slowCookerDisplay(seconds) {\n  if (seconds === 0) return \"0s\";\n  const h = Math.floor(seconds / 3600);\n  const m = Math.floor((seconds % 3600) / 60);\n  const s = seconds % 60;\n  const parts = [];\n  if (h) parts.push(h + \"h\");\n  if (m) parts.push(m + \"m\");\n  if (s) parts.push(s + \"s\");\n  return parts.join(\" \");\n}"
     },
     {
       "id": "challenging-03",
-      "title": "Roman Numerals",
+      "title": "Roman Pizzeria",
       "topic": "conversion",
-      "prompt": "Convert the whole number n (1 to 3999) to a Roman numeral string. For example, 1994 is \"MCMXCIV\".",
-      "functionName": "toRoman",
-      "starter": "function toRoman(n) {\n  // your code here\n}",
+      "prompt": "The Roman-themed pizzeria numbers its tables in Roman numerals. Convert n (1 to 3999) to a Roman numeral string. For example, 1994 is \"MCMXCIV\".",
+      "functionName": "romanTableNumber",
+      "starter": "function romanTableNumber(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1773,15 +2703,15 @@
         }
       ],
       "hint": "Make a list of values from big to small, including the subtractive ones like 900 (CM) and 4 (IV). Subtract greedily.",
-      "solution": "function toRoman(n) {\n  const table = [[1000, \"M\"], [900, \"CM\"], [500, \"D\"], [400, \"CD\"], [100, \"C\"], [90, \"XC\"], [50, \"L\"], [40, \"XL\"], [10, \"X\"], [9, \"IX\"], [5, \"V\"], [4, \"IV\"], [1, \"I\"]];\n  let result = \"\";\n  for (const [value, symbol] of table) {\n    while (n >= value) {\n      result += symbol;\n      n -= value;\n    }\n  }\n  return result;\n}"
+      "solution": "function romanTableNumber(n) {\n  const table = [[1000, \"M\"], [900, \"CM\"], [500, \"D\"], [400, \"CD\"], [100, \"C\"], [90, \"XC\"], [50, \"L\"], [40, \"XL\"], [10, \"X\"], [9, \"IX\"], [5, \"V\"], [4, \"IV\"], [1, \"I\"]];\n  let result = \"\";\n  for (const [value, symbol] of table) {\n    while (n >= value) {\n      result += symbol;\n      n -= value;\n    }\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-04",
-      "title": "Parse a Query String",
+      "title": "Online Order Link",
       "topic": "parsing",
-      "prompt": "Turn a URL query string like \"a=1&b=hello\" into an object { a: \"1\", b: \"hello\" }. Ignore a leading \"?\", decode things like %20, and return {} for an empty string. All values stay strings.",
-      "functionName": "parseQuery",
-      "starter": "function parseQuery(str) {\n  // your code here\n}",
+      "prompt": "Online orders arrive as links ending in things like \"a=1&b=hello\". Turn the query string str into an object like { a: \"1\", b: \"hello\" }. Ignore a leading \"?\", decode things like %20, return {} for an empty string, and keep every value a string.",
+      "functionName": "parseOrderLink",
+      "starter": "function parseOrderLink(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1817,15 +2747,15 @@
         }
       ],
       "hint": "Split on &, then on =. decodeURIComponent handles %20.",
-      "solution": "function parseQuery(str) {\n  const result = {};\n  const clean = str.startsWith(\"?\") ? str.slice(1) : str;\n  if (!clean) return result;\n  for (const pair of clean.split(\"&\")) {\n    const [key, value = \"\"] = pair.split(\"=\");\n    result[decodeURIComponent(key)] = decodeURIComponent(value);\n  }\n  return result;\n}"
+      "solution": "function parseOrderLink(str) {\n  const result = {};\n  const clean = str.startsWith(\"?\") ? str.slice(1) : str;\n  if (!clean) return result;\n  for (const pair of clean.split(\"&\")) {\n    const [key, value = \"\"] = pair.split(\"=\");\n    result[decodeURIComponent(key)] = decodeURIComponent(value);\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-05",
-      "title": "Shopping Cart Total",
+      "title": "Grocery Checkout",
       "topic": "simple program",
-      "prompt": "items is an array of { name, price, qty }. Return the total cost. If code is \"SAVE10\", take 10% off; any other code (or null) gives no discount. Round to 2 decimal places.",
-      "functionName": "cartTotal",
-      "starter": "function cartTotal(items, code) {\n  // your code here\n}",
+      "prompt": "items is a cart of { name, price, qty }. Return the total cost. If code is \"SAVE10\", take 10% off; any other code (or null) gives no discount. Round to 2 decimal places.",
+      "functionName": "groceryCheckout",
+      "starter": "function groceryCheckout(items, code) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1898,15 +2828,15 @@
         }
       ],
       "hint": "Add up price * qty for each item, apply the discount, then Math.round(total * 100) / 100.",
-      "solution": "function cartTotal(items, code) {\n  let total = 0;\n  for (const item of items) {\n    total += item.price * item.qty;\n  }\n  if (code === \"SAVE10\") total *= 0.9;\n  return Math.round(total * 100) / 100;\n}"
+      "solution": "function groceryCheckout(items, code) {\n  let total = 0;\n  for (const item of items) {\n    total += item.price * item.qty;\n  }\n  if (code === \"SAVE10\") total *= 0.9;\n  return Math.round(total * 100) / 100;\n}"
     },
     {
       "id": "challenging-06",
-      "title": "Tip Splitter",
+      "title": "Splitting the Bill",
       "topic": "simple program",
-      "prompt": "Return how much each person pays when a bill is split between people, after adding a tip of tipPercent percent. Round to 2 decimal places.",
-      "functionName": "splitBill",
-      "starter": "function splitBill(bill, tipPercent, people) {\n  // your code here\n}",
+      "prompt": "Dinner's over and nobody wants to do math. Add a tip of tipPercent percent to bill, split it evenly between people, and return what each person pays, rounded to 2 decimal places.",
+      "functionName": "splitDinnerBill",
+      "starter": "function splitDinnerBill(bill, tipPercent, people) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1942,15 +2872,15 @@
         }
       ],
       "hint": "bill * (1 + tipPercent / 100), divided by people.",
-      "solution": "function splitBill(bill, tipPercent, people) {\n  const total = bill * (1 + tipPercent / 100);\n  return Math.round((total / people) * 100) / 100;\n}"
+      "solution": "function splitDinnerBill(bill, tipPercent, people) {\n  const total = bill * (1 + tipPercent / 100);\n  return Math.round((total / people) * 100) / 100;\n}"
     },
     {
       "id": "challenging-07",
-      "title": "Top Words",
+      "title": "Most Ordered",
       "topic": "text processing",
-      "prompt": "Return the k most common words in text, most frequent first. Ignore case and punctuation (keep only letters and spaces). Break ties alphabetically.",
-      "functionName": "topWords",
-      "starter": "function topWords(text, k) {\n  // your code here\n}",
+      "prompt": "The waiter's notes are in text. Return the k most common words, most frequent first. Ignore case and punctuation (keep only letters and spaces), and break ties alphabetically.",
+      "functionName": "mostOrdered",
+      "starter": "function mostOrdered(text, k) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -1984,15 +2914,15 @@
         }
       ],
       "hint": "Count words in an object, turn it into an array with Object.entries, then sort with a custom compare function.",
-      "solution": "function topWords(text, k) {\n  const words = text.toLowerCase().replace(/[^a-z\\s]/g, \"\").split(/\\s+/).filter(Boolean);\n  const counts = {};\n  for (const w of words) counts[w] = (counts[w] || 0) + 1;\n  return Object.entries(counts)\n    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))\n    .slice(0, k)\n    .map(([word]) => word);\n}"
+      "solution": "function mostOrdered(text, k) {\n  const words = text.toLowerCase().replace(/[^a-z\\s]/g, \"\").split(/\\s+/).filter(Boolean);\n  const counts = {};\n  for (const w of words) counts[w] = (counts[w] || 0) + 1;\n  return Object.entries(counts)\n    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))\n    .slice(0, k)\n    .map(([word]) => word);\n}"
     },
     {
       "id": "challenging-08",
-      "title": "Balanced Brackets",
+      "title": "Bento Lids",
       "topic": "stacks",
-      "prompt": "Return true if every bracket in str — (), [], {} — is closed in the correct order. Other characters are ignored.",
-      "functionName": "isBalanced",
-      "starter": "function isBalanced(str) {\n  // your code here\n}",
+      "prompt": "Every bento box needs its matching lid: ( with ), [ with ], { with }. Return true if every bracket in str is closed in the correct order. Other characters are ignored.",
+      "functionName": "bentoLidsMatch",
+      "starter": "function bentoLidsMatch(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2038,15 +2968,15 @@
         }
       ],
       "hint": "Push opening brackets onto an array (a stack). When you see a closing one, the top of the stack must match.",
-      "solution": "function isBalanced(str) {\n  const pairs = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  const stack = [];\n  for (const c of str) {\n    if (c === \"(\" || c === \"[\" || c === \"{\") stack.push(c);\n    else if (pairs[c]) {\n      if (stack.pop() !== pairs[c]) return false;\n    }\n  }\n  return stack.length === 0;\n}"
+      "solution": "function bentoLidsMatch(str) {\n  const pairs = { \")\": \"(\", \"]\": \"[\", \"}\": \"{\" };\n  const stack = [];\n  for (const c of str) {\n    if (c === \"(\" || c === \"[\" || c === \"{\") stack.push(c);\n    else if (pairs[c]) {\n      if (stack.pop() !== pairs[c]) return false;\n    }\n  }\n  return stack.length === 0;\n}"
     },
     {
       "id": "challenging-09",
-      "title": "camelCase to snake_case",
+      "title": "Recipe Database",
       "topic": "text processing",
-      "prompt": "Convert a camelCase string to snake_case. For example, \"userIdNumber\" becomes \"user_id_number\".",
-      "functionName": "camelToSnake",
-      "starter": "function camelToSnake(str) {\n  // your code here\n}",
+      "prompt": "The recipe database wants snake_case names, but the app sends camelCase. Convert str so that \"chickenAdobo\" becomes \"chicken_adobo\" and \"userIdNumber\" becomes \"user_id_number\".",
+      "functionName": "recipeDbName",
+      "starter": "function recipeDbName(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2068,15 +2998,15 @@
         }
       ],
       "hint": "Every uppercase letter becomes _ plus its lowercase version.",
-      "solution": "function camelToSnake(str) {\n  let result = \"\";\n  for (const c of str) {\n    if (c >= \"A\" && c <= \"Z\") result += \"_\" + c.toLowerCase();\n    else result += c;\n  }\n  return result;\n}"
+      "solution": "function recipeDbName(str) {\n  let result = \"\";\n  for (const c of str) {\n    if (c >= \"A\" && c <= \"Z\") result += \"_\" + c.toLowerCase();\n    else result += c;\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-10",
-      "title": "Run-Length Encode",
+      "title": "Cook's Shorthand",
       "topic": "compression",
-      "prompt": "Compress str by replacing each run of the same character with the character followed by how many times it repeats. \"aaabccdddd\" becomes \"a3b1c2d4\".",
-      "functionName": "rleEncode",
-      "starter": "function rleEncode(str) {\n  // your code here\n}",
+      "prompt": "The cook writes orders in shorthand: \"aaabcc\" becomes \"a3b1c2\". Compress str by replacing each run of the same character with the character followed by how many times it repeats.",
+      "functionName": "cookShorthand",
+      "starter": "function cookShorthand(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2104,15 +3034,15 @@
         }
       ],
       "hint": "Track the current character and its count; write it out when the character changes.",
-      "solution": "function rleEncode(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    let count = 1;\n    while (str[i + count] === str[i]) count++;\n    result += str[i] + count;\n    i += count;\n  }\n  return result;\n}"
+      "solution": "function cookShorthand(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    let count = 1;\n    while (str[i + count] === str[i]) count++;\n    result += str[i] + count;\n    i += count;\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-11",
-      "title": "Run-Length Decode",
+      "title": "Reading Shorthand",
       "topic": "compression",
-      "prompt": "Reverse run-length encoding: \"a3b1c2\" becomes \"aaabcc\". Counts can have more than one digit, like \"x12\".",
-      "functionName": "rleDecode",
-      "starter": "function rleDecode(str) {\n  // your code here\n}",
+      "prompt": "Now read the cook's shorthand back: \"a3b1c2\" becomes \"aaabcc\". Decode str. Counts can have more than one digit, like \"x12\".",
+      "functionName": "readShorthand",
+      "starter": "function readShorthand(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2134,15 +3064,15 @@
         }
       ],
       "hint": "Read a letter, then keep reading digits until you hit the next letter.",
-      "solution": "function rleDecode(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    const char = str[i];\n    i++;\n    let digits = \"\";\n    while (i < str.length && str[i] >= \"0\" && str[i] <= \"9\") {\n      digits += str[i];\n      i++;\n    }\n    result += char.repeat(Number(digits));\n  }\n  return result;\n}"
+      "solution": "function readShorthand(str) {\n  let result = \"\";\n  let i = 0;\n  while (i < str.length) {\n    const char = str[i];\n    i++;\n    let digits = \"\";\n    while (i < str.length && str[i] >= \"0\" && str[i] <= \"9\") {\n      digits += str[i];\n      i++;\n    }\n    result += char.repeat(Number(digits));\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-12",
-      "title": "To-Do List",
+      "title": "The Prep List",
       "topic": "simple program",
-      "prompt": "Process an array of commands and return the final to-do list. \"add <task>\" adds a task to the end. \"done <number>\" removes the task at that 1-based position; if there's no task there, ignore it.",
-      "functionName": "todoList",
-      "starter": "function todoList(commands) {\n  // your code here\n}",
+      "prompt": "The head chef is barking commands. \"add <task>\" adds a task to the end of the prep list. \"done <number>\" removes the task at that 1-based position (ignore it if there's no task there). Process commands and return the final list.",
+      "functionName": "prepList",
+      "starter": "function prepList(commands) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2189,15 +3119,15 @@
         }
       ],
       "hint": "The task text can contain spaces, so only split off the first word. Remember positions start at 1, but arrays start at 0.",
-      "solution": "function todoList(commands) {\n  const list = [];\n  for (const cmd of commands) {\n    const space = cmd.indexOf(\" \");\n    const action = cmd.slice(0, space);\n    const rest = cmd.slice(space + 1);\n    if (action === \"add\") {\n      list.push(rest);\n    } else if (action === \"done\") {\n      const index = Number(rest) - 1;\n      if (index >= 0 && index < list.length) list.splice(index, 1);\n    }\n  }\n  return list;\n}"
+      "solution": "function prepList(commands) {\n  const list = [];\n  for (const cmd of commands) {\n    const space = cmd.indexOf(\" \");\n    const action = cmd.slice(0, space);\n    const rest = cmd.slice(space + 1);\n    if (action === \"add\") {\n      list.push(rest);\n    } else if (action === \"done\") {\n      const index = Number(rest) - 1;\n      if (index >= 0 && index < list.length) list.splice(index, 1);\n    }\n  }\n  return list;\n}"
     },
     {
       "id": "challenging-13",
-      "title": "Binary Search",
+      "title": "Spice Rack Search",
       "topic": "searching",
-      "prompt": "arr is sorted from smallest to largest. Return the index of target in arr, or -1 if it's not there. Don't just loop through everything — cut the search space in half each step.",
-      "functionName": "binarySearch",
-      "starter": "function binarySearch(arr, target) {\n  // your code here\n}",
+      "prompt": "The spice rack arr is sorted from smallest to largest jar number. Return the index of jar target, or -1 if it's missing. Don't check every jar: cut the search in half each step.",
+      "functionName": "findSpiceJar",
+      "starter": "function findSpiceJar(arr, target) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2256,15 +3186,15 @@
         }
       ],
       "hint": "Keep low and high pointers. Check the middle, then throw away the half that can't contain target.",
-      "solution": "function binarySearch(arr, target) {\n  let low = 0;\n  let high = arr.length - 1;\n  while (low <= high) {\n    const mid = Math.floor((low + high) / 2);\n    if (arr[mid] === target) return mid;\n    if (arr[mid] < target) low = mid + 1;\n    else high = mid - 1;\n  }\n  return -1;\n}"
+      "solution": "function findSpiceJar(arr, target) {\n  let low = 0;\n  let high = arr.length - 1;\n  while (low <= high) {\n    const mid = Math.floor((low + high) / 2);\n    if (arr[mid] === target) return mid;\n    if (arr[mid] < target) low = mid + 1;\n    else high = mid - 1;\n  }\n  return -1;\n}"
     },
     {
       "id": "challenging-14",
-      "title": "Transpose a Matrix",
+      "title": "Sideways Cupcake Tray",
       "topic": "2D arrays",
-      "prompt": "Return the transpose of the 2D array matrix (rows become columns). For example, [[1,2,3],[4,5,6]] becomes [[1,4],[2,5],[3,6]].",
-      "functionName": "transpose",
-      "starter": "function transpose(matrix) {\n  // your code here\n}",
+      "prompt": "The cupcake tray was loaded sideways. Return the transpose of matrix (rows become columns). For example, [[1,2,3],[4,5,6]] becomes [[1,4],[2,5],[3,6]].",
+      "functionName": "flipCupcakeTray",
+      "starter": "function flipCupcakeTray(matrix) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2318,15 +3248,15 @@
         }
       ],
       "hint": "The new matrix has matrix[0].length rows. New[c][r] = old[r][c].",
-      "solution": "function transpose(matrix) {\n  if (matrix.length === 0) return [];\n  const result = [];\n  for (let c = 0; c < matrix[0].length; c++) {\n    const row = [];\n    for (let r = 0; r < matrix.length; r++) row.push(matrix[r][c]);\n    result.push(row);\n  }\n  return result;\n}"
+      "solution": "function flipCupcakeTray(matrix) {\n  if (matrix.length === 0) return [];\n  const result = [];\n  for (let c = 0; c < matrix[0].length; c++) {\n    const row = [];\n    for (let r = 0; r < matrix.length; r++) row.push(matrix[r][c]);\n    result.push(row);\n  }\n  return result;\n}"
     },
     {
       "id": "challenging-15",
-      "title": "Group By",
+      "title": "Sorting the Pantry",
       "topic": "objects",
-      "prompt": "Group an array of objects by the value of one of their properties, key. Return an object where each value is an array of the matching items, in their original order.",
-      "functionName": "groupBy",
-      "starter": "function groupBy(arr, key) {\n  // your code here\n}",
+      "prompt": "Time to organize the pantry: group the objects in arr by the value of their property key. Return an object where each value is an array of the matching items, in their original order.",
+      "functionName": "sortPantry",
+      "starter": "function sortPantry(arr, key) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2374,15 +3304,15 @@
         }
       ],
       "hint": "Use item[key] as the group name. Create the array the first time you see a group.",
-      "solution": "function groupBy(arr, key) {\n  const groups = {};\n  for (const item of arr) {\n    const group = item[key];\n    if (!groups[group]) groups[group] = [];\n    groups[group].push(item);\n  }\n  return groups;\n}"
+      "solution": "function sortPantry(arr, key) {\n  const groups = {};\n  for (const item of arr) {\n    const group = item[key];\n    if (!groups[group]) groups[group] = [];\n    groups[group].push(item);\n  }\n  return groups;\n}"
     },
     {
       "id": "challenging-16",
-      "title": "Mask an Email",
+      "title": "Private Reservations",
       "topic": "text processing",
-      "prompt": "Hide most of an email's name part: keep its first character and replace the rest of the part before @ with *. The domain stays visible. \"john.doe@gmail.com\" becomes \"j*******@gmail.com\".",
-      "functionName": "maskEmail",
-      "starter": "function maskEmail(email) {\n  // your code here\n}",
+      "prompt": "The reservation list is shown on a big screen, so hide each guest's email: keep the first character of the name part, replace the rest before @ with *, and keep the domain. \"john.doe@gmail.com\" becomes \"j*******@gmail.com\".",
+      "functionName": "maskReservationEmail",
+      "starter": "function maskReservationEmail(email) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2404,15 +3334,15 @@
         }
       ],
       "hint": "Find the @ with indexOf, then build the masked part with \"*\".repeat().",
-      "solution": "function maskEmail(email) {\n  const at = email.indexOf(\"@\");\n  const name = email.slice(0, at);\n  return name[0] + \"*\".repeat(name.length - 1) + email.slice(at);\n}"
+      "solution": "function maskReservationEmail(email) {\n  const at = email.indexOf(\"@\");\n  const name = email.slice(0, at);\n  return name[0] + \"*\".repeat(name.length - 1) + email.slice(at);\n}"
     },
     {
       "id": "challenging-17",
-      "title": "Card Number Check (Luhn)",
+      "title": "The Card Machine",
       "topic": "validation",
-      "prompt": "Validate the digit string num with the Luhn algorithm: from the rightmost digit, double every second digit (subtract 9 if the result is over 9), add all the digits up, and the number is valid if the total is divisible by 10.",
-      "functionName": "luhnCheck",
-      "starter": "function luhnCheck(num) {\n  // your code here\n}",
+      "prompt": "Before charging for dinner, the card machine checks num with the Luhn algorithm: from the rightmost digit, double every second digit (subtract 9 if the result is over 9), add up all the digits, and it's valid if the total is divisible by 10. Return true or false.",
+      "functionName": "cardMachineCheck",
+      "starter": "function cardMachineCheck(num) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2440,15 +3370,15 @@
         }
       ],
       "hint": "Loop from the end of the string. A boolean that flips each step tells you when to double.",
-      "solution": "function luhnCheck(num) {\n  let sum = 0;\n  let double = false;\n  for (let i = num.length - 1; i >= 0; i--) {\n    let d = Number(num[i]);\n    if (double) {\n      d *= 2;\n      if (d > 9) d -= 9;\n    }\n    sum += d;\n    double = !double;\n  }\n  return sum % 10 === 0;\n}"
+      "solution": "function cardMachineCheck(num) {\n  let sum = 0;\n  let double = false;\n  for (let i = num.length - 1; i >= 0; i--) {\n    let d = Number(num[i]);\n    if (double) {\n      d *= 2;\n      if (d > 9) d -= 9;\n    }\n    sum += d;\n    double = !double;\n  }\n  return sum % 10 === 0;\n}"
     },
     {
       "id": "challenging-18",
-      "title": "24h to 12h Time",
+      "title": "Opening Hours Sign",
       "topic": "formatting",
-      "prompt": "Convert a 24-hour time string \"HH:MM\" to 12-hour format like \"2:30 PM\". Midnight is \"12:00 AM\", noon is \"12:00 PM\". No leading zero on the hour.",
-      "functionName": "to12Hour",
-      "starter": "function to12Hour(time) {\n  // your code here\n}",
+      "prompt": "The sign painter only understands 12-hour time. Convert a 24-hour time \"HH:MM\" to something like \"2:30 PM\". Midnight is \"12:00 AM\", noon is \"12:00 PM\", and there's no leading zero on the hour.",
+      "functionName": "openingHoursSign",
+      "starter": "function openingHoursSign(time) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2482,15 +3412,15 @@
         }
       ],
       "hint": "Split on :. hour % 12 handles most cases, but 0 needs to become 12.",
-      "solution": "function to12Hour(time) {\n  const [hText, m] = time.split(\":\");\n  const h = Number(hText);\n  const period = h < 12 ? \"AM\" : \"PM\";\n  const hour12 = h % 12 === 0 ? 12 : h % 12;\n  return hour12 + \":\" + m + \" \" + period;\n}"
+      "solution": "function openingHoursSign(time) {\n  const [hText, m] = time.split(\":\");\n  const h = Number(hText);\n  const period = h < 12 ? \"AM\" : \"PM\";\n  const hour12 = h % 12 === 0 ? 12 : h % 12;\n  return hour12 + \":\" + m + \" \" + period;\n}"
     },
     {
       "id": "challenging-19",
-      "title": "Tiny Calculator",
+      "title": "Cash Register Calculator",
       "topic": "parsing",
-      "prompt": "expr is a string like \"3 + 4\": a number, a space, one of + - * /, a space, and a number. Return the result. Dividing by zero returns null.",
-      "functionName": "calculate",
-      "starter": "function calculate(expr) {\n  // your code here\n}",
+      "prompt": "The cash register broke, so build a tiny calculator. expr looks like \"3 + 4\": a number, a space, one of + - * /, a space, and a number. Return the result. Dividing by zero returns null.",
+      "functionName": "registerCalculator",
+      "starter": "function registerCalculator(expr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2524,15 +3454,15 @@
         }
       ],
       "hint": "Split on spaces, convert with Number(), then use a switch on the operator.",
-      "solution": "function calculate(expr) {\n  const [aText, op, bText] = expr.split(\" \");\n  const a = Number(aText);\n  const b = Number(bText);\n  switch (op) {\n    case \"+\": return a + b;\n    case \"-\": return a - b;\n    case \"*\": return a * b;\n    case \"/\": return b === 0 ? null : a / b;\n  }\n  return null;\n}"
+      "solution": "function registerCalculator(expr) {\n  const [aText, op, bText] = expr.split(\" \");\n  const a = Number(aText);\n  const b = Number(bText);\n  switch (op) {\n    case \"+\": return a + b;\n    case \"-\": return a - b;\n    case \"*\": return a * b;\n    case \"/\": return b === 0 ? null : a / b;\n  }\n  return null;\n}"
     },
     {
       "id": "challenging-20",
-      "title": "Paginate",
+      "title": "Menu Pages",
       "topic": "simple program",
-      "prompt": "Return { items, totalPages } for page number page (starting at 1) when items are shown pageSize at a time. totalPages is at least 1. A page past the end has items: [].",
-      "functionName": "paginate",
-      "starter": "function paginate(items, pageSize, page) {\n  // your code here\n}",
+      "prompt": "The menu shows pageSize dishes per page. Return { items, totalPages } for page number page (starting at 1). totalPages is at least 1, and a page past the end has items: [].",
+      "functionName": "menuPages",
+      "starter": "function menuPages(items, pageSize, page) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2613,17 +3543,621 @@
         }
       ],
       "hint": "totalPages = Math.max(1, Math.ceil(items.length / pageSize)). Use .slice for the page.",
-      "solution": "function paginate(items, pageSize, page) {\n  const start = (page - 1) * pageSize;\n  return {\n    items: items.slice(start, start + pageSize),\n    totalPages: Math.max(1, Math.ceil(items.length / pageSize)),\n  };\n}"
+      "solution": "function menuPages(items, pageSize, page) {\n  const start = (page - 1) * pageSize;\n  return {\n    items: items.slice(start, start + pageSize),\n    totalPages: Math.max(1, Math.ceil(items.length / pageSize)),\n  };\n}"
+    },
+    {
+      "id": "challenging-21",
+      "title": "Recipe Scaler",
+      "topic": "objects + math",
+      "prompt": "The recipe serves fromServings, but you're cooking for toServings. ingredients is an object like { flour: 200, eggs: 2 }. Return a new object with every amount scaled to match, rounded to 1 decimal place.",
+      "functionName": "scaleRecipe",
+      "starter": "function scaleRecipe(ingredients, fromServings, toServings) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "flour": 200,
+              "eggs": 2
+            },
+            4,
+            6
+          ],
+          "expected": {
+            "flour": 300,
+            "eggs": 3
+          }
+        },
+        {
+          "input": [
+            {
+              "sugar": 100
+            },
+            3,
+            1
+          ],
+          "expected": {
+            "sugar": 33.3
+          }
+        },
+        {
+          "input": [
+            {},
+            2,
+            4
+          ],
+          "expected": {}
+        }
+      ],
+      "hint": "Multiply each amount by toServings / fromServings. Math.round(x * 10) / 10 rounds to 1 decimal.",
+      "solution": "function scaleRecipe(ingredients, fromServings, toServings) {\n  const scaled = {};\n  for (const name in ingredients) {\n    scaled[name] = Math.round((ingredients[name] * toServings / fromServings) * 10) / 10;\n  }\n  return scaled;\n}"
+    },
+    {
+      "id": "challenging-22",
+      "title": "Kitchen Timers",
+      "topic": "sorting",
+      "prompt": "Five timers, all beeping, chaos everywhere. timers is an array of { name, seconds }. After elapsed seconds, return the names of the timers that have gone off (seconds <= elapsed), ordered by when they went off, earliest first. If two went off at the same moment, keep their original order.",
+      "functionName": "finishedTimers",
+      "starter": "function finishedTimers(timers, elapsed) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "rice",
+                "seconds": 600
+              },
+              {
+                "name": "eggs",
+                "seconds": 300
+              },
+              {
+                "name": "pasta",
+                "seconds": 540
+              }
+            ],
+            560
+          ],
+          "expected": [
+            "eggs",
+            "pasta"
+          ]
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "tea",
+                "seconds": 180
+              }
+            ],
+            60
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "a",
+                "seconds": 10
+              },
+              {
+                "name": "b",
+                "seconds": 5
+              },
+              {
+                "name": "c",
+                "seconds": 5
+              }
+            ],
+            10
+          ],
+          "expected": [
+            "b",
+            "c",
+            "a"
+          ]
+        }
+      ],
+      "hint": "Filter first, then sort by seconds. JavaScript's .sort() keeps the original order for ties.",
+      "solution": "function finishedTimers(timers, elapsed) {\n  return timers\n    .filter((t) => t.seconds <= elapsed)\n    .sort((x, y) => x.seconds - y.seconds)\n    .map((t) => t.name);\n}"
+    },
+    {
+      "id": "challenging-23",
+      "title": "Double-Booked Table",
+      "topic": "sorting + intervals",
+      "prompt": "Two parties showing up for the same table is a disaster. bookings is an array of { name, start, end } in hours for one table. Return true if any two bookings overlap. A booking ending at 20 and another starting at 20 is fine.",
+      "functionName": "hasConflict",
+      "starter": "function hasConflict(bookings) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "name": "a",
+                "start": 18,
+                "end": 20
+              },
+              {
+                "name": "b",
+                "start": 19,
+                "end": 21
+              }
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "a",
+                "start": 18,
+                "end": 20
+              },
+              {
+                "name": "b",
+                "start": 20,
+                "end": 22
+              }
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "b",
+                "start": 21,
+                "end": 23
+              },
+              {
+                "name": "a",
+                "start": 17,
+                "end": 19
+              },
+              {
+                "name": "c",
+                "start": 19,
+                "end": 21
+              }
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "input": [
+            [
+              {
+                "name": "x",
+                "start": 12,
+                "end": 15
+              },
+              {
+                "name": "y",
+                "start": 13,
+                "end": 14
+              }
+            ]
+          ],
+          "expected": true
+        }
+      ],
+      "hint": "Sort by start time. Then you only need to compare each booking with the one right before it.",
+      "solution": "function hasConflict(bookings) {\n  const sorted = [...bookings].sort((a, b) => a.start - b.start);\n  for (let i = 1; i < sorted.length; i++) {\n    if (sorted[i].start < sorted[i - 1].end) return true;\n  }\n  return false;\n}"
+    },
+    {
+      "id": "challenging-24",
+      "title": "Restock the Pantry",
+      "topic": "objects",
+      "prompt": "The pantry is looking sad. stock is what you have, like { eggs: 4 }, and minimum is how much you always want on hand. Return an object of how much to buy of each item that's below its minimum (an item missing from stock counts as 0). Items that are fine don't appear.",
+      "functionName": "restockList",
+      "starter": "function restockList(stock, minimum) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "eggs": 4,
+              "milk": 10
+            },
+            {
+              "eggs": 12,
+              "milk": 5,
+              "butter": 2
+            }
+          ],
+          "expected": {
+            "eggs": 8,
+            "butter": 2
+          }
+        },
+        {
+          "input": [
+            {},
+            {}
+          ],
+          "expected": {}
+        },
+        {
+          "input": [
+            {
+              "rice": 5
+            },
+            {
+              "rice": 5
+            }
+          ],
+          "expected": {}
+        }
+      ],
+      "hint": "Loop over minimum, not stock. (stock[item] || 0) handles missing items.",
+      "solution": "function restockList(stock, minimum) {\n  const toBuy = {};\n  for (const item in minimum) {\n    const have = stock[item] || 0;\n    if (have < minimum[item]) toBuy[item] = minimum[item] - have;\n  }\n  return toBuy;\n}"
+    },
+    {
+      "id": "challenging-25",
+      "title": "The Order Queue",
+      "topic": "queues",
+      "prompt": "Simulate the kitchen line. events is a list like \"order burger\" (adds a dish to the back of the queue) or \"serve\" (serves the dish at the front, first come first served). A \"serve\" with an empty queue is ignored. Return the array of dishes in the order they were served.",
+      "functionName": "serveOrders",
+      "starter": "function serveOrders(events) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "order burger",
+              "order fries",
+              "serve",
+              "order soda",
+              "serve",
+              "serve",
+              "serve"
+            ]
+          ],
+          "expected": [
+            "burger",
+            "fries",
+            "soda"
+          ]
+        },
+        {
+          "input": [
+            [
+              "serve"
+            ]
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              "order ice cream",
+              "serve"
+            ]
+          ],
+          "expected": [
+            "ice cream"
+          ]
+        }
+      ],
+      "hint": "An array works as a queue: push to add at the back, shift to take from the front.",
+      "solution": "function serveOrders(events) {\n  const queue = [];\n  const served = [];\n  for (const event of events) {\n    if (event === \"serve\") {\n      if (queue.length) served.push(queue.shift());\n    } else {\n      queue.push(event.slice(\"order \".length));\n    }\n  }\n  return served;\n}"
+    },
+    {
+      "id": "challenging-26",
+      "title": "Settling Up",
+      "topic": "objects + math",
+      "prompt": "Group dinner, and everyone paid different amounts. paid is an object like { alice: 30, bob: 10, cara: 20 }. Everyone should end up paying the same. Return an object showing how much each person still owes (positive) or should get back (negative), rounded to 2 decimal places.",
+      "functionName": "settleUp",
+      "starter": "function settleUp(paid) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "alice": 30,
+              "bob": 10,
+              "cara": 20
+            }
+          ],
+          "expected": {
+            "alice": -10,
+            "bob": 10,
+            "cara": 0
+          }
+        },
+        {
+          "input": [
+            {
+              "a": 10,
+              "b": 0
+            }
+          ],
+          "expected": {
+            "a": -5,
+            "b": 5
+          }
+        },
+        {
+          "input": [
+            {
+              "solo": 12
+            }
+          ],
+          "expected": {
+            "solo": 0
+          }
+        },
+        {
+          "input": [
+            {
+              "x": 10,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "expected": {
+            "x": -6.67,
+            "y": 3.33,
+            "z": 3.33
+          }
+        }
+      ],
+      "hint": "Find the average first. Each person's balance is average - what they paid.",
+      "solution": "function settleUp(paid) {\n  const names = Object.keys(paid);\n  let total = 0;\n  for (const name of names) total += paid[name];\n  const share = total / names.length;\n  const balances = {};\n  for (const name of names) {\n    balances[name] = Math.round((share - paid[name]) * 100) / 100;\n  }\n  return balances;\n}"
+    },
+    {
+      "id": "challenging-27",
+      "title": "Cheat Day Streak",
+      "topic": "sliding window",
+      "prompt": "The food truck tracks which days it was open in days (true = open, false = closed). The owner allows exactly one \"cheat day\": a single closed day can count as open. Return the longest streak of consecutive days that contains at most one closed day.",
+      "functionName": "longestStreak",
+      "starter": "function longestStreak(days) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              true,
+              true,
+              false,
+              true,
+              true,
+              true
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            [
+              true,
+              false,
+              false,
+              true
+            ]
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            [
+              false,
+              false
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              true,
+              true,
+              true
+            ]
+          ],
+          "expected": 3
+        }
+      ],
+      "hint": "Sliding window: grow the right edge; when the window holds 2 closed days, shrink from the left until it holds 1.",
+      "solution": "function longestStreak(days) {\n  let left = 0;\n  let closed = 0;\n  let best = 0;\n  for (let right = 0; right < days.length; right++) {\n    if (!days[right]) closed++;\n    while (closed > 1) {\n      if (!days[left]) closed--;\n      left++;\n    }\n    best = Math.max(best, right - left + 1);\n  }\n  return best;\n}"
+    },
+    {
+      "id": "challenging-28",
+      "title": "Reading a Recipe Line",
+      "topic": "parsing",
+      "prompt": "Turn a recipe line into data. line looks like \"2 cups flour\" or \"1/2 tsp salt\" or \"3 eggs\". Return { amount, unit, ingredient }. The amount can be a whole number, a decimal, or a fraction like 1/2. The unit is the second word only if it's one of \"cup\", \"cups\", \"tsp\", \"tbsp\", \"g\", \"ml\"; otherwise unit is null. Everything else is the ingredient.",
+      "functionName": "parseRecipeLine",
+      "starter": "function parseRecipeLine(line) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "2 cups flour"
+          ],
+          "expected": {
+            "amount": 2,
+            "unit": "cups",
+            "ingredient": "flour"
+          }
+        },
+        {
+          "input": [
+            "1/2 tsp salt"
+          ],
+          "expected": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "ingredient": "salt"
+          }
+        },
+        {
+          "input": [
+            "3 eggs"
+          ],
+          "expected": {
+            "amount": 3,
+            "unit": null,
+            "ingredient": "eggs"
+          }
+        },
+        {
+          "input": [
+            "200 g dark chocolate"
+          ],
+          "expected": {
+            "amount": 200,
+            "unit": "g",
+            "ingredient": "dark chocolate"
+          }
+        },
+        {
+          "input": [
+            "1.5 ml vanilla extract"
+          ],
+          "expected": {
+            "amount": 1.5,
+            "unit": "ml",
+            "ingredient": "vanilla extract"
+          }
+        }
+      ],
+      "hint": "Split on spaces. For a fraction, split the first word on \"/\" and divide.",
+      "solution": "function parseRecipeLine(line) {\n  const units = [\"cup\", \"cups\", \"tsp\", \"tbsp\", \"g\", \"ml\"];\n  const words = line.split(\" \");\n  const first = words.shift();\n  let amount;\n  if (first.includes(\"/\")) {\n    const [top, bottom] = first.split(\"/\");\n    amount = Number(top) / Number(bottom);\n  } else {\n    amount = Number(first);\n  }\n  let unit = null;\n  if (units.includes(words[0])) unit = words.shift();\n  return { amount, unit, ingredient: words.join(\" \") };\n}"
+    },
+    {
+      "id": "challenging-29",
+      "title": "Menu Search",
+      "topic": "strings + filtering",
+      "prompt": "A hungry customer is typing into the menu search bar. Return every dish in menu that contains all the words in query, ignoring case, in menu order. An empty query matches everything.",
+      "functionName": "searchMenu",
+      "starter": "function searchMenu(menu, query) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "Spicy Chicken Wings",
+              "Chicken Soup",
+              "Spicy Tofu"
+            ],
+            "spicy chicken"
+          ],
+          "expected": [
+            "Spicy Chicken Wings"
+          ]
+        },
+        {
+          "input": [
+            [
+              "Spicy Chicken Wings",
+              "Chicken Soup",
+              "Spicy Tofu"
+            ],
+            "SOUP"
+          ],
+          "expected": [
+            "Chicken Soup"
+          ]
+        },
+        {
+          "input": [
+            [
+              "Spicy Chicken Wings",
+              "Chicken Soup"
+            ],
+            ""
+          ],
+          "expected": [
+            "Spicy Chicken Wings",
+            "Chicken Soup"
+          ]
+        },
+        {
+          "input": [
+            [
+              "Fries"
+            ],
+            "pizza"
+          ],
+          "expected": []
+        }
+      ],
+      "hint": "Lowercase everything, split the query into words, then check that every word appears in the dish name.",
+      "solution": "function searchMenu(menu, query) {\n  const words = query.toLowerCase().split(\" \").filter(Boolean);\n  return menu.filter((dish) => {\n    const name = dish.toLowerCase();\n    return words.every((word) => name.includes(word));\n  });\n}"
+    },
+    {
+      "id": "challenging-30",
+      "title": "Packing Delivery Bags",
+      "topic": "greedy",
+      "prompt": "The delivery rider packs orders into bags that hold at most capacity kilograms. Go through the order weights in orders one at a time: if the next order fits in the current bag, add it; if not, start a new bag. Return how many bags are used. (Every single order fits in an empty bag.)",
+      "functionName": "countBags",
+      "starter": "function countBags(orders, capacity) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              3,
+              4,
+              2,
+              5,
+              1
+            ],
+            6
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [],
+            5
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              5,
+              5,
+              5
+            ],
+            5
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            10
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "Track the weight in the current bag. When adding the next order would go over, count a new bag and reset.",
+      "solution": "function countBags(orders, capacity) {\n  let bags = 0;\n  let current = 0;\n  for (const weight of orders) {\n    if (bags === 0 || current + weight > capacity) {\n      bags++;\n      current = 0;\n    }\n    current += weight;\n  }\n  return bags;\n}"
     }
   ],
   "mastery": [
     {
       "id": "mastery-01",
-      "title": "Edit Distance",
+      "title": "Typo in the Order",
       "topic": "dynamic programming",
-      "prompt": "Return the minimum number of single-character edits (insert, delete, or replace) needed to turn string a into string b.",
-      "functionName": "editDistance",
-      "starter": "function editDistance(a, b) {\n  // your code here\n}",
+      "prompt": "The waiter misspelled the order again. Return the fewest single-letter edits (insert, delete, or replace) needed to turn a into b. \"kitten\" to \"sitting\" takes 3.",
+      "functionName": "orderTypoFixes",
+      "starter": "function orderTypoFixes(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2655,15 +4189,15 @@
         }
       ],
       "hint": "Build a table where dp[i][j] is the distance between the first i letters of a and the first j letters of b.",
-      "solution": "function editDistance(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);\n  for (let j = 1; j <= b.length; j++) dp[0][j] = j;\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      const cost = a[i - 1] === b[j - 1] ? 0 : 1;\n      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);\n    }\n  }\n  return dp[a.length][b.length];\n}"
+      "solution": "function orderTypoFixes(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);\n  for (let j = 1; j <= b.length; j++) dp[0][j] = j;\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      const cost = a[i - 1] === b[j - 1] ? 0 : 1;\n      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);\n    }\n  }\n  return dp[a.length][b.length];\n}"
     },
     {
       "id": "mastery-02",
-      "title": "Longest Common Subsequence",
+      "title": "Shared Ingredients",
       "topic": "dynamic programming",
-      "prompt": "Return the length of the longest sequence of characters that appears in both a and b in the same order (not necessarily next to each other). For \"abcde\" and \"ace\", it's 3.",
-      "functionName": "lcsLength",
-      "starter": "function lcsLength(a, b) {\n  // your code here\n}",
+      "prompt": "Two recipes list their ingredients as letters in a and b. Return the length of the longest sequence of letters that appears in both in the same order (not necessarily next to each other). For \"abcde\" and \"ace\", it's 3.",
+      "functionName": "sharedIngredients",
+      "starter": "function sharedIngredients(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2688,15 +4222,15 @@
         }
       ],
       "hint": "A 2D table again: if the letters match, take the diagonal + 1; otherwise take the better of left and up.",
-      "solution": "function lcsLength(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);\n    }\n  }\n  return dp[a.length][b.length];\n}"
+      "solution": "function sharedIngredients(a, b) {\n  const dp = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));\n  for (let i = 1; i <= a.length; i++) {\n    for (let j = 1; j <= b.length; j++) {\n      dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);\n    }\n  }\n  return dp[a.length][b.length];\n}"
     },
     {
       "id": "mastery-03",
-      "title": "Coin Change",
+      "title": "Exact Change",
       "topic": "dynamic programming",
-      "prompt": "Return the fewest coins (from the denominations in coins, unlimited supply of each) that add up to amount, or -1 if it can't be done.",
-      "functionName": "coinChange",
-      "starter": "function coinChange(coins, amount) {\n  // your code here\n}",
+      "prompt": "A customer wants to pay exactly amount using the coin values in coins (unlimited of each). Return the fewest coins needed, or -1 if it's impossible.",
+      "functionName": "exactChange",
+      "starter": "function exactChange(coins, amount) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2740,15 +4274,15 @@
         }
       ],
       "hint": "Greedy fails for coins like [1, 3, 4] with 6. Build up best[x] for every amount x from 0 to amount.",
-      "solution": "function coinChange(coins, amount) {\n  const best = new Array(amount + 1).fill(Infinity);\n  best[0] = 0;\n  for (let x = 1; x <= amount; x++) {\n    for (const c of coins) {\n      if (c <= x && best[x - c] + 1 < best[x]) best[x] = best[x - c] + 1;\n    }\n  }\n  return best[amount] === Infinity ? -1 : best[amount];\n}"
+      "solution": "function exactChange(coins, amount) {\n  const best = new Array(amount + 1).fill(Infinity);\n  best[0] = 0;\n  for (let x = 1; x <= amount; x++) {\n    for (const c of coins) {\n      if (c <= x && best[x - c] + 1 < best[x]) best[x] = best[x - c] + 1;\n    }\n  }\n  return best[amount] === Infinity ? -1 : best[amount];\n}"
     },
     {
       "id": "mastery-04",
-      "title": "Longest Increasing Subsequence",
+      "title": "Growing Cake Layers",
       "topic": "dynamic programming",
-      "prompt": "Return the length of the longest strictly increasing subsequence in arr (items don't have to be next to each other).",
-      "functionName": "lisLength",
-      "starter": "function lisLength(arr) {\n  // your code here\n}",
+      "prompt": "Cake layers must get strictly bigger as you go up. Picking from the sizes in arr in order (skipping allowed), return the length of the longest strictly increasing sequence you can build.",
+      "functionName": "cakeLayerCount",
+      "starter": "function cakeLayerCount(arr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2796,15 +4330,15 @@
         }
       ],
       "hint": "For each index, the best length ending there is 1 + the best of any earlier smaller item.",
-      "solution": "function lisLength(arr) {\n  const dp = new Array(arr.length).fill(1);\n  let best = 0;\n  for (let i = 0; i < arr.length; i++) {\n    for (let j = 0; j < i; j++) {\n      if (arr[j] < arr[i]) dp[i] = Math.max(dp[i], dp[j] + 1);\n    }\n    best = Math.max(best, dp[i]);\n  }\n  return best;\n}"
+      "solution": "function cakeLayerCount(arr) {\n  const dp = new Array(arr.length).fill(1);\n  let best = 0;\n  for (let i = 0; i < arr.length; i++) {\n    for (let j = 0; j < i; j++) {\n      if (arr[j] < arr[i]) dp[i] = Math.max(dp[i], dp[j] + 1);\n    }\n    best = Math.max(best, dp[i]);\n  }\n  return best;\n}"
     },
     {
       "id": "mastery-05",
-      "title": "Word Break",
+      "title": "The Squished Menu",
       "topic": "dynamic programming",
-      "prompt": "Return true if the string s can be split into a sequence of one or more words from the array dict (words can be reused).",
-      "functionName": "wordBreak",
-      "starter": "function wordBreak(s, dict) {\n  // your code here\n}",
+      "prompt": "The menu printer forgot every space. Return true if s can be split into a sequence of words from dict (words can be reused).",
+      "functionName": "unsquishMenu",
+      "starter": "function unsquishMenu(s, dict) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2841,15 +4375,15 @@
         }
       ],
       "hint": "can[i] = true if the first i characters can be split. Check every word that could end at position i.",
-      "solution": "function wordBreak(s, dict) {\n  const can = new Array(s.length + 1).fill(false);\n  can[0] = true;\n  for (let i = 1; i <= s.length; i++) {\n    for (const w of dict) {\n      if (i >= w.length && can[i - w.length] && s.slice(i - w.length, i) === w) {\n        can[i] = true;\n        break;\n      }\n    }\n  }\n  return can[s.length];\n}"
+      "solution": "function unsquishMenu(s, dict) {\n  const can = new Array(s.length + 1).fill(false);\n  can[0] = true;\n  for (let i = 1; i <= s.length; i++) {\n    for (const w of dict) {\n      if (i >= w.length && can[i - w.length] && s.slice(i - w.length, i) === w) {\n        can[i] = true;\n        break;\n      }\n    }\n  }\n  return can[s.length];\n}"
     },
     {
       "id": "mastery-06",
-      "title": "Merge Intervals",
+      "title": "Kitchen Shifts",
       "topic": "sorting",
-      "prompt": "Given an array of [start, end] intervals (in any order), merge all overlapping ones and return them sorted by start. Intervals that touch, like [1,4] and [4,5], count as overlapping.",
-      "functionName": "mergeIntervals",
-      "starter": "function mergeIntervals(intervals) {\n  // your code here\n}",
+      "prompt": "Each [start, end] in intervals is a cook's shift. Merge overlapping (or touching) shifts and return them sorted by start, so the manager can see when the kitchen is staffed.",
+      "functionName": "mergeShifts",
+      "starter": "function mergeShifts(intervals) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2939,15 +4473,15 @@
         }
       ],
       "hint": "Sort by start first. Then each interval either extends the last merged one or starts a new one.",
-      "solution": "function mergeIntervals(intervals) {\n  const sorted = intervals.map((x) => [...x]).sort((a, b) => a[0] - b[0]);\n  const merged = [];\n  for (const cur of sorted) {\n    const last = merged[merged.length - 1];\n    if (last && cur[0] <= last[1]) last[1] = Math.max(last[1], cur[1]);\n    else merged.push(cur);\n  }\n  return merged;\n}"
+      "solution": "function mergeShifts(intervals) {\n  const sorted = intervals.map((x) => [...x]).sort((a, b) => a[0] - b[0]);\n  const merged = [];\n  for (const cur of sorted) {\n    const last = merged[merged.length - 1];\n    if (last && cur[0] <= last[1]) last[1] = Math.max(last[1], cur[1]);\n    else merged.push(cur);\n  }\n  return merged;\n}"
     },
     {
       "id": "mastery-07",
-      "title": "Evaluate an Expression",
+      "title": "The Math Chef",
       "topic": "parsing",
-      "prompt": "Evaluate a math expression string with numbers, + - * /, parentheses, spaces, and unary minus (like \"-(2 + 3)\"). Follow normal order of operations. Don't use eval().",
-      "functionName": "evaluate",
-      "starter": "function evaluate(expr) {\n  // your code here\n}",
+      "prompt": "A chef who only speaks in math hands you an order total like \"2 * (3 + 4)\". Evaluate expr with + - * /, parentheses, spaces and unary minus, using normal order of operations. No eval()!",
+      "functionName": "mathChef",
+      "starter": "function mathChef(expr) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -2987,15 +4521,15 @@
         }
       ],
       "hint": "Recursive descent: parseExpression handles + and -, parseTerm handles * and /, parseFactor handles numbers, parentheses and unary minus.",
-      "solution": "function evaluate(expr) {\n  const s = expr.replace(/\\s+/g, \"\");\n  let i = 0;\n  function parseExpression() {\n    let value = parseTerm();\n    while (s[i] === \"+\" || s[i] === \"-\") {\n      const op = s[i++];\n      const right = parseTerm();\n      value = op === \"+\" ? value + right : value - right;\n    }\n    return value;\n  }\n  function parseTerm() {\n    let value = parseFactor();\n    while (s[i] === \"*\" || s[i] === \"/\") {\n      const op = s[i++];\n      const right = parseFactor();\n      value = op === \"*\" ? value * right : value / right;\n    }\n    return value;\n  }\n  function parseFactor() {\n    if (s[i] === \"-\") {\n      i++;\n      return -parseFactor();\n    }\n    if (s[i] === \"(\") {\n      i++;\n      const value = parseExpression();\n      i++; // skip \")\"\n      return value;\n    }\n    let start = i;\n    while (i < s.length && /[0-9.]/.test(s[i])) i++;\n    return Number(s.slice(start, i));\n  }\n  return parseExpression();\n}"
+      "solution": "function mathChef(expr) {\n  const s = expr.replace(/\\s+/g, \"\");\n  let i = 0;\n  function parseExpression() {\n    let value = parseTerm();\n    while (s[i] === \"+\" || s[i] === \"-\") {\n      const op = s[i++];\n      const right = parseTerm();\n      value = op === \"+\" ? value + right : value - right;\n    }\n    return value;\n  }\n  function parseTerm() {\n    let value = parseFactor();\n    while (s[i] === \"*\" || s[i] === \"/\") {\n      const op = s[i++];\n      const right = parseFactor();\n      value = op === \"*\" ? value * right : value / right;\n    }\n    return value;\n  }\n  function parseFactor() {\n    if (s[i] === \"-\") {\n      i++;\n      return -parseFactor();\n    }\n    if (s[i] === \"(\") {\n      i++;\n      const value = parseExpression();\n      i++; // skip \")\"\n      return value;\n    }\n    let start = i;\n    while (i < s.length && /[0-9.]/.test(s[i])) i++;\n    return Number(s.slice(start, i));\n  }\n  return parseExpression();\n}"
     },
     {
       "id": "mastery-08",
-      "title": "Shortest Path in a Grid",
+      "title": "Waiter Pathfinding",
       "topic": "graphs (BFS)",
-      "prompt": "grid is an array of strings. \"S\" is the start, \"E\" is the end, \".\" is open floor and \"#\" is a wall. Moving up, down, left or right costs 1 step. Return the fewest steps from S to E, or -1 if E can't be reached.",
-      "functionName": "shortestPath",
-      "starter": "function shortestPath(grid) {\n  // your code here\n}",
+      "prompt": "The waiter starts at \"S\" in grid and must reach table \"E\". \".\" is open floor and \"#\" is a table in the way. Moving up, down, left or right takes 1 step. Return the fewest steps, or -1 if \"E\" can't be reached.",
+      "functionName": "waiterShortcut",
+      "starter": "function waiterShortcut(grid) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3035,15 +4569,15 @@
         }
       ],
       "hint": "Breadth-first search with a queue finds the shortest path. Remember which cells you've already visited.",
-      "solution": "function shortestPath(grid) {\n  const rows = grid.length;\n  const cols = grid[0].length;\n  let start;\n  for (let r = 0; r < rows; r++) {\n    const c = grid[r].indexOf(\"S\");\n    if (c !== -1) start = [r, c];\n  }\n  const seen = new Set([start.join(\",\")]);\n  let queue = [start];\n  let steps = 0;\n  while (queue.length) {\n    const next = [];\n    for (const [r, c] of queue) {\n      if (grid[r][c] === \"E\") return steps;\n      for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {\n        const nr = r + dr;\n        const nc = c + dc;\n        const key = nr + \",\" + nc;\n        if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && grid[nr][nc] !== \"#\" && !seen.has(key)) {\n          seen.add(key);\n          next.push([nr, nc]);\n        }\n      }\n    }\n    queue = next;\n    steps++;\n  }\n  return -1;\n}"
+      "solution": "function waiterShortcut(grid) {\n  const rows = grid.length;\n  const cols = grid[0].length;\n  let start;\n  for (let r = 0; r < rows; r++) {\n    const c = grid[r].indexOf(\"S\");\n    if (c !== -1) start = [r, c];\n  }\n  const seen = new Set([start.join(\",\")]);\n  let queue = [start];\n  let steps = 0;\n  while (queue.length) {\n    const next = [];\n    for (const [r, c] of queue) {\n      if (grid[r][c] === \"E\") return steps;\n      for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {\n        const nr = r + dr;\n        const nc = c + dc;\n        const key = nr + \",\" + nc;\n        if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && grid[nr][nc] !== \"#\" && !seen.has(key)) {\n          seen.add(key);\n          next.push([nr, nc]);\n        }\n      }\n    }\n    queue = next;\n    steps++;\n  }\n  return -1;\n}"
     },
     {
       "id": "mastery-09",
-      "title": "Count the Islands",
+      "title": "Gravy Islands",
       "topic": "graphs (DFS)",
-      "prompt": "grid is an array of strings of \"1\" (land) and \"0\" (water). Land cells connected up, down, left or right form one island. Return how many islands there are.",
-      "functionName": "countIslands",
-      "starter": "function countIslands(grid) {\n  // your code here\n}",
+      "prompt": "The plate is a grid: \"1\" is mashed potato and \"0\" is gravy. Potato connected up, down, left or right forms one island. Return how many potato islands are in grid.",
+      "functionName": "gravyIslands",
+      "starter": "function gravyIslands(grid) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3092,15 +4626,15 @@
         }
       ],
       "hint": "Loop over every cell. When you find unvisited land, count an island and 'flood' all the land connected to it.",
-      "solution": "function countIslands(grid) {\n  const seen = new Set();\n  let islands = 0;\n  function flood(r, c) {\n    if (r < 0 || r >= grid.length || c < 0 || c >= grid[r].length) return;\n    if (grid[r][c] !== \"1\" || seen.has(r + \",\" + c)) return;\n    seen.add(r + \",\" + c);\n    flood(r + 1, c);\n    flood(r - 1, c);\n    flood(r, c + 1);\n    flood(r, c - 1);\n  }\n  for (let r = 0; r < grid.length; r++) {\n    for (let c = 0; c < grid[r].length; c++) {\n      if (grid[r][c] === \"1\" && !seen.has(r + \",\" + c)) {\n        islands++;\n        flood(r, c);\n      }\n    }\n  }\n  return islands;\n}"
+      "solution": "function gravyIslands(grid) {\n  const seen = new Set();\n  let islands = 0;\n  function flood(r, c) {\n    if (r < 0 || r >= grid.length || c < 0 || c >= grid[r].length) return;\n    if (grid[r][c] !== \"1\" || seen.has(r + \",\" + c)) return;\n    seen.add(r + \",\" + c);\n    flood(r + 1, c);\n    flood(r - 1, c);\n    flood(r, c + 1);\n    flood(r, c - 1);\n  }\n  for (let r = 0; r < grid.length; r++) {\n    for (let c = 0; c < grid[r].length; c++) {\n      if (grid[r][c] === \"1\" && !seen.has(r + \",\" + c)) {\n        islands++;\n        flood(r, c);\n      }\n    }\n  }\n  return islands;\n}"
     },
     {
       "id": "mastery-10",
-      "title": "Course Schedule",
+      "title": "Tasting Menu Order",
       "topic": "graphs",
-      "prompt": "There are n courses numbered 0 to n - 1. Each pair [a, b] in prereqs means you must take b before a. Return true if it's possible to finish every course (meaning there's no circular dependency).",
-      "functionName": "canFinish",
-      "starter": "function canFinish(n, prereqs) {\n  // your code here\n}",
+      "prompt": "A tasting menu has n courses, numbered 0 to n - 1. Each [a, b] in prereqs means course b must be served before course a. Return true if the meal can actually be served (no circular dependencies).",
+      "functionName": "canServeMeal",
+      "starter": "function canServeMeal(n, prereqs) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3179,15 +4713,15 @@
         }
       ],
       "hint": "Look up topological sort or cycle detection with DFS. Courses with no remaining prerequisites can be taken first.",
-      "solution": "function canFinish(n, prereqs) {\n  const indegree = new Array(n).fill(0);\n  const next = Array.from({ length: n }, () => []);\n  for (const [a, b] of prereqs) {\n    next[b].push(a);\n    indegree[a]++;\n  }\n  const queue = [];\n  for (let i = 0; i < n; i++) if (indegree[i] === 0) queue.push(i);\n  let taken = 0;\n  while (queue.length) {\n    const course = queue.shift();\n    taken++;\n    for (const after of next[course]) {\n      indegree[after]--;\n      if (indegree[after] === 0) queue.push(after);\n    }\n  }\n  return taken === n;\n}"
+      "solution": "function canServeMeal(n, prereqs) {\n  const indegree = new Array(n).fill(0);\n  const next = Array.from({ length: n }, () => []);\n  for (const [a, b] of prereqs) {\n    next[b].push(a);\n    indegree[a]++;\n  }\n  const queue = [];\n  for (let i = 0; i < n; i++) if (indegree[i] === 0) queue.push(i);\n  let taken = 0;\n  while (queue.length) {\n    const course = queue.shift();\n    taken++;\n    for (const after of next[course]) {\n      indegree[after]--;\n      if (indegree[after] === 0) queue.push(after);\n    }\n  }\n  return taken === n;\n}"
     },
     {
       "id": "mastery-11",
-      "title": "Cheapest Route",
+      "title": "Delivery Route",
       "topic": "graphs (Dijkstra)",
-      "prompt": "graph is an object like { A: { B: 1, C: 4 }, B: { C: 2 } } where each entry is a one-way road and its cost. Return the lowest total cost to get from start to end, or -1 if there's no route.",
-      "functionName": "cheapestRoute",
-      "starter": "function cheapestRoute(graph, start, end) {\n  // your code here\n}",
+      "prompt": "graph is a map of one-way roads and their costs, like { A: { B: 1, C: 4 } }. Return the cheapest total cost to deliver from start to end, or -1 if there's no route.",
+      "functionName": "cheapestDelivery",
+      "starter": "function cheapestDelivery(graph, start, end) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3241,15 +4775,15 @@
         }
       ],
       "hint": "Dijkstra's algorithm: always expand the unvisited node with the smallest known cost.",
-      "solution": "function cheapestRoute(graph, start, end) {\n  const dist = { [start]: 0 };\n  const done = new Set();\n  while (true) {\n    let node = null;\n    for (const key in dist) {\n      if (!done.has(key) && (node === null || dist[key] < dist[node])) node = key;\n    }\n    if (node === null) return -1;\n    if (node === end) return dist[node];\n    done.add(node);\n    const roads = graph[node] || {};\n    for (const next in roads) {\n      const cost = dist[node] + roads[next];\n      if (dist[next] === undefined || cost < dist[next]) dist[next] = cost;\n    }\n  }\n}"
+      "solution": "function cheapestDelivery(graph, start, end) {\n  const dist = { [start]: 0 };\n  const done = new Set();\n  while (true) {\n    let node = null;\n    for (const key in dist) {\n      if (!done.has(key) && (node === null || dist[key] < dist[node])) node = key;\n    }\n    if (node === null) return -1;\n    if (node === end) return dist[node];\n    done.add(node);\n    const roads = graph[node] || {};\n    for (const next in roads) {\n      const cost = dist[node] + roads[next];\n      if (dist[next] === undefined || cost < dist[next]) dist[next] = cost;\n    }\n  }\n}"
     },
     {
       "id": "mastery-12",
-      "title": "LRU Cache",
+      "title": "The Tiny Fridge",
       "topic": "data structures",
-      "prompt": "Simulate a cache that holds at most capacity keys. ops is a list of [\"put\", key, value] or [\"get\", key]. get returns the value (or -1 if missing) and marks the key as recently used. put adds/updates a key; if the cache is over capacity, remove the least recently used key. Return an array of every get result, in order.",
-      "functionName": "lruCache",
-      "starter": "function lruCache(capacity, ops) {\n  // your code here\n}",
+      "prompt": "The fridge only fits capacity items. ops is a list of [\"put\", key, value] or [\"get\", key]. get returns the value (or -1 if it's not there) and marks it recently used. put adds or updates an item; if the fridge overflows, throw out the least recently used item. Return every get result, in order.",
+      "functionName": "tinyFridge",
+      "starter": "function tinyFridge(capacity, ops) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3341,15 +4875,15 @@
         }
       ],
       "hint": "A JavaScript Map remembers insertion order. Deleting and re-inserting a key moves it to the 'newest' end.",
-      "solution": "function lruCache(capacity, ops) {\n  const cache = new Map();\n  const results = [];\n  for (const [type, key, value] of ops) {\n    if (type === \"get\") {\n      if (cache.has(key)) {\n        const v = cache.get(key);\n        cache.delete(key);\n        cache.set(key, v);\n        results.push(v);\n      } else {\n        results.push(-1);\n      }\n    } else {\n      cache.delete(key);\n      cache.set(key, value);\n      if (cache.size > capacity) cache.delete(cache.keys().next().value);\n    }\n  }\n  return results;\n}"
+      "solution": "function tinyFridge(capacity, ops) {\n  const cache = new Map();\n  const results = [];\n  for (const [type, key, value] of ops) {\n    if (type === \"get\") {\n      if (cache.has(key)) {\n        const v = cache.get(key);\n        cache.delete(key);\n        cache.set(key, v);\n        results.push(v);\n      } else {\n        results.push(-1);\n      }\n    } else {\n      cache.delete(key);\n      cache.set(key, value);\n      if (cache.size > capacity) cache.delete(cache.keys().next().value);\n    }\n  }\n  return results;\n}"
     },
     {
       "id": "mastery-13",
-      "title": "All Permutations",
+      "title": "Plating Arrangements",
       "topic": "recursion",
-      "prompt": "Return every unique arrangement of the characters in str, sorted alphabetically. \"aab\" gives [\"aab\", \"aba\", \"baa\"] — no duplicates.",
-      "functionName": "permutations",
-      "starter": "function permutations(str) {\n  // your code here\n}",
+      "prompt": "The chef wants to try every arrangement of the dishes in str. Return every unique arrangement of its characters, sorted alphabetically, with no duplicates. \"aab\" gives [\"aab\", \"aba\", \"baa\"].",
+      "functionName": "platingArrangements",
+      "starter": "function platingArrangements(str) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3384,15 +4918,15 @@
         }
       ],
       "hint": "Recursively pick each character as the first one and permute the rest. A Set removes duplicates.",
-      "solution": "function permutations(str) {\n  const results = new Set();\n  function build(prefix, rest) {\n    if (rest.length === 0) {\n      results.add(prefix);\n      return;\n    }\n    for (let i = 0; i < rest.length; i++) {\n      build(prefix + rest[i], rest.slice(0, i) + rest.slice(i + 1));\n    }\n  }\n  build(\"\", str);\n  return [...results].sort();\n}"
+      "solution": "function platingArrangements(str) {\n  const results = new Set();\n  function build(prefix, rest) {\n    if (rest.length === 0) {\n      results.add(prefix);\n      return;\n    }\n    for (let i = 0; i < rest.length; i++) {\n      build(prefix + rest[i], rest.slice(0, i) + rest.slice(i + 1));\n    }\n  }\n  build(\"\", str);\n  return [...results].sort();\n}"
     },
     {
       "id": "mastery-14",
-      "title": "N-Queens",
+      "title": "Feuding Chefs",
       "topic": "backtracking",
-      "prompt": "Return how many ways you can place n queens on an n×n chessboard so that no two attack each other (no shared row, column, or diagonal).",
-      "functionName": "nQueens",
-      "starter": "function nQueens(n) {\n  // your code here\n}",
+      "prompt": "n chefs who can't stand each other must be seated on an n×n grid so that no two share a row, column, or diagonal. Return how many ways it can be done.",
+      "functionName": "feudingChefs",
+      "starter": "function feudingChefs(n) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3420,15 +4954,15 @@
         }
       ],
       "hint": "Place one queen per row. Track used columns and both diagonal directions (r - c and r + c), and backtrack.",
-      "solution": "function nQueens(n) {\n  const cols = new Set();\n  const diag1 = new Set();\n  const diag2 = new Set();\n  let count = 0;\n  function place(r) {\n    if (r === n) {\n      count++;\n      return;\n    }\n    for (let c = 0; c < n; c++) {\n      if (cols.has(c) || diag1.has(r - c) || diag2.has(r + c)) continue;\n      cols.add(c); diag1.add(r - c); diag2.add(r + c);\n      place(r + 1);\n      cols.delete(c); diag1.delete(r - c); diag2.delete(r + c);\n    }\n  }\n  place(0);\n  return count;\n}"
+      "solution": "function feudingChefs(n) {\n  const cols = new Set();\n  const diag1 = new Set();\n  const diag2 = new Set();\n  let count = 0;\n  function place(r) {\n    if (r === n) {\n      count++;\n      return;\n    }\n    for (let c = 0; c < n; c++) {\n      if (cols.has(c) || diag1.has(r - c) || diag2.has(r + c)) continue;\n      cols.add(c); diag1.add(r - c); diag2.add(r + c);\n      place(r + 1);\n      cols.delete(c); diag1.delete(r - c); diag2.delete(r + c);\n    }\n  }\n  place(0);\n  return count;\n}"
     },
     {
       "id": "mastery-15",
-      "title": "Trapping Rain Water",
+      "title": "Soup Between the Loaves",
       "topic": "two pointers",
-      "prompt": "heights is an array of bar heights (each bar is 1 wide). Return how many units of rain water get trapped between the bars after it rains.",
-      "functionName": "trapWater",
-      "starter": "function trapWater(heights) {\n  // your code here\n}",
+      "prompt": "Bread loaves of different heights stand in a row (heights). If soup is poured over them, return how many units of soup get trapped between the loaves.",
+      "functionName": "soupBetweenLoaves",
+      "starter": "function soupBetweenLoaves(heights) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3478,15 +5012,15 @@
         }
       ],
       "hint": "The water above a bar is min(tallest bar to its left, tallest bar to its right) minus its own height.",
-      "solution": "function trapWater(heights) {\n  let left = 0;\n  let right = heights.length - 1;\n  let leftMax = 0;\n  let rightMax = 0;\n  let water = 0;\n  while (left < right) {\n    if (heights[left] < heights[right]) {\n      leftMax = Math.max(leftMax, heights[left]);\n      water += leftMax - heights[left];\n      left++;\n    } else {\n      rightMax = Math.max(rightMax, heights[right]);\n      water += rightMax - heights[right];\n      right--;\n    }\n  }\n  return water;\n}"
+      "solution": "function soupBetweenLoaves(heights) {\n  let left = 0;\n  let right = heights.length - 1;\n  let leftMax = 0;\n  let rightMax = 0;\n  let water = 0;\n  while (left < right) {\n    if (heights[left] < heights[right]) {\n      leftMax = Math.max(leftMax, heights[left]);\n      water += leftMax - heights[left];\n      left++;\n    } else {\n      rightMax = Math.max(rightMax, heights[right]);\n      water += rightMax - heights[right];\n      right--;\n    }\n  }\n  return water;\n}"
     },
     {
       "id": "mastery-16",
-      "title": "Deep Equal",
+      "title": "Identical Plates",
       "topic": "recursion",
-      "prompt": "Return true if a and b are deeply equal: same primitive values, or arrays/objects with the same structure and contents. Object key order doesn't matter; array order does. (Fun fact: your autograder needs this exact function.)",
-      "functionName": "deepEqual",
-      "starter": "function deepEqual(a, b) {\n  // your code here\n}",
+      "prompt": "Two plates look the same, but are they really? Return true if a and b are deeply equal: same primitive values, or arrays/objects with the same structure and contents. Object key order doesn't matter; array order does. (Fun fact: your grader uses this exact function.)",
+      "functionName": "identicalPlates",
+      "starter": "function identicalPlates(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3574,15 +5108,15 @@
         }
       ],
       "hint": "Handle primitives first, then arrays vs objects, then recurse into each element or key.",
-      "solution": "function deepEqual(a, b) {\n  if (a === b) return true;\n  if (typeof a !== \"object\" || typeof b !== \"object\" || a === null || b === null) return false;\n  if (Array.isArray(a) !== Array.isArray(b)) return false;\n  const keysA = Object.keys(a);\n  const keysB = Object.keys(b);\n  if (keysA.length !== keysB.length) return false;\n  for (const key of keysA) {\n    if (!keysB.includes(key) || !deepEqual(a[key], b[key])) return false;\n  }\n  return true;\n}"
+      "solution": "function identicalPlates(a, b) {\n  if (a === b) return true;\n  if (typeof a !== \"object\" || typeof b !== \"object\" || a === null || b === null) return false;\n  if (Array.isArray(a) !== Array.isArray(b)) return false;\n  const keysA = Object.keys(a);\n  const keysB = Object.keys(b);\n  if (keysA.length !== keysB.length) return false;\n  for (const key of keysA) {\n    if (!keysB.includes(key) || !identicalPlates(a[key], b[key])) return false;\n  }\n  return true;\n}"
     },
     {
       "id": "mastery-17",
-      "title": "Spiral Order",
+      "title": "Cinnamon Roll",
       "topic": "2D arrays",
-      "prompt": "Return all the numbers of the 2D array matrix in spiral order: across the top, down the right, back along the bottom, up the left, then inward.",
-      "functionName": "spiralOrder",
-      "starter": "function spiralOrder(matrix) {\n  // your code here\n}",
+      "prompt": "Read the numbers in matrix the way you'd unroll a cinnamon roll: across the top, down the right, back along the bottom, up the left, then inward. Return them in that spiral order.",
+      "functionName": "cinnamonRoll",
+      "starter": "function cinnamonRoll(matrix) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3682,15 +5216,15 @@
         }
       ],
       "hint": "Keep four boundaries (top, bottom, left, right) and shrink them after each side.",
-      "solution": "function spiralOrder(matrix) {\n  const result = [];\n  if (matrix.length === 0) return result;\n  let top = 0, bottom = matrix.length - 1, left = 0, right = matrix[0].length - 1;\n  while (top <= bottom && left <= right) {\n    for (let c = left; c <= right; c++) result.push(matrix[top][c]);\n    top++;\n    for (let r = top; r <= bottom; r++) result.push(matrix[r][right]);\n    right--;\n    if (top <= bottom) {\n      for (let c = right; c >= left; c--) result.push(matrix[bottom][c]);\n      bottom--;\n    }\n    if (left <= right) {\n      for (let r = bottom; r >= top; r--) result.push(matrix[r][left]);\n      left++;\n    }\n  }\n  return result;\n}"
+      "solution": "function cinnamonRoll(matrix) {\n  const result = [];\n  if (matrix.length === 0) return result;\n  let top = 0, bottom = matrix.length - 1, left = 0, right = matrix[0].length - 1;\n  while (top <= bottom && left <= right) {\n    for (let c = left; c <= right; c++) result.push(matrix[top][c]);\n    top++;\n    for (let r = top; r <= bottom; r++) result.push(matrix[r][right]);\n    right--;\n    if (top <= bottom) {\n      for (let c = right; c >= left; c--) result.push(matrix[bottom][c]);\n      bottom--;\n    }\n    if (left <= right) {\n      for (let r = bottom; r >= top; r--) result.push(matrix[r][left]);\n      left++;\n    }\n  }\n  return result;\n}"
     },
     {
       "id": "mastery-18",
-      "title": "Add Huge Numbers",
+      "title": "The Huge Rice Order",
       "topic": "strings + math",
-      "prompt": "a and b are non-negative whole numbers written as strings, possibly too big for JavaScript numbers. Return their sum as a string. Don't use BigInt.",
-      "functionName": "addStrings",
-      "starter": "function addStrings(a, b) {\n  // your code here\n}",
+      "prompt": "A banquet ordered an absurd amount of rice, too big for normal JavaScript numbers. a and b are non-negative whole numbers written as strings. Return their sum as a string, without using BigInt.",
+      "functionName": "hugeRiceOrder",
+      "starter": "function hugeRiceOrder(a, b) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3722,15 +5256,15 @@
         }
       ],
       "hint": "Add digit by digit from the right, like on paper, carrying the 1.",
-      "solution": "function addStrings(a, b) {\n  let i = a.length - 1;\n  let j = b.length - 1;\n  let carry = 0;\n  let result = \"\";\n  while (i >= 0 || j >= 0 || carry) {\n    const sum = (i >= 0 ? Number(a[i]) : 0) + (j >= 0 ? Number(b[j]) : 0) + carry;\n    result = (sum % 10) + result;\n    carry = Math.floor(sum / 10);\n    i--;\n    j--;\n  }\n  return result;\n}"
+      "solution": "function hugeRiceOrder(a, b) {\n  let i = a.length - 1;\n  let j = b.length - 1;\n  let carry = 0;\n  let result = \"\";\n  while (i >= 0 || j >= 0 || carry) {\n    const sum = (i >= 0 ? Number(a[i]) : 0) + (j >= 0 ? Number(b[j]) : 0) + carry;\n    result = (sum % 10) + result;\n    carry = Math.floor(sum / 10);\n    i--;\n    j--;\n  }\n  return result;\n}"
     },
     {
       "id": "mastery-19",
-      "title": "Smallest Window",
+      "title": "Shortest Grocery Run",
       "topic": "sliding window",
-      "prompt": "Return the shortest substring of s that contains every character of t (including repeats). If there's none, return \"\". If several are equally short, return the first one.",
-      "functionName": "minWindow",
-      "starter": "function minWindow(s, t) {\n  // your code here\n}",
+      "prompt": "Walking down the aisle s, you need every item in t (repeats count). Return the shortest stretch of s that contains them all, or \"\" if it's impossible. If several are equally short, return the first.",
+      "functionName": "shortestGroceryRun",
+      "starter": "function shortestGroceryRun(s, t) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3762,15 +5296,15 @@
         }
       ],
       "hint": "Sliding window: expand the right edge until the window is valid, then shrink the left edge as far as possible.",
-      "solution": "function minWindow(s, t) {\n  const need = {};\n  for (const c of t) need[c] = (need[c] || 0) + 1;\n  let missing = t.length;\n  let left = 0;\n  let bestStart = 0;\n  let bestLen = Infinity;\n  for (let right = 0; right < s.length; right++) {\n    const c = s[right];\n    if (need[c] > 0) missing--;\n    need[c] = (need[c] || 0) - 1;\n    while (missing === 0) {\n      if (right - left + 1 < bestLen) {\n        bestLen = right - left + 1;\n        bestStart = left;\n      }\n      const lc = s[left];\n      need[lc]++;\n      if (need[lc] > 0) missing++;\n      left++;\n    }\n  }\n  return bestLen === Infinity ? \"\" : s.slice(bestStart, bestStart + bestLen);\n}"
+      "solution": "function shortestGroceryRun(s, t) {\n  const need = {};\n  for (const c of t) need[c] = (need[c] || 0) + 1;\n  let missing = t.length;\n  let left = 0;\n  let bestStart = 0;\n  let bestLen = Infinity;\n  for (let right = 0; right < s.length; right++) {\n    const c = s[right];\n    if (need[c] > 0) missing--;\n    need[c] = (need[c] || 0) - 1;\n    while (missing === 0) {\n      if (right - left + 1 < bestLen) {\n        bestLen = right - left + 1;\n        bestStart = left;\n      }\n      const lc = s[left];\n      need[lc]++;\n      if (need[lc] > 0) missing++;\n      left++;\n    }\n  }\n  return bestLen === Infinity ? \"\" : s.slice(bestStart, bestStart + bestLen);\n}"
     },
     {
       "id": "mastery-20",
-      "title": "Running Median",
+      "title": "Average Wait Time",
       "topic": "data structures",
-      "prompt": "Go through nums one at a time and, after each new number, record the median of everything seen so far. Return the array of medians. (With an even count, the median is the average of the two middle numbers.)",
-      "functionName": "runningMedian",
-      "starter": "function runningMedian(nums) {\n  // your code here\n}",
+      "prompt": "Customers' wait times arrive one by one in nums. After each new one, record the median of everything so far. Return the array of medians (with an even count, average the two middle values).",
+      "functionName": "waitTimeMedians",
+      "starter": "function waitTimeMedians(nums) {\n  // your code here\n}",
       "tests": [
         {
           "input": [
@@ -3816,7 +5350,628 @@
         }
       ],
       "hint": "The simple way: keep a sorted array and insert each number in the right spot. The pro way: two heaps.",
-      "solution": "function runningMedian(nums) {\n  const sorted = [];\n  const medians = [];\n  for (const n of nums) {\n    let i = 0;\n    while (i < sorted.length && sorted[i] < n) i++;\n    sorted.splice(i, 0, n);\n    const mid = Math.floor(sorted.length / 2);\n    medians.push(sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2);\n  }\n  return medians;\n}"
+      "solution": "function waitTimeMedians(nums) {\n  const sorted = [];\n  const medians = [];\n  for (const n of nums) {\n    let i = 0;\n    while (i < sorted.length && sorted[i] < n) i++;\n    sorted.splice(i, 0, n);\n    const mid = Math.floor(sorted.length / 2);\n    medians.push(sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2);\n  }\n  return medians;\n}"
+    },
+    {
+      "id": "mastery-21",
+      "title": "The Perfect Lunch Budget",
+      "topic": "dynamic programming",
+      "prompt": "You have budget coins and a menu of items, each { cost, taste }. You can buy each item at most once. Return the highest total taste you can afford.",
+      "functionName": "bestLunch",
+      "starter": "function bestLunch(items, budget) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              {
+                "cost": 2,
+                "taste": 3
+              },
+              {
+                "cost": 3,
+                "taste": 4
+              },
+              {
+                "cost": 4,
+                "taste": 5
+              },
+              {
+                "cost": 5,
+                "taste": 6
+              }
+            ],
+            5
+          ],
+          "expected": 7
+        },
+        {
+          "input": [
+            [
+              {
+                "cost": 2,
+                "taste": 3
+              }
+            ],
+            0
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              {
+                "cost": 1,
+                "taste": 1
+              }
+            ],
+            10
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              {
+                "cost": 3,
+                "taste": 5
+              },
+              {
+                "cost": 3,
+                "taste": 5
+              },
+              {
+                "cost": 4,
+                "taste": 9
+              }
+            ],
+            6
+          ],
+          "expected": 10
+        }
+      ],
+      "hint": "This is the 0/1 knapsack problem. best[b] = most taste with budget b. Loop budgets from high to low for each item so nothing gets bought twice.",
+      "solution": "function bestLunch(items, budget) {\n  const best = new Array(budget + 1).fill(0);\n  for (const item of items) {\n    for (let b = budget; b >= item.cost; b--) {\n      best[b] = Math.max(best[b], best[b - item.cost] + item.taste);\n    }\n  }\n  return best[budget];\n}"
+    },
+    {
+      "id": "mastery-22",
+      "title": "Recipe Step Order",
+      "topic": "graphs (topological sort)",
+      "prompt": "steps is an object like { cook: [\"chop\", \"boil\"], chop: [], boil: [] }, where each step lists the steps that must happen before it. Return an order to do every step in. When several steps are ready at once, always do the alphabetically first one. If the steps depend on each other in a circle, return [].",
+      "functionName": "recipeOrder",
+      "starter": "function recipeOrder(steps) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            {
+              "chop": [],
+              "boil": [],
+              "cook": [
+                "chop",
+                "boil"
+              ],
+              "serve": [
+                "cook"
+              ]
+            }
+          ],
+          "expected": [
+            "boil",
+            "chop",
+            "cook",
+            "serve"
+          ]
+        },
+        {
+          "input": [
+            {
+              "a": [
+                "b"
+              ],
+              "b": [
+                "a"
+              ]
+            }
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            {
+              "toast": []
+            }
+          ],
+          "expected": [
+            "toast"
+          ]
+        },
+        {
+          "input": [
+            {
+              "plate": [
+                "sauce"
+              ],
+              "sauce": [],
+              "garnish": []
+            }
+          ],
+          "expected": [
+            "garnish",
+            "sauce",
+            "plate"
+          ]
+        }
+      ],
+      "hint": "Kahn's algorithm: count how many unfinished requirements each step has, repeatedly take the alphabetically smallest step with zero, and update the others.",
+      "solution": "function recipeOrder(steps) {\n  const remaining = {};\n  const unlocks = {};\n  for (const step in steps) {\n    remaining[step] = steps[step].length;\n    unlocks[step] = unlocks[step] || [];\n    for (const before of steps[step]) {\n      (unlocks[before] = unlocks[before] || []).push(step);\n    }\n  }\n  const ready = Object.keys(steps).filter((s) => remaining[s] === 0);\n  const order = [];\n  while (ready.length) {\n    ready.sort();\n    const step = ready.shift();\n    order.push(step);\n    for (const next of unlocks[step]) {\n      remaining[next]--;\n      if (remaining[next] === 0) ready.push(next);\n    }\n  }\n  return order.length === Object.keys(steps).length ? order : [];\n}"
+    },
+    {
+      "id": "mastery-23",
+      "title": "Waiting for a Cheaper Avocado",
+      "topic": "monotonic stack",
+      "prompt": "prices is the price of avocados each day. For each day, return how many days you'd have to wait to see a strictly cheaper price, or 0 if it never gets cheaper.",
+      "functionName": "daysUntilCheaper",
+      "starter": "function daysUntilCheaper(prices) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              5,
+              3,
+              4,
+              2,
+              6
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": []
+        },
+        {
+          "input": [
+            [
+              3,
+              3,
+              1
+            ]
+          ],
+          "expected": [
+            2,
+            1,
+            0
+          ]
+        }
+      ],
+      "hint": "Keep a stack of days still waiting for a cheaper price. When today is cheaper than the day on top, that day's wait is over.",
+      "solution": "function daysUntilCheaper(prices) {\n  const wait = new Array(prices.length).fill(0);\n  const stack = [];\n  for (let i = 0; i < prices.length; i++) {\n    while (stack.length && prices[i] < prices[stack[stack.length - 1]]) {\n      const day = stack.pop();\n      wait[day] = i - day;\n    }\n    stack.push(i);\n  }\n  return wait;\n}"
+    },
+    {
+      "id": "mastery-24",
+      "title": "Cheese Trading",
+      "topic": "arrays",
+      "prompt": "You're a cheese trader. prices holds the price of a wheel of cheese each day. Buy on one day and sell on a later day to make the most profit. Return the best possible profit, or 0 if no profit is possible.",
+      "functionName": "bestCheeseProfit",
+      "starter": "function bestCheeseProfit(prices) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              7,
+              1,
+              5,
+              3,
+              6,
+              4
+            ]
+          ],
+          "expected": 5
+        },
+        {
+          "input": [
+            [
+              7,
+              6,
+              4,
+              3,
+              1
+            ]
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            []
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              2,
+              4,
+              1,
+              7
+            ]
+          ],
+          "expected": 6
+        }
+      ],
+      "hint": "One pass: track the lowest price so far, and the best profit from selling today.",
+      "solution": "function bestCheeseProfit(prices) {\n  let lowest = Infinity;\n  let best = 0;\n  for (const price of prices) {\n    lowest = Math.min(lowest, price);\n    best = Math.max(best, price - lowest);\n  }\n  return best;\n}"
+    },
+    {
+      "id": "mastery-25",
+      "title": "The Sushi Conveyor Belt",
+      "topic": "sliding window",
+      "prompt": "Sushi plates go around a circular conveyor belt, with values in plates. You can grab exactly k plates in a row, and since the belt is a circle, a run can wrap from the end back to the start. Return the highest total value you can grab.",
+      "functionName": "bestSushiRun",
+      "starter": "function bestSushiRun(plates, k) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              5,
+              2,
+              8,
+              3
+            ],
+            2
+          ],
+          "expected": 11
+        },
+        {
+          "input": [
+            [
+              4,
+              1,
+              1,
+              4
+            ],
+            2
+          ],
+          "expected": 8
+        },
+        {
+          "input": [
+            [
+              5
+            ],
+            1
+          ],
+          "expected": 5
+        },
+        {
+          "input": [
+            [
+              2,
+              3
+            ],
+            2
+          ],
+          "expected": 5
+        }
+      ],
+      "hint": "Slide a window of size k across the belt, using % plates.length to wrap the index around.",
+      "solution": "function bestSushiRun(plates, k) {\n  const n = plates.length;\n  let window = 0;\n  for (let i = 0; i < k; i++) window += plates[i];\n  let best = window;\n  for (let start = 1; start < n; start++) {\n    window += plates[(start + k - 1) % n] - plates[start - 1];\n    best = Math.max(best, window);\n  }\n  return best;\n}"
+    },
+    {
+      "id": "mastery-26",
+      "title": "Ways to Pay",
+      "topic": "dynamic programming",
+      "prompt": "The street food vendor only accepts exact change. Using coin values from coins (unlimited of each), return how many different combinations of coins add up to amount. Order doesn't matter: 1+2 and 2+1 are the same combination.",
+      "functionName": "waysToPay",
+      "starter": "function waysToPay(coins, amount) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              2,
+              5
+            ],
+            5
+          ],
+          "expected": 4
+        },
+        {
+          "input": [
+            [
+              2
+            ],
+            3
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              10
+            ],
+            10
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              1,
+              2
+            ],
+            0
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "ways[x] = number of ways to make x. Loop over coins in the outer loop, so each combination is counted once.",
+      "solution": "function waysToPay(coins, amount) {\n  const ways = new Array(amount + 1).fill(0);\n  ways[0] = 1;\n  for (const coin of coins) {\n    for (let x = coin; x <= amount; x++) {\n      ways[x] += ways[x - coin];\n    }\n  }\n  return ways[amount];\n}"
+    },
+    {
+      "id": "mastery-27",
+      "title": "The Ancient Ticket Machine",
+      "topic": "dynamic programming",
+      "prompt": "The old ticket machine prints dish codes as numbers: A = 1, B = 2, ..., Z = 26. Given a string of digits s, return how many different ways it could be decoded back into letters. For example, \"12\" could be \"AB\" or \"L\", so it gives 2. A \"0\" can't stand alone.",
+      "functionName": "decodeTicket",
+      "starter": "function decodeTicket(s) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            "12"
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            "226"
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            "06"
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            "11106"
+          ],
+          "expected": 2
+        },
+        {
+          "input": [
+            "1"
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "ways[i] = ways to decode the first i digits. One digit (1–9) adds ways[i-1]; a valid two-digit code (10–26) adds ways[i-2].",
+      "solution": "function decodeTicket(s) {\n  if (s.length === 0) return 0;\n  const ways = new Array(s.length + 1).fill(0);\n  ways[0] = 1;\n  for (let i = 1; i <= s.length; i++) {\n    if (s[i - 1] !== \"0\") ways[i] += ways[i - 1];\n    if (i >= 2) {\n      const two = Number(s.slice(i - 2, i));\n      if (two >= 10 && two <= 26) ways[i] += ways[i - 2];\n    }\n  }\n  return ways[s.length];\n}"
+    },
+    {
+      "id": "mastery-28",
+      "title": "The Fryer Cooldown",
+      "topic": "greedy + counting",
+      "prompt": "The deep fryer can cook one dish per minute, but after frying a dish it needs n minutes before it can fry that same dish again (it can fry other dishes or sit idle meanwhile). tasks lists every dish to fry, like [\"A\", \"A\", \"B\"]. Return the minimum number of minutes to fry everything.",
+      "functionName": "fryerMinutes",
+      "starter": "function fryerMinutes(tasks, n) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "A",
+              "A",
+              "A",
+              "B",
+              "B",
+              "B"
+            ],
+            2
+          ],
+          "expected": 8
+        },
+        {
+          "input": [
+            [
+              "A",
+              "A",
+              "A",
+              "B",
+              "B",
+              "B"
+            ],
+            0
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            [
+              "A",
+              "A",
+              "A",
+              "A",
+              "A",
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            2
+          ],
+          "expected": 16
+        },
+        {
+          "input": [
+            [
+              "A"
+            ],
+            5
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "The most frequent dish decides the shape: (maxCount - 1) gaps of size (n + 1), plus one slot for each dish that ties for most frequent. The answer can't be less than tasks.length.",
+      "solution": "function fryerMinutes(tasks, n) {\n  const counts = {};\n  for (const t of tasks) counts[t] = (counts[t] || 0) + 1;\n  const values = Object.values(counts);\n  const maxCount = Math.max(...values);\n  const tiedForMax = values.filter((v) => v === maxCount).length;\n  return Math.max(tasks.length, (maxCount - 1) * (n + 1) + tiedForMax);\n}"
+    },
+    {
+      "id": "mastery-29",
+      "title": "Through the Crowded Restaurant",
+      "topic": "dynamic programming",
+      "prompt": "The waiter starts at the top-left of the floor plan grid and must reach the bottom-right corner, moving only right or down. \".\" is open floor and \"#\" is a table in the way. Return how many different paths there are.",
+      "functionName": "waiterPaths",
+      "starter": "function waiterPaths(grid) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              "...",
+              "...",
+              "..."
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "input": [
+            [
+              ".#.",
+              "...",
+              "..."
+            ]
+          ],
+          "expected": 3
+        },
+        {
+          "input": [
+            [
+              "#"
+            ]
+          ],
+          "expected": 0
+        },
+        {
+          "input": [
+            [
+              ".."
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "input": [
+            [
+              "..",
+              "#."
+            ]
+          ],
+          "expected": 1
+        }
+      ],
+      "hint": "paths[r][c] = paths from the cell above + paths from the cell to the left. Tables have 0 paths.",
+      "solution": "function waiterPaths(grid) {\n  const rows = grid.length;\n  const cols = grid[0].length;\n  const paths = Array.from({ length: rows }, () => new Array(cols).fill(0));\n  for (let r = 0; r < rows; r++) {\n    for (let c = 0; c < cols; c++) {\n      if (grid[r][c] === \"#\") continue;\n      if (r === 0 && c === 0) paths[r][c] = 1;\n      else paths[r][c] = (r > 0 ? paths[r - 1][c] : 0) + (c > 0 ? paths[r][c - 1] : 0);\n    }\n  }\n  return paths[rows - 1][cols - 1];\n}"
+    },
+    {
+      "id": "mastery-30",
+      "title": "Freshest Bread Window",
+      "topic": "deque",
+      "prompt": "The bakery scores each loaf's freshness in nums, in the order they came out of the oven. A display shelf holds k loaves in a row and slides along one loaf at a time. Return the best freshness score on the shelf at each position.",
+      "functionName": "freshestWindow",
+      "starter": "function freshestWindow(nums, k) {\n  // your code here\n}",
+      "tests": [
+        {
+          "input": [
+            [
+              1,
+              3,
+              -1,
+              -3,
+              5,
+              3,
+              6,
+              7
+            ],
+            3
+          ],
+          "expected": [
+            3,
+            3,
+            5,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "input": [
+            [
+              5
+            ],
+            1
+          ],
+          "expected": [
+            5
+          ]
+        },
+        {
+          "input": [
+            [
+              9,
+              1,
+              1,
+              1
+            ],
+            2
+          ],
+          "expected": [
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "input": [
+            [
+              4,
+              2,
+              12,
+              3
+            ],
+            4
+          ],
+          "expected": [
+            12
+          ]
+        }
+      ],
+      "hint": "The simple way checks every window. The pro way keeps a deque of indexes whose scores are decreasing, so the front is always the window's best.",
+      "solution": "function freshestWindow(nums, k) {\n  const deque = [];\n  const result = [];\n  for (let i = 0; i < nums.length; i++) {\n    while (deque.length && nums[deque[deque.length - 1]] <= nums[i]) deque.pop();\n    deque.push(i);\n    if (deque[0] <= i - k) deque.shift();\n    if (i >= k - 1) result.push(nums[deque[0]]);\n  }\n  return result;\n}"
     }
   ]
 }
