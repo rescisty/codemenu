@@ -6,19 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>codemenu</title>
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
+    <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js" defer></script>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     
     <header class="topbar">
-        <nav class="selector">
+        <nav class="selector difficulty">
             <span class="pill"></span>
 
             <button class="option active" data-difficulty="beginner">beginner</button>
             <button class="option" data-difficulty="intermediate">intermediate</button>
             <button class="option" data-difficulty="challenging">challenging</button>
             <button class="option" data-difficulty="mastery">mastery</button>
+        </nav>
+
+        <nav class="selector language">
+            <span class="pill"></span>
+            <button class="option active" data-language="python">python</button>
+            <button class="option" data-language="javascript">javascript</button>
         </nav>
     </header>
 
@@ -44,7 +53,7 @@
                 </div>
                 <p class="dish-prompt"></p>
 
-                <textarea class="code" spellcheck="false"></textarea>
+                <textarea class="code" spellcheck="false" data-lenis-prevent></textarea>
                 
                 <div class="run-row">
                     <button class="run">run tests</button>
@@ -63,5 +72,11 @@
 
     </main>
 
+        <section class="solution">
+            <p class="solution-label">the recipe</p>
+            <p class="solution-explanation"></p>
+            <pre class="solution-code"><code></code></pre>
+            <button class="solution-cover">reveal the recipe</button>
+        </section>
     </body>
 </html>

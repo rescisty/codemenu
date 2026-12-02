@@ -26,9 +26,23 @@ body {
   flex-direction: column;
 }
 
+/* Hide the scrollbar, but keep scrolling working */
+html {
+  scrollbar-width: none;           /* Firefox + modern Chrome/Edge */
+}
+
+html::-webkit-scrollbar {
+  display: none;                   /* older Chrome, Safari */
+}
+
 /* ===== Top bar ===== */
 .topbar {
-  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1.75rem 1.5rem;
 }
 
 /* ===== Bubble selector =====
@@ -233,6 +247,8 @@ body {
 .code:focus {
   border-color: var(--line);
   background: #fff;
+  white-space: pre;
+  overflow-x: auto;
 }
 
 .run-row {
@@ -309,6 +325,83 @@ body {
   color: var(--muted);
 }
 
+/* ===== Solution card ===== */
+.solution {
+  position: relative;          /* anchor for the gray cover */
+  width: min(460px, calc(100% - 2rem));
+  min-height: 520px;           /* taller than it needs to be: more "vertical" */
+  margin: 0 auto 4rem;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 36px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 16px 48px rgba(0, 0, 0, 0.08);
+  overflow: hidden;            /* keeps the cover inside the rounded corners */
+
+  /* Hidden until the dish above is revealed */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease), visibility 0.5s;
+}
+
+/* Same :has() trick as the "another dish" button */
+body:has(.dish.revealed) .solution {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.solution-label {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.solution-explanation {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.solution-code {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  background: #f7f6f3;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  overflow-x: auto;            /* long lines scroll sideways instead of overflowing */
+}
+
+/* Fully gray cover over the whole card */
+.solution-cover {
+  position: absolute;
+  inset: 0;
+  border: none;
+  background: #e4e2de;
+  color: #6f6c67;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.5s var(--ease), background 0.3s, letter-spacing 0.4s var(--ease);
+}
+
+.solution-cover:hover {
+  background: #dcd9d4;
+  letter-spacing: 0.06em;
+}
+
+.solution.revealed .solution-cover {
+  opacity: 0;
+  pointer-events: none;
+}
 
 /* ===== "Another dish" ===== */
 .another {
